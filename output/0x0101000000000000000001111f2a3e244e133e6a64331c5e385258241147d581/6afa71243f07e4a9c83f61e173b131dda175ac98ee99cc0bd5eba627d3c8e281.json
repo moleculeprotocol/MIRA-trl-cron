@@ -1,0 +1,166 @@
+{
+  "file_path": "/02-project-overview",
+  "extraction_version": 2,
+  "document_type": "pitch_deck",
+  "relevance": "high",
+  "summary": "This is a project overview document for Lamina, an AI-powered conversational triage companion for spine patients, developed by SpineDAO. The document describes the product's current beta status, the organisational structure (SpineDAO, LaminaCorp, Spine Research Community, VECTOR), the IP and data asset landscape, and explicitly lists what has not yet been achieved (no regulatory clearance, no trained model, no revenue). It is primarily an investor-facing document that provides a transparent snapshot of TRL-relevant progress and gaps.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Product Description – Lamina Conversational Companion",
+      "content": "Lamina is a conversational AI companion for spine patients, designed to operate between first symptom and specialist consultation. It conducts a structured natural-language interview covering history, red flags, pain, reported neurological status, and a full Oswestry Disability Index (ODI). It returns a suggested triage direction: wait, physiotherapy, imaging, specialist opinion, or emergency. It also generates a patient-facing consultation summary. The product is currently in beta, available in French and English, with approximately 100 external testers. No scale release is planned until the regulatory qualification question (medical device or not) is resolved."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Referral Layer Evidence Base and Its Limitations",
+      "content": "The current referral layer is grounded in: (1) published literature, and (2) 1,917 expert reviews collected from 52 specialists across 7 countries on 463 synthetic clinical vignettes. Key finding: 44% of the variance in referral decisions lies in the interaction between the expert and the case; specialty explains only 18% of the disagreement between reviewers. This reveals a ceiling on expert-opinion-based training data. The next required step is real referral decisions with longitudinal outcomes ('what happened next')."
+    },
+    {
+      "page": 1,
+      "type": "table",
+      "title": "Organisational Structure",
+      "content": "Entity | Nature | Role\nSpineDAO | Swiss association (Verein), CHE-148.763.611, c/o MJP Partners AG, 6300 Zug. President: Dr Vincent Challier. Members: contributing clinicians. | Owns the intellectual property. Operates no service to the public itself.\nLaminaCorp | US commercial entity, to be incorporated. | Will exploit Lamina under licence from SpineDAO, and pay a royalty on net revenue.\nSpine Research Community | Association of ~50 francophone spine surgeons, set up in 2021. | Holds the patient registry. Separate from SpineDAO; no formalised link to date.\nVECTOR | French company publishing a solution used daily by spine surgeons. | Licensee of FILTER. Prospective integration of Lamina into its patient portal is under discussion."
+    },
+    {
+      "page": 1,
+      "type": "table",
+      "title": "Asset Inventory – IP and Data Holdings",
+      "content": "Asset | What it is | Held by | Status\nLamina | Conversational product: interface, pipeline, prompts, referral layer. | SpineDAO | In beta. Infrastructure handover from technical provider under contract.\nSpine Reviews | 463 synthetic clinical vignettes labelled by 52 specialists from 7 countries; 1,917 reviews analysed. Only dataset giving distribution of expert judgements for the same patient. | SpineDAO | Published, open licence. Kept as evaluation standard, not sold.\nSynthesis method | Synthetic data generation validated on fidelity, privacy and utility. | SpineDAO | Published April 2026.\nFILTER | Appointment-request prioritisation algorithm. Recorded in its own Lab, separate from Lamina. | SpineDAO | Exclusive worldwide licence for spine granted to VECTOR, 4% of net revenue.\nSpine registry | Multicentre registry; extract of 40,581 de-identified records across eleven French centres, with 12,760 recorded referral decisions. | Spine Research Community — NOT SpineDAO | Access through clinical network. Study protocol proposed to produce a certified synthetic training set.\nOther verticals | Spinal, TUYOUYOU, Chronos. | SpineDAO | At various stages. Not in any revenue forecast."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Data Ownership Distinction – Registry vs. IP",
+      "content": "Critical investor-facing clarification: SpineDAO owns the IP but does NOT own the spine registry. The Spine Research Community holds the registry, and no instrument formalises a transfer. Any value attributed to the data must be presented as privileged access and a method for exploiting it, not as ownership of a database. This distinction is flagged as essential for due diligence integrity."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Competitive Moat / Barriers to Replication",
+      "content": "Four key differentiators are identified:\n1. Non-surgical arm: 33,325 patients managed without surgery with measured outcomes. Surgical registries are common; non-surgical cohorts with outcomes are not — and a referral model cannot be learned from a surgical series alone.\n2. Labelled decisions: 12,760 referral decisions recorded by the treating surgeon with longitudinal follow-up. Directly usable as supervised training data.\n3. Measured evaluation standard: Spine Reviews provides the spread of expert opinion for the same case — a benchmark no competitor has built.\n4. Clinical community alignment: Contributing clinicians hold an economic interest via token buy-back funded by licence royalty, securing long-term data access."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Explicitly Unclaimed / Gaps (TRL Gaps)",
+      "content": "The document explicitly lists what has NOT been achieved:\n1. No regulatory clearance: Qualification question discussed with specialist counsel but not instructed; no firm currently appointed.\n2. No measured model performance: The referral model has not yet been trained on the cohort; producing a publishable performance figure is stated as 'use of funds number one.'\n3. No proof of economic saving: No claims analysis carried out; no savings figure is sourced.\n4. No revenue to date.\nThis section is framed as a negotiating position to protect due diligence credibility."
+    }
+  ],
+  "key_findings": [
+    "Lamina is a conversational AI triage tool for spine patients currently in beta (French and English) with ~100 external testers; no scale release pending regulatory qualification.",
+    "The referral layer is based on 1,917 expert reviews from 52 specialists across 7 countries on 463 synthetic clinical vignettes; 44% of variance is in expert-case interaction, 18% explained by specialty — indicating a ceiling on synthetic/expert-opinion training data.",
+    "The synthesis method for generating validated synthetic clinical data was published in April 2026.",
+    "The spine registry (40,581 de-identified records, 12,760 referral decisions, 11 French centres) is held by the Spine Research Community — NOT SpineDAO — and no formal transfer instrument exists; access is via clinical network only.",
+    "The referral model has NOT yet been trained on the real-world cohort; training and producing a publishable performance figure is the primary stated use of funds.",
+    "No regulatory clearance has been obtained; the medical device qualification question has been discussed with counsel but no firm is appointed.",
+    "FILTER algorithm has an exclusive worldwide spine licence granted to VECTOR at 4% of net revenue — the only current commercial arrangement.",
+    "LaminaCorp (US commercial entity) is yet to be incorporated; it will exploit Lamina under licence from SpineDAO.",
+    "No revenue to date; no economic savings analysis has been conducted.",
+    "The non-surgical cohort (33,325 patients without surgery, with outcomes) is highlighted as a unique asset for training a referral model, as surgical registries cannot provide this supervision signal."
+  ],
+  "document_date": "2026-11-29",
+  "milestones": [
+    {
+      "title": "Synthesis Method Published",
+      "description": "The synthetic data generation method, validated on fidelity, privacy, and utility, was published.",
+      "date": "2026-04",
+      "date_precision": "month",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Synthesis method — Synthetic data generation validated on fidelity, privacy and utility. — SpineDAO — Published April 2026.",
+      "page": 1
+    },
+    {
+      "title": "Spine Reviews Dataset Published",
+      "description": "463 synthetic clinical vignettes labelled by 52 specialists from 7 countries (1,917 reviews) published under open licence as an evaluation standard.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Spine Reviews — 463 synthetic clinical vignettes labelled by 52 specialists from 7 countries; 1,917 reviews analysed. — Published, open licence. Kept as an evaluation standard, not sold.",
+      "page": 1
+    },
+    {
+      "title": "Lamina Beta Launch",
+      "description": "Lamina conversational companion entered beta in French and English with approximately 100 external testers.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "in_progress",
+      "category": "research",
+      "source_quote": "Lamina is in beta, in French and English, with around a hundred external testers.",
+      "page": 1
+    },
+    {
+      "title": "FILTER Licence to VECTOR",
+      "description": "Exclusive worldwide spine licence for the FILTER appointment-request prioritisation algorithm granted to VECTOR at 4% of net revenue.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "commercial",
+      "source_quote": "FILTER — Appointment-request prioritisation algorithm. Recorded in its own Lab, separate from Lamina. — SpineDAO — Exclusive worldwide licence for the spine granted to VECTOR, 4% of net revenue.",
+      "page": 2
+    },
+    {
+      "title": "Infrastructure Handover from Technical Provider",
+      "description": "Contractual handover of Lamina infrastructure from the technical provider to SpineDAO is underway.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "in_progress",
+      "category": "manufacturing",
+      "source_quote": "Lamina — In beta. Infrastructure handover from the technical provider under contract.",
+      "page": 1
+    },
+    {
+      "title": "Regulatory Qualification Decision (Medical Device or Not)",
+      "description": "Determination of whether Lamina qualifies as a medical device; discussed with specialist counsel but no firm appointed yet. Scale release is contingent on this.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "in_progress",
+      "category": "regulatory",
+      "source_quote": "Nothing will be released at scale before the regulatory qualification question — medical device or not — has been settled. No regulatory clearance. The qualification question has been discussed with specialist counsel but not instructed; no firm is currently appointed.",
+      "page": 1
+    },
+    {
+      "title": "Referral Model Training on Real-World Cohort",
+      "description": "Training the referral model on the spine registry cohort (40,581 records, 12,760 labelled referral decisions) and producing a publishable performance figure; stated as use of funds number one.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "No measured model performance. The referral model has not yet been trained on the cohort; producing a publishable performance figure is use of funds number one.",
+      "page": 2
+    },
+    {
+      "title": "Certified Synthetic Training Set from Registry",
+      "description": "A study protocol has been proposed to produce a certified synthetic training set derived from the Spine Research Community registry.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "A study protocol has been proposed to produce a certified synthetic training set.",
+      "page": 2
+    },
+    {
+      "title": "LaminaCorp Incorporation",
+      "description": "Incorporation of LaminaCorp as a US commercial entity to exploit Lamina under licence from SpineDAO.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "other",
+      "source_quote": "LaminaCorp — US commercial entity, to be incorporated. Will exploit Lamina under licence from SpineDAO, and pay a royalty on net revenue.",
+      "page": 1
+    },
+    {
+      "title": "Lamina Integration into VECTOR Patient Portal",
+      "description": "Prospective integration of Lamina into VECTOR's patient portal is under discussion.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "in_progress",
+      "category": "partnership",
+      "source_quote": "A prospective integration of Lamina into its patient portal is under discussion.",
+      "page": 1
+    }
+  ]
+}

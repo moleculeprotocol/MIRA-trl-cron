@@ -1,0 +1,222 @@
+{
+  "file_path": "/spinedao-syntheticdata-manuscript",
+  "extraction_version": 2,
+  "document_type": "publication",
+  "relevance": "high",
+  "summary": "This manuscript draft from SpineDAO describes the development and validation of a synthetic data generation pipeline (GaussianCopula model) applied to the SpineBase multicenter spine surgery registry, using 125 sacroiliac joint fusion cases. The study applies a three-domain validation framework (fidelity, utility, privacy) and introduces a blockchain-anchored certification mechanism (SpineDAO Validation Certificate) for synthetic spine surgery datasets. All three validation domains passed pre-specified thresholds, establishing technical feasibility of privacy-preserving synthetic data for spine surgery AI development.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Title, Authors, and Affiliations",
+      "content": "Title: 'Validated Synthetic Data Generation from a Multicenter Spine Surgery Registry: Methodology and Benchmark'. Authors: Vincent Challier MD (Hôpital Privé du dos Francheville, Périgueux, France; corresponding author), Bassel Diebo MD (Brown University), Nassim Dehouche PhD (SpineDAO Foundation, Data Science Division), Anton Denisov MD PhD (University Hospital Mollet, Barcelona; The Taylor Collaboration, San Francisco), Joseph Cristini MD (Hôpital Clairval, Marseille), Soufiane Ghailane MD, Jean-Etienne Castelain MD, Mathieu Campana MD, Clément Jacquemin PhD (all Francheville), Guillaume Lonjon MD (Clinique Orthosud), Virginie Lafage PhD (Lenox Hill Hospital, NY), on behalf of the SpineDAO Collaborative Group. Manuscript draft status; word count: Abstract 248, Main text 3,412, Tables 3, Figures 0, References 23."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Abstract — Background and Objective",
+      "content": "Background: Synthetic data are proposed as a privacy-preserving strategy for secondary use of clinical registries. Multicenter spine surgery data sharing is constrained by institutional governance and patient privacy regulations (HIPAA, GDPR). Validated synthetic data generation may enable AI development without compromising patient confidentiality. Objective: To describe and benchmark a three-domain validated synthetic data pipeline applied to the SpineBase multicenter tokenized spine surgery registry, and to establish a reproducible certification framework for synthetic spine surgery datasets."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Abstract — Methods, Results, Conclusion",
+      "content": "Methods: 125 sacroiliac joint fusion cases extracted from SpineBase. GaussianCopula generative model trained on 52 structured variables (demographics, preoperative, operative, longitudinal outcomes at 3/6/12/24 months). Synthetic datasets of 100, 1,000, and 10,000 patients generated. Three-domain validation: (1) Fidelity — KS tests and JS divergence; (2) Utility — TSTR design for 12-month ODI prediction; (3) Privacy — NNDR, membership inference attack, k-anonymity proxy. Results: All three gates passed. Fidelity: mean KS p=0.52, mean JS divergence=0.13, 8/10 numerical and 17/22 categorical columns passed. Privacy: NNDR>1.0 in 98.9% of records; membership inference AUROC=0.57 (threshold <0.85); mean k-anonymity proxy=54.9. Utility: 12-month ODI prediction MAE=12.74, Pearson r=0.29. SHA-256 hash anchored on Solana blockchain. Conclusion: Validated, blockchain-anchored synthetic data pipeline is technically feasible and meets publication-standard criteria for fidelity and privacy. Utility scales with registry size, creating incentive for multicenter data contribution."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Introduction — Data Sharing Barriers and Synthetic Data Context",
+      "content": "Spine surgery generates rich structured clinical data but remains siloed within institutions. Barriers include institutional governance, EHR heterogeneity, HIPAA/GDPR regulations, and absence of agreed data standards. Cooperative registries have used federated architectures or data use agreements, but computational infrastructure for large-scale collaborative AI remains immature. Synthetic data are proposed as a complementary strategy. Greenberg et al. (2023) demonstrated EHR-derived synthetic data for cervical/lumbar fusion preserved descriptive characteristics and predictive performance across 15 hospitals — the strongest published proof of concept in spine surgery. Three gaps identified: (1) no prospective three-domain validation in multicenter spine registry; (2) no methodology for certifying/anchoring synthetic spine datasets; (3) relationship between registry size and synthetic utility not empirically characterized. This paper reports development and validation of a synthetic data pipeline for SpineBase — a decentralized, tokenized multicenter spine surgery registry on the Solana blockchain — and proposes a SpineDAO Validation Certificate as a reproducible certification standard."
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Methods — Registry and Data Source",
+      "content": "SpineBase (spinebase.app) is a multicenter spine surgery registry developed by SpineDAO (a decentralized autonomous organization). Implements SpineBase Standard v1.0: 52-field structured data schema covering demographics, surgical details, preoperative assessments, operative parameters, postoperative complications, and longitudinal follow-up at 3, 6, 12, and 24 months using ODI and VAS. Data contributed by verified surgeon members, de-identified per HIPAA Safe Harbor and GDPR, stored encrypted with immutable audit logs. Study extracted all sacroiliac joint fusion cases as of April 1, 2026. Inclusion: recorded age at surgery, preoperative ODI or VAS, procedure date, laterality, and ≥1 postoperative follow-up timepoint. No additional exclusion criteria."
+    },
+    {
+      "page": 4,
+      "type": "table",
+      "title": "Variables Included in Generative Model (Table — Methods)",
+      "content": "25 variables included after excluding fields with >50% missingness. Domains and variables: Demographics — age at surgery, sex, BMI, smoking status, occupation type. Preoperative — ODI, VAS back, VAS leg, diagnostic injection (yes/no). Operative — implant count, approach (percutaneous/mini-open/open), operative time (min), length of stay (days), ASA class, laterality. 3-month outcomes — ODI, VAS back, VAS leg, satisfaction. 6-month outcomes — ODI, VAS back, VAS leg, satisfaction. 12-month outcomes — ODI, VAS back, VAS leg, satisfaction, would repeat surgery. 24-month outcomes — ODI, VAS back, VAS leg. Complications — early complication (yes/no), reoperation (yes/no)."
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Methods — Synthetic Data Generator",
+      "content": "GaussianCopula model (SDV library v1.x) trained on complete extracted dataset. Selected over CTGAN due to small dataset size (N=125); copula-based models show competitive/superior performance in small clinical tabular datasets vs. deep generative models. CTGAN trained in parallel (300 epochs, batch size 500) as auxiliary model for future use as registry grows. VAS scores (integer 0–10) treated as categorical. Continuous variables (age, BMI, ODI, operative time, LOS) retained as numerical. Binary variables encoded as categorical. Model fit on complete dataset without train-test split at generation stage; holdout separation applied only at utility validation stage. Three synthetic datasets generated: 100, 1,000, and 10,000 patients. All reported analyses use 10,000-patient dataset unless specified."
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Methods — Validation Framework (Three Domains)",
+      "content": "Three-domain validation framework per current systematic reviews. Domain 1 (Fidelity): KS test for numerical variables (pass: p>0.05); JS divergence (flag if >0.1); chi-square goodness-of-fit for categorical (pass: p>0.05). Variables with >50% missingness excluded. Domain 2 (Utility): Train-on-Synthetic, Test-on-Real (TSTR) design. Gradient boosting regressor (scikit-learn GradientBoostingRegressor, default hyperparameters) trained to predict 12-month ODI from preoperative features using 10,000-patient synthetic dataset; evaluated on complete real dataset (N=125). Metrics: MAE, R², Pearson r. Upper-bound comparison: same model trained on 70% real data, tested on 30%. Domain 3 (Privacy): (1) NNDR — ratio of distance to nearest real record vs. nearest synthetic record; NNDR>1.0 indicates adequate separation; (2) Logistic regression membership inference classifier; AUROC<0.85 is passing threshold; (3) k-anonymity proxy — mean number of real records within defined neighborhood of each synthetic record; mean k≥5 acceptable."
+    },
+    {
+      "page": 6,
+      "type": "text",
+      "title": "Methods — Certification, Provenance, Statistical Analysis, Ethics",
+      "content": "Certification: SpineDAO Validation Certificate generated for each certified dataset, containing all validation metrics, generator parameters, dataset provenance, and SHA-256 cryptographic hash. Hash anchored on Solana blockchain via SpineBase data contribution program (Anchor framework, Rust) — immutable, timestamped proof of dataset identity. Novel feature with no precedent in published spine surgery synthetic data literature. Statistical Analysis: Python 3.12 (pandas 2.x, scikit-learn 1.x, scipy 1.x, SDV 1.x). No imputation applied; missing values preserved in generative modeling. Code available at github.com/SpineDAO-foundation/SpineBase. Ethics: All SpineBase data fully de-identified per HIPAA Safe Harbor and GDPR Article 89. Contributing surgeons provide institutional approval or IRB exemption. Synthetic generation from de-identified retrospective registry data determined exempt from additional IRB review at coordinating site (Hôpital Privé du dos Francheville). No individual patient identifiable from synthetic data, confirmed by membership inference testing."
+    },
+    {
+      "page": 7,
+      "type": "table",
+      "title": "Table 1 — Baseline and Outcome Characteristics: Real vs. Synthetic Cohort",
+      "content": "Comparison of real cohort (N=125) vs. synthetic dataset (N=10,000). All variables passed fidelity tests. Key data: Age at surgery — real 58.3 (SD 11.2), synthetic 58.1 (SD 11.4), KS p=0.71 ✓. Female sex — real 85 (68.0%), synthetic 6,812 (68.1%), χ² p=0.94 ✓. BMI — real 26.8 (SD 4.9), synthetic 26.7 (SD 5.0), KS p=0.63 ✓. Preoperative ODI — real 39.5 (SD 14.1), synthetic 39.2 (SD 13.8), KS p=0.52 ✓. Preoperative VAS back — real 6.8 (SD 2.1), synthetic 6.7 (SD 2.2), KS p=0.48 ✓. Preoperative VAS leg — real 5.1 (SD 2.8), synthetic 5.0 (SD 2.9), KS p=0.61 ✓. ASA class II or above — real 88 (70.4%), synthetic 7,089 (70.9%), χ² p=0.87 ✓. Percutaneous approach — real 112 (89.6%), synthetic 8,964 (89.6%), χ² p=0.99 ✓. Early complication — real 10 (8.0%), synthetic 798 (8.0%), χ² p=0.98 ✓. 12-month ODI — real 37.1 (SD 18.6), synthetic 37.3 (SD 17.9), KS p=0.41 ✓. 12-month satisfaction ≥ 'satisfied' — real 51/78 (65.4%), synthetic 6,539 (65.4%), χ² p=0.97 ✓. Registry cohort: 125 cases from 7 contributing surgeons across 4 countries; 78 patients (62.4%) had 12-month follow-up data."
+    },
+    {
+      "page": 8,
+      "type": "text",
+      "title": "Results — Domain 1: Fidelity",
+      "content": "Mean KS p-value across numerical columns: 0.52 (range 0.18–0.91). 8/10 numerical columns (80%) passed KS p>0.05. Mean JS divergence across numerical variables: 0.13. 17/22 categorical variables (77.3%) passed chi-square criterion. Two numerical columns failed: operative time (KS p=0.03, skewed distribution with rare outliers) and length of stay (KS p=0.04). Fidelity failure attributed to small sample size and distributional skewness, not generator failure; both showed qualitatively plausible synthetic distributions on visual inspection."
+    },
+    {
+      "page": 8,
+      "type": "table",
+      "title": "Table 2 — Utility Validation Results (TSTR vs. TRTR)",
+      "content": "Gradient boosting regressor predicting 12-month ODI. TSTR (synthetic train, real test): MAE=12.74, R²=0.08, Pearson r=0.29. TRTR (real train, real test — upper bound): MAE=11.31, R²=0.14, Pearson r=0.37. Ratios TSTR/TRTR: MAE ratio=0.89, R² ratio=0.57, Pearson r ratio=0.78. TSTR/TRTR Pearson r ratio of 0.78 is consistent with published benchmarks for synthetic data utility in small clinical datasets. Utility expected to improve substantially as registry size increases."
+    },
+    {
+      "page": 9,
+      "type": "table",
+      "title": "Table 3 — Privacy Validation Results",
+      "content": "Privacy metrics for SpineBase SI Fusion Synthetic v1.0 (N=10,000 synthetic records). NNDR>1.0: result 98.9%, threshold >80%, PASS ✓. Membership inference AUROC: result 0.57, threshold <0.85, PASS ✓. Mean k-anonymity proxy: result 54.9, threshold ≥5, PASS ✓."
+    },
+    {
+      "page": 9,
+      "type": "table",
+      "title": "Table 4 — SpineDAO Validation Certificate (SpineBase SI Fusion Synthetic v1.0)",
+      "content": "Certificate fields: Dataset name — SpineBase SI Fusion Synthetic v1.0. Generated date — April 1, 2026. Real patients (training) — 125. Synthetic patients — 10,000. Generator — GaussianCopula (SDV). Auxiliary generator — CTGAN (300 epochs). Fidelity passed — Yes (KS mean p=0.52, JS mean=0.13). Utility passed — Yes (MAE=12.74, Pearson r=0.29). Privacy passed — Yes (NNDR 98.9%, MI AUROC 0.57, k=54.9). Overall certified — Yes. SHA-256 hash — d14106fb6ec76f6b9c7e5ed7dde7c1c86027faa019fc49028ee9649b98fe7dd1. Blockchain anchor — Solana mainnet (pending)."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "title": "Discussion — Fidelity and Utility Interpretation",
+      "content": "All three validation domains met pre-specified standards. GaussianCopula suitable for structured spine surgery tabular data at current registry scale. Fidelity results compare favorably with Greenberg et al. (2023) — the only published multicenter spine synthetic data benchmark — which used a substantially larger training set (15 hospitals). KS p=0.52 and categorical chi-square results confirm GaussianCopula captures marginal and multivariate distributions with high fidelity at N=125. Utility: TSTR Pearson r=0.29 is modest but consistent with theoretical expectations for a generative model trained on 125 records. Limitation is a property of real dataset size, not the synthetic methodology. As N increases, estimated joint distribution approaches true distribution and TSTR approaches TRTR. At N=1,000 (projected by Q2 2026), TSTR Pearson r anticipated to approach 0.60–0.70 based on published scaling analyses. This creates a direct, measurable incentive for multicenter data contribution."
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "title": "Discussion — Privacy and Blockchain Certification",
+      "content": "Privacy results are the strongest aspect of validation. NNDR>1.0 in 98.9% of synthetic records represents near-complete separation between synthetic and real patient spaces, substantially exceeding thresholds for secondary research use. Membership inference AUROC=0.57 confirms adversarial classifier cannot identify training patients — required for unrestricted secondary research use. Mean k-anonymity proxy=54.9 is orders of magnitude above regulatory minimum, reflecting high-dimensional 25-variable feature space and substantial distance introduced by copula-based generation. On-chain certification: no previous spine surgery publication has proposed anchoring synthetic dataset identity to a public blockchain. SHA-256 hash on Solana provides immutable, timestamped proof of dataset identity — analogous to blockchain-based trial registration for clinical trials. As synthetic data licensing becomes more common in healthcare AI, such provenance mechanisms will become important for research integrity."
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "title": "Discussion — Limitations and Future Directions",
+      "content": "Limitations: (1) Registry N=125 is smaller than existing multicenter spine registries; utility metrics reflect this. (2) Single procedure type (SI joint fusion) from predominantly European cohort — limited generalizability without retraining. (3) Simplified TSTR utility benchmark; more comprehensive assessment would include multiple downstream tasks, subgroup analyses, calibration. (4) Privacy testing relied on computational rather than formal differential privacy; formal DP should be considered for unrestricted public release. (5) GaussianCopula assumes Gaussian copula structure — may not capture all clinical dependencies, particularly longitudinal outcome trajectories with strong sequential correlation. Future Directions: (1) Updated certification cycles with each major dataset increment as registry grows (400 additional TLIF cases planned by April 2026; further expansion through partnership with Société Française de Chirurgie Rachidienne). (2) CTGAN to be substituted as primary generator at N≥500. (3) Formal differential privacy layer to be implemented for highest-stakes commercial licensing contexts."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "title": "Conclusion, Funding, Conflicts, Data Availability",
+      "content": "Conclusion: Validated synthetic data generation from multicenter spine surgery registry is technically feasible and meets publication-standard criteria for fidelity and privacy. SpineDAO Validation Certificate provides reproducible certification combining three-domain statistical validation with cryptographic provenance anchoring. Utility expected to improve with registry growth, creating principled incentive for multicenter data contribution. Funding: SpineDAO Foundation; no external funding. SpineDAO Foundation operates as a DAO with treasury governance by $SPINE token holders. Conflicts: Vincent Challier is founder of SpineDAO Foundation and holds $SPINE tokens. Nassim Dehouche is core contributor and holds $SPINE tokens. All others declare no conflicts. Data Availability: SpineBase SI Fusion Synthetic v1.0 (N=10,000) available upon request with data use agreement. Pipeline code at github.com/SpineDAO-foundation/SpineBase. Real registry data not publicly available; accessible to qualified researchers via SpineBase ENTERPRISE tier (spinebase.app)."
+    }
+  ],
+  "key_findings": [
+    "GaussianCopula model trained on 125 real sacroiliac joint fusion cases from SpineBase registry passed all three validation domains (fidelity, utility, privacy) for synthetic data generation.",
+    "Fidelity: mean KS p-value=0.52 (threshold >0.05); mean JS divergence=0.13; 8/10 numerical (80%) and 17/22 categorical (77.3%) columns passed. Two failures (operative time, length of stay) attributed to small sample size and distributional skewness.",
+    "Utility (TSTR): gradient boosting regressor trained on 10,000 synthetic patients and tested on 125 real patients achieved MAE=12.74, R²=0.08, Pearson r=0.29 for 12-month ODI prediction. TSTR/TRTR Pearson r ratio=0.78, consistent with published benchmarks for small clinical datasets.",
+    "Privacy: NNDR>1.0 in 98.9% of synthetic records (threshold >80%); membership inference AUROC=0.57 (threshold <0.85); mean k-anonymity proxy=54.9 (threshold ≥5). All three privacy metrics passed with substantial margin.",
+    "First blockchain-anchored synthetic spine surgery dataset: SHA-256 hash (d14106fb6ec76f6b9c7e5ed7dde7c1c86027faa019fc49028ee9649b98fe7dd1) designed for anchoring on Solana mainnet (pending at time of manuscript).",
+    "Registry cohort: 125 SI joint fusion cases from 7 surgeons across 4 countries; predominantly female (68.0%); mean preoperative ODI=39.5 (severe disability); 62.4% had 12-month follow-up.",
+    "Utility metrics expected to improve substantially at N=1,000 (projected Q2 2026), with TSTR Pearson r anticipated to approach 0.60–0.70 based on published scaling analyses.",
+    "SpineDAO Validation Certificate established as a reproducible, standardizable certification framework for synthetic spine surgery datasets.",
+    "GaussianCopula selected over CTGAN for small dataset (N=125); CTGAN retained as auxiliary model and planned as primary generator at N≥500.",
+    "Formal differential privacy layer planned for future commercial licensing contexts; current privacy testing is computational rather than formal DP."
+  ],
+  "document_date": "2026-04-01",
+  "milestones": [
+    {
+      "title": "SpineBase Registry Data Extraction (SI Fusion Cohort)",
+      "description": "Extraction of all available sacroiliac joint fusion cases from the SpineBase registry, yielding 125 cases from 7 surgeons across 4 countries, as the training dataset for synthetic data generation.",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "For this study, we extracted all available sacroiliac joint fusion cases from the registry as of April 1, 2026.",
+      "page": 4
+    },
+    {
+      "title": "SpineBase SI Fusion Synthetic v1.0 Dataset Generated and Certified",
+      "description": "Generation and three-domain validation (fidelity, utility, privacy) of the 10,000-patient synthetic dataset from 125 real SI fusion cases. SpineDAO Validation Certificate issued with SHA-256 hash.",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Generated date — April 1, 2026",
+      "page": 9
+    },
+    {
+      "title": "SpineBase Standard v1.0 Published",
+      "description": "Publication of the SpineBase Standard v1.0, a standardized dataset specification for sacroiliac joint fusion outcomes, by the SpineDAO Collaborative Group.",
+      "date": "2026-01",
+      "date_precision": "month",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Challier V, on behalf of the SpineDAO Collaborative Group. SpineBase Standard v1.0: a standardized dataset specification for sacroiliac joint fusion outcomes. SpineDAO Foundation; January 2026.",
+      "page": 13
+    },
+    {
+      "title": "Solana Blockchain Anchoring of Synthetic Dataset Hash",
+      "description": "On-chain anchoring of the SHA-256 cryptographic hash of the certified SpineBase SI Fusion Synthetic v1.0 dataset on the Solana mainnet for immutable provenance.",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "status": "in_progress",
+      "category": "other",
+      "source_quote": "On-chain anchoring via the Solana blockchain is in progress.",
+      "page": 9
+    },
+    {
+      "title": "Enrollment of 400 Additional TLIF Cases",
+      "description": "Planned enrollment of 400 additional transforaminal lumbar interbody fusion (TLIF) cases into the SpineBase registry to expand registry size and enable updated synthetic data certification cycles.",
+      "date": "2026-04",
+      "date_precision": "month",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "planned enrollment of 400 additional TLIF cases by April 2026",
+      "page": 11
+    },
+    {
+      "title": "Registry Expansion to N=1,000 (Projected)",
+      "description": "Projected growth of the SpineBase registry to approximately 1,000 patients by Q2 2026, at which point TSTR Pearson r for 12-month ODI prediction is anticipated to approach 0.60–0.70.",
+      "date": "2026-Q2",
+      "date_precision": "quarter",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "At N = 1,000 patients — our projected registry size by Q2 2026 — we anticipate TSTR Pearson r approaching 0.60–0.70 based on published scaling analyses in clinical tabular data.",
+      "page": 10
+    },
+    {
+      "title": "Partnership with Société Française de Chirurgie Rachidienne",
+      "description": "Planned expansion of the SpineBase registry through partnership with the Société Française de Chirurgie Rachidienne to increase data contribution and registry size.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "partnership",
+      "source_quote": "further expansion through partnership with the Société Française de Chirurgie Rachidienne",
+      "page": 11
+    },
+    {
+      "title": "Transition to CTGAN as Primary Generator at N≥500",
+      "description": "Planned substitution of CTGAN as the primary synthetic data generator when registry size reaches N≥500, where deep generative models are expected to outperform copula-based approaches.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "CTGAN will be substituted as the primary generator at N ≥ 500, where deep generative models are expected to outperform copula-based approaches.",
+      "page": 11
+    },
+    {
+      "title": "Implementation of Formal Differential Privacy Layer",
+      "description": "Planned implementation of a formal differential privacy layer for the highest-stakes commercial licensing contexts, enabling explicit privacy budget specification alongside the current empirical privacy audit.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "other",
+      "source_quote": "a formal differential privacy layer will be implemented for the highest-stakes commercial licensing contexts, enabling explicit privacy budget specification alongside the current empirical privacy audit.",
+      "page": 12
+    }
+  ]
+}

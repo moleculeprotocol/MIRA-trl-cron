@@ -1,0 +1,253 @@
+{
+  "file_path": "/spine-reviews",
+  "extraction_version": 2,
+  "document_type": "publication",
+  "relevance": "high",
+  "summary": "This medRxiv preprint describes \"Spine Reviews,\" a blockchain-based (Solana) crowdsourcing platform using Soulbound Tokens (SBTs) for credentialing spine specialists to collect treatment recommendations on synthetic low back pain patient vignettes (digital twins). The study collected 2,066 completed reviews from 52 specialists across 7 countries in 37 days at $0.97/review, demonstrating platform feasibility and clinical coherence of the resulting dataset. The primary goal is to generate diverse, multi-reviewer training data for AI predictive models in spine care, with variance decomposition revealing that 44.1% of treatment variability stems from reviewer-vignette interaction, underscoring the need for multi-disciplinary training datasets.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Title, Authors, and Abstract",
+      "content": "Title: 'Spine Reviews: Crowdsourcing Global Spine Expert Knowledge via Digital Ledger Technology.' Authors: Bassel Diebo MD (Brown University), Guillaume Lonjon MD (Orthosud Montpellier), Nassim Dehouche PhD (Mahidol University), Joseph Cristini MD (Clairval Private Hospital), Vincent Challier MD (GBNA), Virginie Lafage PhD (Lenox Hill Hospital); on behalf of SpineDAO.\n\nStudy Design: Prospective observational study using a DLT-based crowdsourcing platform.\nObjective: Develop and evaluate 'Spine Reviews,' a blockchain-based platform for aggregating spine treatment recommendations from an international specialist panel, and validate clinical coherence of the resulting dataset.\nBackground: Predictive models for LBP are limited by small, homogeneous datasets. Traditional multi-center collection is expensive, slow, and geographically constrained. DLT-based crowdsourcing with cryptographic credentialing may overcome these barriers.\nMethods: 500 synthetic patient vignettes (digital twins) generated; 463 retained after QC. Platform built on Solana blockchain using non-transferable Soulbound Tokens (SBTs) for credentialing and smart-contract compensation. 52 specialists from 7 countries provided ≥4 reviews per vignette across four treatment tiers, without access to imaging or physical examination. Mixed-effects regression with reviewer random intercepts partitioned decision variability.\nResults: 2,066 completed reviews (97.7%) over 37 days at $0.97/review. Variance decomposition: 36.7% patient presentation, 19.2% reviewer practice style, 44.1% reviewer-vignette interaction. Neurological deficits (β=0.39), symptom duration (β=0.12), and pain (β=0.09) independently predicted treatment escalation (all p<0.001). Gwet's AC1: emergency 0.92 (almost perfect), conservative 0.67 (substantial). Reviewer confidence decreased with escalating tier severity (conservative 4.59/5 vs surgical 4.05/5).\nConclusions: DLT with SBT credentialing enables rapid, global, cost-effective aggregation of clinically coherent expert judgment. Three-component variance structure quantifies clinical equipoise and establishes need for diverse, multi-reviewer training data."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Introduction",
+      "content": "Low back pain (LBP) is the leading cause of disability worldwide. Treatment recommendations vary substantially across providers, specialties, and geographies—reflecting genuine clinical equipoise. AI models for predicting LBP treatment pathways are limited by small (hundreds of cases), geographically homogeneous, specialty-limited training datasets. Traditional multi-center data collection is expensive, slow, and fails to capture clinical reasoning, diagnostic uncertainty, or confidence levels.\n\nDLT (blockchain) offers three capabilities not available through conventional platforms: (1) Decentralized credentialing via Soulbound Tokens (SBTs)—non-transferable digital credentials permanently bound to an individual's blockchain identity; (2) Automated micro-compensation via smart contracts executing payments instantly upon task completion; (3) Cryptographic provenance—an auditable chain linking every data point to a verified contributor.\n\nThe authors developed 'Spine Reviews' on the Solana blockchain to aggregate treatment recommendations from a global panel of spine specialists. The paper describes platform architecture, reports on its first deployment for 500 synthetic LBP vignettes, and validates clinical coherence of the resulting dataset."
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Methods: Platform Architecture",
+      "content": "Spine Reviews was built on the Solana blockchain (high-performance, <$0.01 per transaction). Three integrated layers:\n\n1. IDENTITY LAYER: Soulbound Tokens (SBTs) minted on Solana mainnet using Metaplex Token Metadata standard (v3) under 'SpineDAO Approved Clinicians' collection (mint address: Di4Sb8jsBASeei3EJ5DD4o4qFFwrd7WkwUct3rTRyXAh). Each SBT encoded: medical specialization, country of practice, token type ('SpineMD'). Non-transferable by design—guarantees each review is cryptographically linked to a verified specialist. Credential verification performed prior to SBT minting.\n\n2. DATA LAYER: Flask-based web application. Reviewers authenticated by connecting Solana wallet; backend verified wallet against pre-approved whitelist and confirmed SBT ownership via Helius Digital Asset Standard (DAS) API. Clinical review data submitted as structured JSON, stored in dual-redundancy architecture: PostgreSQL database (primary) + object storage backup. Clinical review data stored entirely off-chain; blockchain recorded only identity credentials and payment transactions.\n\n3. PROVENANCE LAYER: Automated compensation via Solana smart contracts. Upon review completion, backend verified: (1) wallet's cryptographic signature (ed25519), (2) review complete and unclaimed, (3) wallet held valid SBT. Upon verification, Token2022 'transfer_checked' instruction transferred 300 SPINE tokens (~$0.97 USD) to reviewer's associated token account. Each payment transaction recorded on-chain with unique transaction signature."
+    },
+    {
+      "page": 5,
+      "type": "figure",
+      "title": "Figure 1: Platform Architecture Diagram",
+      "content": "Three-column diagram showing the Spine Reviews platform architecture:\n- IDENTITY LAYER (left): Credential Verification (Specialty, Country, Degree) → SBT Minting (SpineMD Token, non-transferable) → Wallet Whitelisting (Solana wallet → Access granted) → SBT Metadata On-Chain (Specialization | Country | Token Type, 'SpineDAO Approved Clinicians')\n- DATA LAYER / REVIEW WORKFLOW (center): Web Dashboard (Vignette display + Questionnaire) → Review Submission (4-section questionnaire, JSON) → Dual Storage (PostgreSQL + Object Storage) → Vignette Assignment Engine (Balanced allocation matrix, ≥4 reviewers/vignette, ≥4 reviews/vignette)\n- PROVENANCE LAYER / COMPENSATION (right): Claim Initiation (Reviewer requests payment) → Signature Verification (ed25519 on-chain proof) → SPINE Token Transfer (300 tokens/review, Token2022) → Solana Blockchain Mainnet (Immutable ledger: SBTs + Payment txns + Timestamps)"
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Methods: Patient Vignettes (Digital Twins)",
+      "content": "500 synthetic patient vignettes generated using a Python-based pipeline (fixed random seed for reproducibility), combining:\n- Clinician-curated corner cases (n=162): ensuring coverage of rare, decision-critical presentations\n- Constrained-random sampling (n=338): calibrated to approximate real-world clinical distributions\n\n37 vignettes excluded during automated quality control for ODI computation errors, retaining 463 for reviewer assessment.\n\nEach vignette structured as a standardized clinical summary in seven domains rendered as a two-column card:\n1. General Information (age, sex, height, weight, BMI, smoking status, referral source, surgery preference)\n2. Frailty and Comorbidities (FRAIL scale 0–5, past medical history including cancer, osteoporosis, rheumatoid arthritis)\n3. Social History (work status, heavy physical work, exercise habits)\n4. Pain and Symptoms (symptom duration in four categories, pain location, overall/back/leg pain scores 0–10, worst time and position, flexion relief, fever, balance issues, work accident)\n5. Neurologic Complaints (numbness/tingling, weakness, foot drop, bowel/bladder dysfunction, acute changes); ODI Disability Index (total score 0–100 and all ten domain scores)\n6. Treatment History (prior PT, NSAIDs, prescription pain meds, lifestyle modifications, other treatments—each graded as not tried/tried ≤50%/tried >50% improvement—plus prior lumbar surgery and injection history)"
+    },
+    {
+      "page": 7,
+      "type": "figure",
+      "title": "Figure 2: Illustrative Digital Twin Vignette Card (#VIGNETTE_485)",
+      "content": "Example vignette card showing two-column layout with all seven domains:\n- General Information: Age 77 years, Female, BMI 19, Height 154 cm, Weight 45 kg, Smoking: Never, Referral Source: Surgeon, Surgery Preference: Prefer to avoid surgery\n- Frailty & Comorbidities: Frailty Score 5/5 (Frail), Positive Domains: Fatigue, Resistance, Ambulation, Illness, Weight Loss; Past Medical History: None\n- Social History: Work Status: Retired, Heavy Physical Work: No, Regular Exercise: No\n- Pain & Symptoms: Symptom Duration: 3–12 months, Pain Location: Radiating below the knee, Pain Scores: Overall 6, Back 6, Leg 6, Worst Time: Night, Worst Position: Lying down, Pain Relief with Flexion: Yes, Fever: No, Balance Issues: No, Work Accident: No\n- Neurologic Complaints: Numbness/Tingling: Yes, Weakness: Yes, Foot Drop: No, Bowel/Bladder Issues: No, Acute B/B Changes: No\n- ODI Disability Index: ODI Total Score: 52/100; Domain Scores: Pain Intensity 3, Personal Care 3, Lifting 2, Walking 3, Sitting 2, Standing 3, Sleeping 2, Employment 3, Social Life 2, Traveling 4\n- Treatment History: Physical Therapy: Tried (≤50% improvement), NSAIDs: Tried (>50% improvement), Prescription Pain Meds: Tried (>50% improvement), Lifestyle Modifications: Not Tried, Other Treatments: Not Tried, Prior Lumbar Surgery: No, Injections: Other, SI joint × 3.0, Relief: >50%"
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "title": "Methods: Review Process and Questionnaire",
+      "content": "52 vetted spine specialists from 7 countries participated:\n- France n=30, USA n=16, Switzerland n=2, Mexico/Spain/Italy/Canada n=1 each\n- Specialties: orthopaedic surgery (n=33), neurosurgery (n=10), interventional pain management (n=10), physical therapy (n=2), rheumatology (n=1)\n\nCredentials verified prior to SBT issuance. Vignettes pre-assigned using balanced allocation matrix ensuring ≥4 independent reviews per vignette.\n\nReview dashboard displayed vignette card with disclaimer: 'Recommendations based on clinical history and patient-reported symptoms only. Physical examination findings and imaging studies (MRI, CT, X-rays) are not available for this assessment.'\n\nQuestionnaire comprised three sections:\nSection 1 – Vignette Quality Check: Reviewers could exclude implausible vignettes with coded reason (not realistic / clinical inconsistencies / missing critical information / other) + optional free-text.\nSection 2 – Detailed Clinical Analysis: Four treatment tiers as independent binary Yes/No decisions:\n  - Conservative Management (sub-options: PT, Pain Management, Activity Modification, Bracing, Medications)\n  - Interventional Procedures (sub-options: Epidural Steroid Injection, Facet Joint Injection, SI Joint Injection, Nerve Ablation)\n  - Surgical Consideration (free-text justification required)\n  - Surgical Emergency (free-text justification required)\nTiers were NOT mutually exclusive—reviewers could select any combination.\nSection 3 – Additional Assessment: Key decision factors (1–3 from structured list: ODI, Pain severity, Neurological symptoms, Symptom duration, Treatment response, Age/Frailty, Patient preference, Work/functional impact); Most likely diagnosis (free-text); Diagnostic reasoning (free-text)."
+    },
+    {
+      "page": 8,
+      "type": "text",
+      "title": "Methods: Statistical Analysis",
+      "content": "Treatment tiers analyzed as: (1) independent binary decisions; (2) hierarchical outcome variable (highest recommended tier: conservative=1 < interventional=2 < surgical=3 < emergency=4).\n\nInter-rater reliability: Gwet's AC1 (selected over Fleiss' kappa to mitigate kappa paradox). Binary consensus defined as ≥75% reviewer agreement per treatment tier per vignette.\n\nMixed-effects linear regression with reviewer random intercepts for all multivariate analyses (accounting for clustered data: multiple reviews nested within reviewers). Continuous predictors standardized (z-scored); binary predictors entered unstandardized.\n\nVariance decomposition: partitioned total variability into between-vignette, between-reviewer, and residual/interaction components. ICC quantified proportion of residual variance attributable to reviewer identity. Second model added specialty as fixed effect to estimate how much between-reviewer variance was explained by disciplinary training vs. individual practice style.\n\nVignette consensus phenotypes: k-means clustering (k=4, selected by silhouette analysis).\n\nAll analyses: Python (statsmodels, scipy, scikit-learn). No correction for multiple comparisons applied."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "title": "Results: Platform Performance",
+      "content": "- Total reviews collected: 2,115 over 37 days\n- 88% of submissions occurred within first 3 weeks (Day 21: 1,875 reviews)\n- Completed reviews: 2,066 (97.7% completion rate)\n- On 463 retained vignettes, 44 individual reviews excluded as clinically implausible:\n  - 'Unrealistic' n=28\n  - 'Inconsistent' n=14\n  - 'Incomplete' n=7\n- Final reviews for analysis: 1,917\n- Randomly generated vignettes excluded at higher rate than curated corner cases (8.9% vs 4.3%)\n- Average blockchain-automated compensation: $0.97 per review\n- Reviewer workload: mean 36.9 reviews/specialist (SD=19.0, range 4–89)\n- 22 of 52 reviewers active across both halves of the collection period"
+    },
+    {
+      "page": 10,
+      "type": "figure",
+      "title": "Figure 3: Review Collection Timeline",
+      "content": "Bar chart (daily reviews) overlaid with cumulative line chart over 37 days since launch. Key data points:\n- Total: 2,115 reviews\n- Day 21: 1,875 reviews (88% of total) — marked by dashed vertical line\n- Peak daily submissions appear around days 10–20, with daily counts reaching ~125–175\n- Submissions taper off after day 21 but continue through day 37\n- Demonstrates rapid data collection feasibility of the DLT platform"
+    },
+    {
+      "page": 10,
+      "type": "table",
+      "title": "Table 1: Vignette Characteristics (n=463)",
+      "content": "Variable | Value (n=463)\nAge (years), mean ± SD [range] | 52.7 ± 21.4 [18–90]\nSex (% male) | 51.2%\nBMI, mean ± SD | 25.8 ± 5.2\nODI total (0–100), mean ± SD | 49.6 ± 16.5\nPain score overall (0–10), mean ± SD | 7.3 ± 1.3\nSymptom duration < 1 week | 99 (21.4%)\nSymptom duration 1–4 weeks | 72 (15.6%)\nSymptom duration 3–12 months | 186 (40.2%)\nSymptom duration > 12 months | 106 (22.9%)\nAny neurological deficit | 129 (27.9%)\nNumbness/tingling | 111 (24.0%)\nWeakness | 41 (8.9%)\nFoot drop | 4 (0.9%)\nBowel/bladder dysfunction | 15 (3.2%)\nRed flags present | 110 (23.8%)\nPrior lumbar surgery | 44 (9.5%)\nPrior injections | 161 (34.8%)\nVignette source: corner cases | 155 (33.5%)\nVignette source: random | 308 (66.5%)"
+    },
+    {
+      "page": 11,
+      "type": "table",
+      "title": "Table 2: Variance Decomposition of Treatment Decisions",
+      "content": "Variance Source | Treatment Tier | Surgery Likelihood (0–10)\nBetween-vignette (patient) | 36.7% | 41.8%\nBetween-reviewer (clinician) | 19.2% | 26.3%\nResidual (interaction + noise) | 44.1% | 31.9%\n\nKey finding: Neither patient presentation nor clinician identity alone can predict a treatment recommendation. The largest variance component is the reviewer-vignette interaction, indicating that AI training data must capture diverse clinician responses to the same patients."
+    },
+    {
+      "page": 11,
+      "type": "table",
+      "title": "Table 3: Mixed-Effects Regression with Reviewer Random Intercepts",
+      "content": "Variable | Tier β | p | SL β | p\nNeurological deficit | 0.392 | <0.001 | 1.185 | <0.001\nSymptom duration | 0.118 | <0.001 | 0.328 | <0.001\nPain severity | 0.092 | <0.001 | 0.387 | <0.001\nPrior injection | 0.085 | 0.022 | 0.422 | <0.001\nPrior surgery | 0.107 | 0.067 | 0.781 | <0.001\nODI score | 0.061 | 0.013 | 0.176 | 0.019\nFrailty score | 0.021 | 0.228 | −0.007 | 0.897\nAge | 0.000 | 0.990 | −0.133 | 0.014\nRed flag | — | >0.9 | — | 0.77\nReviewer ICC | 0.188 | — | 0.261 | —\n\nNotes: β = standardized coefficient for continuous variables, unstandardized for binary. SL = surgery likelihood (0–10). ICC = intraclass correlation coefficient.\n\nAdditional findings:\n- Neurological findings showed graded clinical impact: mean treatment tier 2.16 (no deficits) → 2.56 (any deficit) → 2.83 (weakness) → 3.36 (foot drop), all p<0.001\n- Adding specialty as fixed effect reduced ICC from 0.188 to 0.155: disciplinary training explained only 18% of between-reviewer variance; 82% reflects individual practice style\n- Age was negative predictor of surgery likelihood (β=−0.13, p=0.01), reflecting risk-averse recommendations for elderly patients\n- Red flag status not independently predictive after controlling for neurological deficits (p>0.9)"
+    },
+    {
+      "page": 12,
+      "type": "table",
+      "title": "Table 4: Inter-Rater Agreement by Treatment Tier",
+      "content": "Treatment Tier | Prevalence | Observed Agr. | Gwet's AC1 | Interpretation | Consensus ≥75%\nConservative | 83.5% | 76.4% | 0.674 | Substantial | 85.1%\nInterventional | 65.0% | 58.9% | 0.247 | Fair | 68.9%\nSurgical | 42.8% | 59.1% | 0.198 | Fair | 70.4%\nEmergency | 4.2% | 93.0% | 0.924 | Almost perfect | 97.0%\n\nNote: Emergency AC1 (0.92) primarily reflects universal agreement that most vignettes are NOT emergencies (prevalence 4.2%), not that emergency decisions are straightforward when they arise. Interventional and surgical AC1 values (0.20–0.25) reflect genuine clinical equipoise."
+    },
+    {
+      "page": 13,
+      "type": "table",
+      "title": "Table 5: Vignette Consensus Phenotypes (k-means, k=4)",
+      "content": "Cluster | n (%) | Tier Distribution (C/I/S/E) | Mean SL | Tier SD | ≥75% Consensus | Neuro %\nSurgical convergence | 134 (29%) | 5/18/75/1 | 5.1 | 0.46 | 75% | 34%\nInterventional convergence | 171 (37%) | 11/64/24/0 | 2.6 | 0.48 | 41% | 20%\nConservative-leaning disagreement | 107 (23%) | 53/22/24/1 | 2.2 | 0.73 | 24% | 14%\nMaximum disagreement | 51 (11%) | 16/21/28/32 | 4.6 | 0.99 | 4% | 67%\n\nNote: Tier distribution shows % of reviews where each tier was the highest recommended (C=conservative, I=interventional, S=surgical, E=emergency). The Maximum Disagreement cluster (11%) had only 4% reaching consensus—the same vignette receiving 'conservative' from one reviewer and 'emergency' from another. These 51 vignettes had the highest neurological deficit prevalence (67%)."
+    },
+    {
+      "page": 13,
+      "type": "text",
+      "title": "Results: Specialty and Geographic Variation",
+      "content": "Surgical recommendation rates by specialty:\n- Orthopaedic surgeons: 47.7% of reviews (mean surgery likelihood 3.8/10, n=1,040 reviews)\n- Neurosurgeons: 36.0% (3.2/10, n=378 reviews)\n- Interventional pain specialists: 41.2% (3.1/10, n=417 reviews)\n- Physical therapists: 15.5% (1.2/10, n=71 reviews)\n\nOn shared vignettes (n=156): orthopaedic and neurosurgical recommendations correlated (r=0.25, p=0.002) but orthopaedic surgeons recommended surgery significantly more often (46% vs 34%, paired p=0.006).\n\nWithin-specialty AC1 for surgical recommendations: orthopaedics 0.14, neurosurgery 0.21 — most disagreement exists WITHIN, not between, specialties.\n\nGeographic comparison (French n=30/1,048 reviews vs American n=16/691 reviews):\n- Surgical rates: 41% vs 42% (p=0.73) — identical\n- Surgery likelihood: 3.35 vs 3.40 (p=0.75) — identical\n- Americans recommended interventional treatment more often (74% vs 60%, p<0.001)\n- After controlling for specialty and vignette features, country effect not significant (β=0.061, p=0.22) — workforce composition rather than practice culture drove the difference"
+    },
+    {
+      "page": 14,
+      "type": "figure",
+      "title": "Figure 4: Treatment Recommendations by Reviewer Specialty",
+      "content": "Grouped bar chart showing % of reviews recommending each treatment tier (Conservative, Interventional, Surgical, Emergency) by specialty:\n- Orthopaedic Surgery (n=1,040, Surgery likelihood: 3.8/10): Conservative 78%, Interventional 59%, Surgical 48%, Emergency 6%\n- Interventional Pain (n=417, Surgery likelihood: 3.1/10): Conservative 87%, Interventional 82%, Surgical 41%, Emergency 2%\n- Neurosurgery (n=378, Surgery likelihood: 3.2/10): Conservative 94%, Interventional 71%, Surgical 36%, Emergency 3%\n- Physical Therapy (n=71, Surgery likelihood: 1.2/10): Conservative 83%, Interventional 18%, Surgical 16%, Emergency ~0%\n\nKey observation: Physical therapists had the lowest surgical recommendation rate and surgery likelihood score. Orthopaedic surgeons had the highest surgical recommendation rate."
+    },
+    {
+      "page": 14,
+      "type": "text",
+      "title": "Results: Treatment Escalation Patterns",
+      "content": "Multi-tier design captured staged clinical reasoning:\n- 71.3% of reviews recommended multiple treatment tiers simultaneously\n- Mean 1.96 tiers/review\n- Dominant combinations:\n  - Conservative + Interventional: 32.6%\n  - Conservative + Interventional + Surgical: 22.1%\n  - Conservative only: 20.1%\n- Multi-tier recommendations associated with higher clinical severity (ODI, neurological deficits, symptom duration; all p<0.001)"
+    },
+    {
+      "page": 15,
+      "type": "text",
+      "title": "Discussion: DLT as Clinical Data Infrastructure",
+      "content": "Platform demonstrated feasibility, efficiency, and ability to produce clinically coherent data: >2,000 expert reviews from 52 specialists across 7 countries in 37 days.\n\nThree DLT advantages demonstrated:\n1. Credentialing: SBTs replace institutional trust with cryptographic proof. Non-transferable, so every review originates from the verified individual.\n2. Compensation: Smart-contract-automated payments eliminated institutional processing friction, executing instantly upon review submission with full traceability.\n3. Provenance: Immutable audit trail linking every clinical recommendation to a verified specialist with precise timestamping. As regulatory frameworks for AI in medicine evolve (e.g., EU AI Act), cryptographic data provenance may become a regulatory requirement.\n\nKey design decision: Clinical review content stored off-chain (PostgreSQL); blockchain recorded only identity, payment, and timestamp data. This hybrid architecture preserved blockchain provenance while avoiding privacy concerns of storing clinical content on a public ledger."
+    },
+    {
+      "page": 15,
+      "type": "text",
+      "title": "Discussion: Clinical Coherence as Platform Validation",
+      "content": "Clinical findings serve primarily as validation evidence for the platform. Neurological deficit, pain severity, symptom duration, and prior treatment failure all independently predicted treatment escalation—consistent with established clinical guidelines.\n\nNeurological findings showed graded response: numbness → weakness → foot drop mapped to progressively higher treatment tiers, mirroring established surgical indications.\n\nThis coherence emerged WITHOUT imaging data, suggesting history-based vignettes capture meaningful clinical signal.\n\nWeak predictive value of ODI (β=0.06) attributed to compressed ODI distribution in synthetic vignettes (mean 49.6, only 3% <20) rather than genuine clinical finding. Future vignette generations should calibrate ODI distributions against clinic-level data."
+    },
+    {
+      "page": 16,
+      "type": "text",
+      "title": "Discussion: Variance Decomposition and Implications for AI",
+      "content": "The three-component variance structure is the most important finding for AI development:\n- Largest component: reviewer-vignette interaction (44%) — represents how a specific clinician responds to a specific patient\n- This irreducible component means neither patient severity profiles nor clinician identity can fully predict a treatment recommendation\n- Training data must capture diverse clinician responses to the same patients, not just diverse patients seen by a few clinicians\n- A model trained on five orthopedic surgeons may achieve high internal accuracy but will misrepresent decisions of neurosurgeons, pain specialists, and even other orthopedic surgeons\n- Specialty explained only 18% of between-reviewer variance; 82% is attributable to individual practice style\n- 51 vignettes (11%) produced near-complete disagreement, with reviews spanning all four treatment tiers and only 4% reaching consensus"
+    },
+    {
+      "page": 16,
+      "type": "text",
+      "title": "Discussion: Limitations",
+      "content": "1. Vignettes were synthetic and lacked imaging data, physical examination findings, and contextual complexity of real patient encounters\n2. Absence of imaging represents a fundamental departure from real clinical decision-making and likely contributed to large interaction variance component\n3. ODI distribution was compressed (mean 49.6, only 3% <20), limiting discriminative power\n4. Reviewer panel concentrated in France (58%) and USA (31%); non-surgical specialties insufficiently powered (physical therapy n=2, rheumatology n=1)\n5. Confidence scale demonstrated ceiling effect limiting discriminative value within tiers\n6. Slight reviewer fatigue effect detected: mean tier drift 2.15→2.30 between first and last 10 reviews (p=0.016)\n7. Multiple comparisons performed without formal correction\n8. AC1 estimates reported without confidence intervals"
+    },
+    {
+      "page": 17,
+      "type": "text",
+      "title": "Discussion: Future Directions",
+      "content": "Dataset comprises structured treatment recommendations and ~50,000 words of bilingual free-text clinical reasoning, providing foundation for:\n- Predictive modeling\n- NLP of clinical justifications\n- Study of diagnostic variability (779 unique diagnostic labels, 0.4% full agreement)\n\nCritical next step: Transition from hand-crafted synthetic vignettes to vignettes generated from actual clinical data.\n\nSpineBase multicenter spine surgery registry: currently under active data collection through the same DLT infrastructure, provides source population for next-generation vignettes.\n\nA validated synthetic data pipeline using GaussianCopula generative models with a three-domain certification framework (fidelity, utility, privacy) and blockchain-anchored provenance has been developed and benchmarked on SpineBase registry data (ref 9: Challier et al., medRxiv 2026).\n\nFuture iterations should:\n- Expand reviewer panel to additional geographies and non-surgical specialties\n- Incorporate imaging data\n- Apply GaussianCopula pipeline to generate next-generation vignettes statistically faithful to real patient distributions\n\nPlatform architecture is domain-agnostic and could be adapted to other specialties or peer review of scientific publications."
+    },
+    {
+      "page": 18,
+      "type": "text",
+      "title": "Conclusions",
+      "content": "Spine Reviews represents a first attempt to bridge Data, Human Intelligence, and AI for spine care. DLT on Solana blockchain enabled rapid, global, cost-effective aggregation of expert clinical judgment. SBTs created an immutable, non-transferable credibility system tracking reviewer credentials and engagement.\n\nDataset clinical validity demonstrated by appropriate treatment escalation in response to neurological deficits, pain severity, and symptom duration—even without imaging data—supports its use as a foundation for training AI models.\n\nThree-component variance structure—patient presentation (37%), clinician practice style (19%), interaction (44%)—quantifies clinical equipoise inherent in spine care and establishes that meaningful predictive models require multi-disciplinary, multi-reviewer training data."
+    }
+  ],
+  "key_findings": [
+    "Platform collected 2,066 completed reviews (97.7% completion rate) from 52 specialists across 7 countries in 37 days at $0.97/review via blockchain-automated smart contract compensation.",
+    "Variance decomposition revealed three-component structure: 36.7% patient presentation, 19.2% reviewer practice style, 44.1% reviewer-vignette interaction — the largest component being the irreducible interaction term, critical for AI training data design.",
+    "Neurological deficit was the strongest predictor of treatment escalation (β=0.39, p<0.001), followed by symptom duration (β=0.12) and pain severity (β=0.09), confirming clinical coherence of the dataset.",
+    "Neurological findings showed graded clinical impact: mean treatment tier 2.16 (no deficits) → 2.56 (any deficit) → 2.83 (weakness) → 3.36 (foot drop), all p<0.001.",
+    "Gwet's AC1 inter-rater agreement: almost perfect for emergency decisions (0.92), substantial for conservative (0.67), fair for interventional (0.25) and surgical (0.20), reflecting genuine clinical equipoise in intermediate tiers.",
+    "Specialty explained only 18% of between-reviewer variance (ICC reduced from 0.188 to 0.155 when specialty added as fixed effect); 82% of between-reviewer variance reflects individual practice style.",
+    "Orthopaedic surgeons recommended surgery in 47.7% of reviews vs 36.0% for neurosurgeons, 41.2% for interventional pain, 15.5% for physical therapists; within-specialty AC1 for surgical recommendations was low (orthopaedics 0.14, neurosurgery 0.21), indicating most disagreement is within, not between, specialties.",
+    "11% of vignettes (n=51) produced near-complete disagreement across all four treatment tiers with only 4% reaching consensus — same presentation interpreted as conservative by one specialist and emergency by another.",
+    "French vs American reviewers showed identical surgical rates (41% vs 42%, p=0.73); apparent difference in interventional recommendations (60% vs 74%) was explained by workforce composition, not practice culture (β=0.061, p=0.22 after adjustment).",
+    "71.3% of reviews recommended multiple treatment tiers simultaneously (mean 1.96 tiers/review), capturing staged clinical reasoning.",
+    "Randomly generated vignettes were excluded as implausible at higher rate than curated corner cases (8.9% vs 4.3%), validating the value of clinician-curated vignette design.",
+    "Dataset contains ~50,000 words of bilingual free-text clinical reasoning and 779 unique diagnostic labels (0.4% full agreement), providing foundation for NLP and diagnostic variability studies.",
+    "SpineBase multicenter spine surgery registry is under active data collection through the same DLT infrastructure, with a validated GaussianCopula synthetic data pipeline developed and benchmarked (Challier et al., medRxiv 2026).",
+    "Slight reviewer fatigue effect detected: mean tier drift 2.15→2.30 between first and last 10 reviews (p=0.016).",
+    "Platform is domain-agnostic and could be adapted to other medical specialties or peer review of scientific publications."
+  ],
+  "document_date": "2026-04-13",
+  "milestones": [
+    {
+      "title": "Spine Reviews Platform First Deployment",
+      "description": "First deployment of the Spine Reviews DLT-based crowdsourcing platform on Solana blockchain, collecting expert treatment recommendations on 500 synthetic LBP patient vignettes from 52 specialists across 7 countries.",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "medRxiv preprint doi: https://doi.org/10.64898/2026.04.11.26350678; this version posted April 13, 2026.",
+      "page": 1
+    },
+    {
+      "title": "Review Collection Period (37 days)",
+      "description": "Platform collected 2,115 total reviews (2,066 completed, 97.7%) over a 37-day data collection period, with 88% of submissions occurring within the first 3 weeks.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "The platform collected 2,115 reviews over 37 days, with 88% of submissions occurring within the first three weeks.",
+      "page": 9
+    },
+    {
+      "title": "SpineBase Registry Active Data Collection",
+      "description": "SpineBase multicenter spine surgery registry is currently under active data collection through the same DLT infrastructure, providing the source population for next-generation vignettes generated from actual clinical data.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "in_progress",
+      "category": "research",
+      "source_quote": "The SpineBase multicenter spine surgery registry, currently under active data collection through the same DLT infrastructure, provides the source population for this approach.",
+      "page": 17
+    },
+    {
+      "title": "GaussianCopula Synthetic Data Pipeline Developed and Benchmarked",
+      "description": "A validated synthetic data pipeline using GaussianCopula generative models with a three-domain certification framework (fidelity, utility, privacy) and blockchain-anchored provenance has been developed and benchmarked on SpineBase registry data.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "A validated synthetic data pipeline using GaussianCopula generative models with a three-domain certification framework (fidelity, utility, privacy) and blockchain-anchored provenance has been developed and benchmarked on SpineBase registry data.",
+      "page": 17
+    },
+    {
+      "title": "Challier et al. Synthetic Data Methodology Paper Published on medRxiv",
+      "description": "Companion paper describing validated synthetic data generation from a multicenter spine surgery registry (methodology and benchmark) published on medRxiv in 2026.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Challier V, Jacquemin C, Diebo B, Dehouche N, Denisov A, Cristini J, et al. Validated synthetic data generation from a multicenter spine surgery registry: methodology and benchmark. medRxiv. 2026. doi:10.64898/2026.04.07.26350316",
+      "page": 19
+    },
+    {
+      "title": "Next-Generation Vignettes from Real Clinical Data (Planned)",
+      "description": "Planned transition from hand-crafted synthetic vignettes to vignettes generated from actual SpineBase clinical data using the GaussianCopula pipeline, producing digital twins statistically faithful to real patient distributions while preserving privacy.",
+      "date": "future",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "A critical next step is the transition from hand-crafted synthetic vignettes to vignettes generated from actual clinical data.",
+      "page": 17
+    },
+    {
+      "title": "Expanded Reviewer Panel and Imaging Integration (Planned)",
+      "description": "Future iterations planned to expand the reviewer panel to additional geographies and non-surgical specialties, and to incorporate imaging data into vignettes.",
+      "date": "future",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "Future iterations should also expand the reviewer panel to additional geographies and non-surgical specialties, and incorporate imaging data.",
+      "page": 17
+    },
+    {
+      "title": "AI Predictive Model Development (Planned)",
+      "description": "Planned development of predictive models for LBP treatment pathways using the collected dataset as training data, leveraging the multi-disciplinary, multi-reviewer structure to capture clinical equipoise.",
+      "date": "future",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "The dataset...provides a foundation for predictive modeling, natural language processing of clinical justifications, and study of diagnostic variability.",
+      "page": 17
+    }
+  ]
+}
