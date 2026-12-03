@@ -1,0 +1,110 @@
+{
+  "file_path": "/kissr-agonists-results",
+  "extraction_version": 2,
+  "document_type": "experiment_report",
+  "relevance": "high",
+  "summary": "This is a final in vitro pharmacology report (Study No. 100081197) conducted by Eurofins Cerep for sponsor Molecule AG, testing two compounds (C1-01-DMSO and C1-02-DMSO) for agonist activity at the KiSS1/GPR54 (h) receptor using Gq cellular functional assays. Both compounds demonstrated potent agonist activity at the human GPR54 receptor with EC50 values of 1.1E-08 M, comparable to the reference agonist Metastin 45-54 (EC50 = 1.4E-09 M). The experimental period was November 19–25, 2026.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Study Cover Page & References",
+      "content": "Final Report: In Vitro Pharmacology: Gq Cellular Functional Assays – Study of Several Compounds for Agonist Activity. Study ID: FR095-0058300. Study Number: 100081197. Date: November 26, 2026. Conducted by Eurofins Discovery (Eurofins Cerep). Sponsor: Molecule AG, 8212 Neuhausen am Rheinfall, Switzerland (contact: Rafael Rolli). Technical contact: Philippe DUPUIS, Ph.D., Principal Scientist, Pharmacology, Eurofins Cerep, France. Experimental period: November 19, 2026 – November 25, 2026."
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Study Summary – Design and Measurements",
+      "content": "Purpose: To test 4 compounds in cellular and nuclear receptor functional assays. Study Design: 4 compounds were tested at several concentrations for IC50 or EC50 determination. Measurements: Cellular agonist effect was calculated as a % of control response to a known reference agonist for each target; cellular antagonist effect was calculated as a % inhibition of control reference agonist response for each target. Significance threshold: Results showing inhibition or stimulation >50% are considered significant."
+    },
+    {
+      "page": 5,
+      "type": "table",
+      "title": "Summary Results – EC50 for Compound C1-01-DMSO and C1-02-DMSO at KiSS1/GPR54 (h)",
+      "content": "Compound C1-01-DMSO: Assay = KiSS1/GPR54 (h) (agonist effect); EC50 = 1.1E-08 M; nH = 0.8. Compound C1-02-DMSO: Assay = KiSS1/GPR54 (h) (agonist effect); EC50 = 1.1E-08 M; nH = 0.9. Both compounds show significant agonist activity at the human KiSS1/GPR54 receptor at nanomolar concentrations."
+    },
+    {
+      "page": 6,
+      "type": "table",
+      "title": "Test Compound Details",
+      "content": "C1-01-DMSO: Compound ID 100081197-5, Reference Number VP00013263, Batch per CoA, FW/MW = 1315.65, Purity = 100.0%, Received as Powder, Stock solution 1.E-02 M DMSO. C1-02-DMSO: Compound ID 100081197-6, Reference Number VP00008363, Batch per CoA, FW/MW = 1373.54, Purity = 100.0%, Received as Powder, Stock solution 1.E-02 M DMSO. Reference compounds were tested concurrently and compared to historical values per Eurofins validation SOP."
+    },
+    {
+      "page": 7,
+      "type": "figure",
+      "title": "Figure 1: Histogram for KiSS1/GPR54 (h) (agonist effect) – pEC50 comparison",
+      "content": "Bar histogram showing pEC50 (M) values for C1-01-DMSO and C1-02-DMSO at KiSS1/GPR54 (h). Both compounds show pEC50 values of approximately 7.96 (corresponding to EC50 ~1.1E-08 M), plotted on a scale from 3.0 to 9.0. Figure 2 is redacted."
+    },
+    {
+      "page": 8,
+      "type": "table",
+      "title": "Detailed Concentration-Response Data: C1-01-DMSO on KiSS1/GPR54 (h)",
+      "content": "Compound: C1-01-DMSO (ID: 100081197-5). EC50 = 1.1E-08 M, nH = 0.8. Concentration-response data (% of Control Agonist Response, duplicate measurements and mean):\n- 5.08E-10 M: 1st=-1.3, 2nd=-0.3, Mean=-0.8\n- 1.52E-09 M: 1st=8.0, 2nd=10.1, Mean=9.0\n- 4.57E-09 M: 1st=32.5, 2nd=24.9, Mean=28.7\n- 1.37E-08 M: 1st=49.4, 2nd=49.1, Mean=49.2\n- 4.12E-08 M: 1st=73.2, 2nd=70.3, Mean=71.7\n- 1.23E-07 M: 1st=87.8, 2nd=81.2, Mean=84.5\n- 3.7E-07 M: 1st=98.0, 2nd=95.6, Mean=96.8\n- 1.11E-06 M: 1st=99.1, 2nd=93.4, Mean=96.2\n- 3.33E-06 M: 1st=97.9, 2nd=95.7, Mean=96.8\n- 1.0E-05 M: 1st=98.6, 2nd=93.1, Mean=95.9\nCurve parameters: Top=99, Bottom=-9, nH=0.8, EC50=1.1E-8. Full agonist behavior with plateau ~96-97% of control."
+    },
+    {
+      "page": 8,
+      "type": "table",
+      "title": "Detailed Concentration-Response Data: C1-02-DMSO on KiSS1/GPR54 (h)",
+      "content": "Compound: C1-02-DMSO (ID: 100081197-6). EC50 = 1.1E-08 M, nH = 0.9. Concentration-response data (% of Control Agonist Response, duplicate measurements and mean):\n- 5.08E-10 M: 1st=-0.5, 2nd=-1.6, Mean=-1.0\n- 1.52E-09 M: 1st=7.8, 2nd=5.9, Mean=6.8\n- 4.57E-09 M: 1st=23.3, 2nd=22.1, Mean=22.7\n- 1.37E-08 M: 1st=51.5, 2nd=44.9, Mean=48.2\n- 4.12E-08 M: 1st=66.8, 2nd=63.5, Mean=65.2\n- 1.23E-07 M: 1st=79.4, 2nd=79.8, Mean=79.6\n- 3.7E-07 M: 1st=86.3, 2nd=90.5, Mean=88.4\n- 1.11E-06 M: 1st=90.7, 2nd=89.6, Mean=90.1\n- 3.33E-06 M: 1st=88.5, 2nd=85.9, Mean=87.2\n- 1.0E-05 M: 1st=90.0, 2nd=86.8, Mean=88.4\nCurve parameters: Top=90, Bottom=-7, nH=0.9, EC50=1.1E-8. Partial agonist behavior with plateau ~88-90% of control."
+    },
+    {
+      "page": 9,
+      "type": "table",
+      "title": "Reference Agonist Results – KiSS1/GPR54 (h)",
+      "content": "Reference compound: Metastin 45-54. Assay: KiSS1/GPR54 (h) (agonist effect). EC50 = 1.4E-09 M, nH = 1.1. This reference agonist was used as the positive control (0.5 µM for control response). Test compounds C1-01-DMSO and C1-02-DMSO show approximately 8-fold lower potency than Metastin 45-54 at the same receptor."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "title": "Results Interpretation Guide",
+      "content": "Significance thresholds for in vitro pharmacology: >50% stimulation or inhibition = significant effect; 25–50% = weak to moderate effect; <25% = not significant (attributable to signal variability). EC50/IC50 values are determined from concentration-response curves at the 50% threshold."
+    },
+    {
+      "page": 11,
+      "type": "table",
+      "title": "Materials and Methods – Experimental Conditions for KiSS1/GPR54 Assay",
+      "content": "Assay: KiSS1/GPR54 (h) (agonist effect). Source: Human recombinant (RBL cells). Stimulus: None (0.5 µM of Metastin 45-54 for control). Incubation: Room temperature (RT). Measured Component: Intracellular [Ca2+]. Detection Method: Fluorimetry. Bibliography reference: 1518 (Colledge WH, 2004, Trends Endocrinol. Metab. 15: 448-53). The assay measures Gq-coupled receptor activation via intracellular calcium mobilization in human recombinant RBL cells."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "title": "Analysis Methods",
+      "content": "Results expressed as % of control agonist response (measured/control × 100) or % inhibition (100 - measured/control × 100). EC50 and IC50 determined by non-linear regression using Hill equation: Y = D + [(A-D)/(1+(C/C50)^nH)]. Analysis performed using Cerep Hill software, validated against SigmaPlot 4.0. Apparent dissociation constants (KB) for antagonists calculated using modified Cheng-Prusoff equation: KB = IC50 / (1 + A/EC50A)."
+    }
+  ],
+  "key_findings": [
+    "Both test compounds (C1-01-DMSO and C1-02-DMSO) demonstrate potent agonist activity at the human KiSS1/GPR54 receptor with EC50 = 1.1E-08 M (11 nM) for both compounds.",
+    "C1-01-DMSO shows full agonist behavior at GPR54, reaching ~96-97% of control agonist response at saturating concentrations (nH = 0.8, Top = 99%).",
+    "C1-02-DMSO shows partial agonist behavior at GPR54, reaching ~88-90% of control agonist response at saturating concentrations (nH = 0.9, Top = 90%).",
+    "Reference agonist Metastin 45-54 has EC50 = 1.4E-09 M (1.4 nM) at KiSS1/GPR54 (h); test compounds are approximately 8-fold less potent than the endogenous reference peptide.",
+    "Assay system: Human recombinant KiSS1/GPR54 expressed in RBL cells; Gq-coupled calcium mobilization measured by fluorimetry — a validated functional assay for Gq-pathway agonism.",
+    "Both compounds were received as powders with 100% purity (per CoA) and dissolved in DMSO at 10 mM stock concentration.",
+    "C1-01-DMSO has MW = 1315.65 Da; C1-02-DMSO has MW = 1373.54 Da — both are high molecular weight compounds consistent with peptide or peptide-like structures.",
+    "Duplicate measurements show good reproducibility across the concentration-response curves for both compounds.",
+    "Study conducted under Eurofins Cerep Quality Control Unit oversight; results verified by QA statement.",
+    "Sponsor is Molecule AG (Switzerland), suggesting early-stage drug discovery targeting the KiSS1/GPR54 (kisspeptin receptor) pathway."
+  ],
+  "document_date": "2026-11-26",
+  "milestones": [
+    {
+      "title": "In Vitro GPR54 Agonist Assay Completed",
+      "description": "Eurofins Cerep completed Gq cellular functional assay testing of compounds C1-01-DMSO and C1-02-DMSO for agonist activity at human KiSS1/GPR54 receptor, with EC50 determination via concentration-response curves.",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Experimental period November 19, 2026 - November 25, 2026",
+      "page": 2
+    },
+    {
+      "title": "Final Report Issued",
+      "description": "Eurofins Cerep issued the final report (Version 1) for Study No. 100081197, documenting EC50 values for two GPR54 agonist compounds tested for Molecule AG.",
+      "date": "2026-11-26",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "FINAL REPORT- Study No. 100081197- Version 1 - November 26, 2026",
+      "page": 1
+    }
+  ]
+}

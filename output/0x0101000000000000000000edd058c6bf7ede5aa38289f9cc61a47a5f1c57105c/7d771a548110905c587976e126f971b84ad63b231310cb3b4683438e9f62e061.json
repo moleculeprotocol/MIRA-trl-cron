@@ -1,0 +1,112 @@
+{
+  "file_path": "/ox2r-agonists-results",
+  "extraction_version": 2,
+  "document_type": "experiment_report",
+  "relevance": "high",
+  "summary": "This is a final in vitro pharmacology report (Study No. 100081197) conducted by Eurofins Cerep for sponsor Molecule AG, testing two compounds (OX2R-004 and OX2R-004-S1) for agonist activity at the human OX2 (orexin-2) receptor using a Gq cellular functional (calcium mobilization) assay. Both compounds showed no calculable EC50 (N.C.) and produced less than 25% effect across all tested concentrations (5.08E-10 M to 1.0E-05 M), indicating no significant agonist activity at OX2(h). The reference agonist orexin-B yielded an EC50 of 1.3E-08 M (nH=1.3), validating the assay.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Study Cover Page & Identification",
+      "content": "Final Report: In Vitro Pharmacology: Gq Cellular Functional Assays – Study of Several Compounds for Agonist Activity. Study ID: FR095-0058300. Study Number: 100081197. Date: November 26, 2026. Confidential. Conducted by Eurofins Discovery."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Study References and Experimental Period",
+      "content": "Study title: In Vitro Pharmacology: Gq Cellular Functional Assays – Study of Several Compounds for Agonist Activity. Study number: 100081197 (Final Report, November 26, 2026). Study ID: FR095-0058300. Experimental period: November 19, 2026 – November 25, 2026. Technical contact: Philippe DUPUIS, Ph.D., Principal Scientist, Pharmacology, Eurofins Cerep, France. Study sponsor: Molecule AG, 8212 Neuhausen am Rheinfall, Switzerland (contact: Rafael Rolli)."
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Study Summary – Design, Measurements, and Results Overview",
+      "content": "Study Design: 4 compounds were tested at several concentrations for IC50 or EC50 determination. Measurements: Cellular agonist effect was calculated as % of control response to a known reference agonist for each target; cellular antagonist effect was calculated as % inhibition of control reference agonist response. Results: Results showing inhibition or stimulation >50% are considered significant. Such effects were observed (details redacted in summary tables). Only calculable IC50 and EC50 values are reported. Note: Summary result tables are redacted in this version of the document."
+    },
+    {
+      "page": 6,
+      "type": "table",
+      "title": "Test Compounds – Identity and Properties",
+      "content": "Two test compounds were evaluated:\n1. Client Compound ID: OX2R-004 | Compound ID: 100081197-3 | Reference Number: VP00013228 | Batch: per CoA | FW: 1980.14 | MW: 1980.14 | Purity: 100.0% | Received Form: Powder | Stock solution: 1.E-02 M PBS | Flag: –\n2. Client Compound ID: OX2R-004-S1 | Compound ID: 100081197-4 | Reference Number: VP00013239 | Batch: per CoA | FW: 2022.0 | MW: 2022.0 | Purity: 100.0% | Received Form: Powder | Stock solution: 1.E-02 M PBS | Flag: –\nBoth compounds are high molecular weight (>1980 Da), likely peptides, received as powders and dissolved in PBS. Reference compounds were tested concurrently and validated against historical Eurofins values."
+    },
+    {
+      "page": 7,
+      "type": "figure",
+      "title": "Figure 2 – Histogram for OX2(h) Agonist Effect (pEC50)",
+      "content": "Histogram showing pEC50 (M) values for OX2R-004 and OX2R-004-S1 on the human OX2 receptor (agonist effect). Both compounds are labeled 'N.C.' (not calculable) across the pEC50 range of 3.0–9.0. No bars are visible, confirming absence of measurable agonist activity for either compound. Figure 1 (likely a dose-response table or curve for other compounds) is redacted."
+    },
+    {
+      "page": 9,
+      "type": "table",
+      "title": "EC50 Determination Results – OX2R-004 and OX2R-004-S1 on OX2(h)",
+      "content": "Target: OX2(h) (agonist effect)\n\nCompound 100081197-3 (OX2R-004): EC50 = N.C. (not calculable), nH = n/a\n  Concentration-response data (% of Control Agonist Response, 1st / 2nd / Mean):\n  5.08E-10 M: -0.8 / -0.3 / -0.6\n  1.52E-09 M: -0.2 / 0.1 / -0.1\n  4.57E-09 M: -0.2 / -0.3 / -0.2\n  1.37E-08 M: -0.2 / -0.2 / -0.2\n  4.12E-08 M: -0.9 / 0.0 / -0.5\n  1.23E-07 M: -0.7 / -0.9 / -0.8\n  3.7E-07 M: -1.1 / -0.2 / -0.7\n  1.11E-06 M: -0.6 / -1.0 / -0.8\n  3.33E-06 M: -0.1 / -0.3 / -0.2\n  1.0E-05 M: -0.4 / -0.2 / -0.3\n\nCompound 100081197-4 (OX2R-004-S1): EC50 = N.C. (not calculable), nH = n/a\n  Concentration-response data (% of Control Agonist Response, 1st / 2nd / Mean):\n  5.08E-10 M: -0.4 / -0.6 / -0.5\n  1.52E-09 M: -0.1 / -0.1 / -0.1\n  4.57E-09 M: -0.2 / -0.2 / -0.2\n  1.37E-08 M: -0.3 / -0.6 / -0.5\n  4.12E-08 M: 0.0 / -0.2 / -0.1\n  1.23E-07 M: -0.9 / -0.9 / -0.9\n  3.7E-07 M: -0.6 / 0.6 / 0.0\n  1.11E-06 M: -0.3 / 0.1 / -0.1\n  3.33E-06 M: 0.2 / -0.6 / -0.2\n  1.0E-05 M: -0.3 / -0.3 / -0.3\n\nNote: N.C. = EC50 value not calculable; concentration-response curve shows less than 25% effect at the highest validated testing concentration (1.0E-05 M). All mean responses are near zero (range: -0.9 to 0.0%), well below the 25% significance threshold."
+    },
+    {
+      "page": 9,
+      "type": "table",
+      "title": "Reference Agonist Results – OX2(h)",
+      "content": "Reference compound for OX2(h) agonist effect assay:\n  Compound: orexin-B\n  EC50: 1.3E-08 M (13 nM)\n  nH (Hill slope): 1.3\nThis validates the assay system; orexin-B is the endogenous agonist for OX2 receptor and shows robust activity at 13 nM, confirming assay sensitivity."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "title": "Results Interpretation Guide",
+      "content": "Significance thresholds for in vitro pharmacology results:\n- >50% stimulation or inhibition: significant effect, warrants EC50/IC50 determination\n- 25–50%: weak to moderate effect, may require confirmation\n- <25%: not considered significant; attributable to signal variability around control level\nBoth test compounds showed all responses <25% (maximum mean response magnitude ~0.9%), classifying them as having no significant agonist activity at OX2(h)."
+    },
+    {
+      "page": 11,
+      "type": "table",
+      "title": "Experimental Conditions – OX2(h) Agonist Assay",
+      "content": "Assay: OX2(h) (agonist effect)\nSource: Human recombinant (293-h cells)\nStimulus: None (1 µM orexin-B used as control)\nIncubation: Room temperature (RT)\nMeasured Component: Intracellular [Ca2+]\nDetection Method: Fluorimetry\nBibliography reference: 890 (Ammoun, S. et al. (2003), J. Pharmacol. Exp. Ther., 305: 507–514)\nThis is a Gq-coupled receptor calcium mobilization assay using HEK293 cells stably expressing human OX2 receptor."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "title": "Analysis Methods",
+      "content": "Results expressed as % of control agonist response: (measured response / control response) × 100. EC50 and IC50 determined by non-linear regression using Hill equation: Y = D + [(A-D) / (1 + (C/C50)^nH)], where Y = response, A = left asymptote, D = right asymptote, C = compound concentration, C50 = EC50 or IC50, nH = slope factor. Analysis performed using Cerep Hill software, validated against SigmaPlot 4.0. Antagonist KB calculated using modified Cheng-Prusoff equation: KB = IC50 / (1 + (A/EC50A))."
+    }
+  ],
+  "key_findings": [
+    "Both test compounds OX2R-004 and OX2R-004-S1 showed NO agonist activity at the human OX2 (orexin-2) receptor across a 10-point concentration range from ~0.5 nM to 10 µM.",
+    "EC50 values for both compounds were not calculable (N.C.) as concentration-response curves showed less than 25% effect at the highest tested concentration (1.0E-05 M = 10 µM).",
+    "All mean % of control agonist responses for both compounds were near zero (range approximately -0.9% to 0.0%), well below the 25% significance threshold.",
+    "The assay was validated by the reference agonist orexin-B, which produced an EC50 of 1.3E-08 M (13 nM) with Hill slope nH = 1.3, consistent with expected pharmacology.",
+    "Assay system: human recombinant OX2 receptor expressed in HEK293-h cells; readout is intracellular calcium mobilization (fluorimetry), a Gq-pathway functional assay.",
+    "Test compounds are high molecular weight (MW ~1980 and ~2022 Da), consistent with peptide-based molecules, received as powders at 100% purity and dissolved in PBS at 10 mM stock.",
+    "Study sponsor is Molecule AG (Switzerland); study conducted by Eurofins Cerep (France) under study number 100081197, experimental period November 19–25, 2026.",
+    "The study tested 4 compounds total, but only 2 (OX2R-004 and OX2R-004-S1) are visible in the unredacted portions; results for the other 2 compounds are redacted."
+  ],
+  "document_date": "2026-11-26",
+  "milestones": [
+    {
+      "title": "In Vitro OX2 Agonist Assay Conducted",
+      "description": "Eurofins Cerep conducted Gq cellular functional assays testing OX2R-004 and OX2R-004-S1 (and 2 other compounds) for agonist activity at the human OX2 receptor using intracellular calcium fluorimetry in HEK293-h cells.",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Experimental period November 19, 2026 - November 25, 2026",
+      "page": 2
+    },
+    {
+      "title": "In Vitro OX2 Agonist Assay Completed",
+      "description": "Experimental work for Study No. 100081197 concluded on November 25, 2026.",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Experimental period November 19, 2026 - November 25, 2026",
+      "page": 2
+    },
+    {
+      "title": "Final Report Issued",
+      "description": "Eurofins Cerep issued the final report (Version 1) for Study No. 100081197 on November 26, 2026, reporting no agonist activity for OX2R-004 and OX2R-004-S1 at OX2(h).",
+      "date": "2026-11-26",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "FINAL REPORT- Study No. 100081197- Version 1 - November 26, 2026",
+      "page": 1
+    }
+  ]
+}
