@@ -1,0 +1,88 @@
+{
+  "file_path": "/selectivity-assay-for-c1-01-and-c1-02",
+  "extraction_version": 2,
+  "document_type": "experiment_report",
+  "relevance": "high",
+  "summary": "This is a Eurofins DiscoverX gpcrSCAN study report (Order ID: US073-0039536-O, dated December 2, 2026) commissioned by Molecule AG. Two compounds (C1-01 and C1-02) were profiled as agonists at the NPFFR1 receptor using a cAMP biosensor assay, with the endogenous peptide RFRP-3 (human) serving as a positive control. Both test compounds showed agonist activity at NPFFR1 with EC50 values in the low micromolar range (~4.15 µM), compared to the reference peptide RFRP-3 with an EC50 of ~5.77 nM.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Study Report Cover Page",
+      "content": "Study Report commissioned by Rafael Rolli at Molecule AG. Report Date: 12/2/2026. Order ID: US073-0039536-O. Service: gpcrSCAN. Number of Compounds Tested: 2. Number of Assays Tested: 1. Conducted by Eurofins DiscoverX, LLC (Fremont, CA). Study Director: Luke Oostdyk, Ph.D."
+    },
+    {
+      "page": 2,
+      "type": "table",
+      "title": "Report Summary – Compound Activity at NPFFR1 (cAMP Agonist Assay)",
+      "content": "Objective: Agonist Secondary Screen. Assay: cAMP Agonist at NPFFR1, 0.1% BSA conditions. Three entries reported (including reference control):\n\n1. RFRP-3 (human) [positive control]: EC50 = 0.0057715 µM (5.77 nM), Hill = 1.46, Curve Bottom = 13.54, Curve Top = 101.71, Max Response = 101.02%\n2. C1-01 [test compound]: EC50 = 4.1496 µM, Hill = 6.09, Curve Bottom = -2.71, Curve Top = 93.66, Max Response = 93.66%\n3. C1-02 [test compound]: EC50 = 4.1734 µM, Hill = 5.52, Curve Bottom = -8.61, Curve Top = 89.21, Max Response = 89.21%\n\nAll results are EC50 values in µM units. Both test compounds are partial agonists relative to RFRP-3 (human), achieving ~89–94% of maximal response. The EC50 of C1-01 and C1-02 is approximately 720-fold weaker than the reference peptide RFRP-3."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Technology Principle – cAMP Secondary Messenger Pathway (EFC Assay)",
+      "content": "DiscoverX uses cell lines stably expressing non-tagged GPCRs that endogenously signal through cAMP. The HitHunter® cAMP assay monitors GPCR activation via Gi and Gs secondary messenger signaling using Enzyme Fragment Complementation (EFC) with β-galactosidase (β-Gal) as the functional endpoint. ED-cAMP competes with endogenously generated cAMP for binding to an anti-cAMP antibody; active β-Gal is formed from unbound ED-cAMP and generates a chemiluminescent signal read on a PerkinElmer Envision instrument. This is a homogenous, non-imaging assay format."
+    },
+    {
+      "page": 3,
+      "type": "diagram",
+      "title": "cAMP EFC Assay Mechanism Diagram",
+      "content": "Diagram illustrating the cAMP secondary messenger pathway: Ligand binds GPCR → G-protein activation → Adenylate Cyclase → ATP → cAMP. Endogenous cAMP competes with ED-cAMP for anti-cAMP antibody binding. Unbound ED-cAMP complements with EA to form active β-Gal enzyme, which converts chemiluminescent substrate to generate a light signal. Higher cAMP = less signal (for Gi); lower cAMP = more signal."
+    },
+    {
+      "page": 4,
+      "type": "table",
+      "title": "Profile Overview – Project Description",
+      "content": "Product: GPCR\nAssays: 1\n# Compounds: 2\n# Datapoints: 40\nTargets: NPFFR1 - cAMP - Agonist\n\nEurofins DiscoverX was contracted by Dr. Rafael Rolli at Molecule AG to profile 2 compounds with 1 selected assay."
+    },
+    {
+      "page": 5,
+      "type": "text",
+      "title": "Assay Design: GPCR cAMP Modulation – Cell Handling and Protocol",
+      "content": "Cell Handling: cAMP Hunter cell lines expanded from freezer stocks; seeded in 20 µL into white-walled 384-well microplates; incubated at 37°C prior to testing. cAMP modulation determined using DiscoverX HitHunter cAMP XS+ assay.\n\nGs Agonist Format: Cells incubated with sample; media replaced with 15 µL HBSS/10mM Hepes; 4X sample added (5 µL); incubated at 37°C for 30 minutes; final vehicle concentration 1%.\n\nGi Agonist Format: Cells incubated with sample + EC80 forskolin; media replaced with 10 µL HBSS/10mM Hepes; 5 µL 4X sample added; 5 µL 4X EC80 forskolin added; incubated at 37°C for 30 minutes; final vehicle concentration 1%.\n\nSignal Detection: 5 µL cAMP XS+ Ab reagent + 20 µL cAMP XS+ ED/CL lysis cocktail (1 hr RT); then 20 µL cAMP XS+ EA reagent (2 hrs RT); read on PerkinElmer Envision for chemiluminescence.\n\nData Analysis: CBIS data analysis suite (ChemInnovation, CA). % Activity (Gs agonist) = 100% × (mean RLU test – mean RLU vehicle) / (mean RLU MAX – mean RLU vehicle). % Activity (Gi agonist) = 100% × (1 – (mean RLU test – mean RLU MAX) / (mean RLU vehicle – mean RLU MAX)).\n\nNote: NPFFR1 cAMP assay used 15 µM Forskolin (Gi format)."
+    },
+    {
+      "page": 6,
+      "type": "figure",
+      "title": "Figure 1: Control Dose-Response Curve – RFRP-3 (human) at NPFFR1",
+      "content": "Control dose-response curve for RFRP-3 (human) at NPFFR1 cAMP Agonist assay. Data normalized to maximal and minimal response in presence of control compound and vehicle respectively.\n\nQuantitative parameters from graph: Max = 101.71%, Slope (Hill) = 1.456, EC50 = 0.005772 µM (5.77 nM), Min = 13.53%.\n\nCurve shows a well-defined sigmoidal dose-response from ~1e-5 µM to 0.10 µM. This validates the assay system with a potent endogenous peptide reference. Gi cAMP assay used 15 µM Forskolin for NPFFR1."
+    },
+    {
+      "page": 7,
+      "type": "figure",
+      "title": "Figure 2: Compound Activity – C1-01 and C1-02 at NPFFR1 (cAMP Agonist)",
+      "content": "Dose-response curves for test compounds C1-01 and C1-02 at NPFFR1 cAMP Agonist assay. Data normalized to maximal and minimal response of control ligand and vehicle.\n\nC1-01: Max = 93.66%, Slope = 6.086, EC50 = 4.15 µM, Min = -2.709%. Sigmoidal curve from ~0.0001 µM to 1 µM range.\nC1-02: Max = 89.21%, Slope = 5.521, EC50 = 4.173 µM, Min = -8.607%. Similar sigmoidal profile.\n\nBoth compounds show steep Hill slopes (>5), suggesting cooperative binding or potential aggregation. Max responses are ~89–94% relative to RFRP-3 control, indicating near-full agonism. EC50 values are ~720x weaker than the endogenous reference peptide RFRP-3 (5.77 nM). Gi cAMP assay used 15 µM Forskolin for NPFFR1."
+    },
+    {
+      "page": 8,
+      "type": "table",
+      "title": "Final Summary Table – All Compound Results",
+      "content": "Final summary of all profiled compounds:\n\n1. RFRP-3 (human): EC50 = 0.0057715 µM, Hill = 1.46, Curve Bottom = 13.54, Curve Top = 101.71, Max Response = 101.02%\n2. C1-01: EC50 = 4.1496 µM, Hill = 6.09, Curve Bottom = -2.71, Curve Top = 93.66, Max Response = 93.66%\n3. C1-02: EC50 = 4.1734 µM, Hill = 5.52, Curve Bottom = -8.61, Curve Top = 89.21, Max Response = 89.21%\n\nStudy conducted within a non-GLP framework and laboratory. Certified by Luke Oostdyk, Ph.D., Study Director, LeadHunter Services."
+    }
+  ],
+  "key_findings": [
+    "Two proprietary compounds (C1-01 and C1-02) from Molecule AG were confirmed as agonists at NPFFR1 (Neuropeptide FF Receptor 1) using a cAMP biosensor assay (Gi pathway, EFC technology).",
+    "C1-01 EC50 = 4.1496 µM at NPFFR1 (cAMP agonist), Max Response = 93.66% relative to RFRP-3 control.",
+    "C1-02 EC50 = 4.1734 µM at NPFFR1 (cAMP agonist), Max Response = 89.21% relative to RFRP-3 control.",
+    "Reference peptide RFRP-3 (human, endogenous NPFFR1 agonist) EC50 = 5.77 nM, Max Response = 101.02%, validating assay performance.",
+    "Both test compounds are approximately 720-fold less potent than the endogenous reference peptide RFRP-3 at NPFFR1.",
+    "Both C1-01 and C1-02 show steep Hill slopes (6.09 and 5.52 respectively), compared to RFRP-3 Hill slope of 1.46, which may indicate cooperative binding, aggregation, or non-ideal compound behavior.",
+    "Assay used Gi cAMP format with 15 µM Forskolin at NPFFR1; 40 total datapoints across 2 compounds.",
+    "Study conducted in non-GLP framework at Eurofins DiscoverX; this is a secondary agonist screen (not primary hit identification).",
+    "The target NPFFR1 is a GPCR involved in neuropeptide FF signaling, relevant to pain modulation and energy homeostasis.",
+    "Both compounds achieved near-maximal efficacy (~89–94%) suggesting full or near-full agonist profile despite lower potency."
+  ],
+  "document_date": "2026-12-02",
+  "milestones": [
+    {
+      "title": "NPFFR1 cAMP Agonist Secondary Screen Completed",
+      "description": "Eurofins DiscoverX completed profiling of 2 Molecule AG compounds (C1-01 and C1-02) in a cAMP agonist biosensor assay at NPFFR1, confirming agonist activity with EC50 values of ~4.15 µM for both compounds.",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "DiscoverX successfully profiled 2 compounds with 1 Biosensor Assay.",
+      "page": 2
+    }
+  ]
+}

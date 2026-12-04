@@ -1,0 +1,305 @@
+{
+  "file_path": "/vdp-163-revised-proposal-funding-foxo3-oligonucleotides-for-degenerative-disc-disease",
+  "extraction_version": 2,
+  "document_type": "pitch_deck",
+  "relevance": "high",
+  "summary": "VDP-163 is a revised VitaDAO funding proposal (revision of VDP-146) for developing antisense oligonucleotide (AON) therapeutics targeting FOXO3 isoform switching as a disease-modifying treatment for degenerative disc disease (DDD). The project is led by Prof. Lorna Harries (University of Exeter / SENISCA Ltd.) and is at an early preclinical/discovery stage (TRL 1-2), with no experiments yet completed under this proposal. Phase 1 covers in vitro AON design/validation and ex vivo organ-on-a-chip testing, with a total budget of ~$297,805 financed via IPT issuance with $50k VitaDAO anchor funding.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Proposal Overview and Revision Notes",
+      "content": "VDP-163 is a revised version of VDP-146 (which was approved on Discourse but did not reach quorum in the on-chain vote). Key revisions include: (1) prioritizing a go-to-market indication (DDD) from the outset; (2) adding an intermediate go/no-go milestone capping initial risk at half the full budget; (3) IP ownership transferred to VitaDAO (rather than licensing); (4) IPT raise with $50k anchor funding by VitaDAO; (5) expression of interest from SpineDAO; (6) budget increased by $50k; (7) removal of C. elegans testing. PI: Lorna Harries, Ph.D. Shepherd: Paolo Binetti. Squad: Rhys Anderson, Daniel Hussey, Matt McAlister. Sourced by: Adrian Matysek."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Simple Summary",
+      "content": "Dr. Lorna Harries' lab proposes designing antisense oligonucleotides (AONs) that selectively switch FOXO3's 'good' (long) isoform on, tested first in human cells and mini-disc models. Expected outputs: (1) a lead drug candidate, (2) proof of disc health restoration, (3) data for patenting. Delivery route: direct injection into the intervertebral space. Potential for future adaptation to other age-related conditions. No experiments have been completed yet under this proposal — this is a pre-funding document."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Problem: FOXO3 as a Longevity Target",
+      "content": "FOXO3 is a hub longevity gene orchestrating autophagy, mitochondrial quality control, DNA-damage repair, metabolic flexibility, and inflammatory restraint. One haplotype (rs13217795-rs4946932-rs9400239) is reproducibly associated with ~36% increased chance of exceptional longevity across >11 human populations. Despite strong genetic validation, FOXO3 has never been successfully pharmacologically targeted. Prior agonist approaches (e.g., trehalose) were non-specific, with pleiotropic effects on AKT, PI3K, and AMPK pathways. This represents a key unmet need and a novel therapeutic opportunity."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Problem: Degenerative Disc Disease (DDD) Unmet Need",
+      "content": "DDD (also known as IDD) is the most common cause of lower back pain — the leading cause of physical disability. UK ONS estimates: ~3.5M annual incident cases, 17.3M prevalent, 3.1M suffering year-round. 116M production days lost per year in the UK alone. Standard of care is steroids (adverse side effects, poor long-term outcomes) or surgery (invasive, costly, not durable, can worsen disease via adjacent segment degeneration). No disease-modifying treatment currently exists."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Solution: FOXO3 Isoform Modulation",
+      "content": "Prof. Harries' team discovered that the longevity-associated FOXO3 genetic variation is likely mediated by alternatively expressed mRNA isoforms. FOXO3 expresses three linear mRNA isoforms and one circular RNA. FOXO3-long encodes the complete fork-head DNA-binding domain (ubiquitous); FOXO3-short lacks key regulatory motifs and is enriched in ageing muscle and degenerating tissues. Ageing and metabolic stress tilt the balance toward the short form. Restoring the youthful long-to-short ratio is the proposed therapeutic mechanism. Key publication: Frankum et al., Geroscience, 2021 (ref 11) — extreme longevity variants at FOXO3 locus may moderate FOXO3 isoform levels."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Solution: Oligonucleotide Modality",
+      "content": "Proposed modality: antisense oligonucleotides (AONs/ASOs) using steric hindrance or saRNA approaches to modulate FOXO3 isoform expression. Rationale: (1) highly specific (20-25 nucleotide target region); (2) fastest-growing drug modality (4 new approvals in 2023); (3) clinically validated in SMA and DMD; (4) can be delivered naked in saline locally; (5) can target 'undruggable' transcription factors. PI has ~30 years RNA biology experience and is founder/CSO of SENISCA Ltd., which has existing oligonucleotides with similar MoA. Systemic delivery remains a challenge but new technologies are in development."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "FOXO3 in DDD: Disease-Modifying Rationale",
+      "content": "Published evidence linking FOXO3 to DDD: (1) FOXO3 expression strongly correlated with DDD in mouse and human (ref 18); (2) associated with extracellular matrix degradation and nucleus pulposus cell death in vitro and in vivo (ref 19); (3) FOXO3 overexpression ameliorates IVD degeneration by decreasing NLRP3-mediated pyroptosis (ref 20); (4) FOXO3 isoform balance important in bone remodelling — absence in mice leads to elevated osteoclasts; short isoforms suppress bone remodelling (ref 21). Delivery: direct intradiscal injection (standard route). Duration of action: up to 6 months for oligonucleotide therapeutics. PI has proven track record delivering oligonucleotides to human primary cell models by gymnosis (naked delivery)."
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Go-to-Market Strategy: DDD",
+      "content": "DDD selected as first indication because: (1) published research connects FOXO3 with DDD; (2) local intradiscal delivery avoids systemic PK issues; (3) less heterogeneous patient population than cancer/CVD/diabetes; (4) large and growing market (~$35B globally in 2025, projected $45B by 2029, 7.5% CAGR); (5) moderately crowded pipeline (~15 active assets vs. >100 in CVD). Competitive differentiation: targeted AON drug has precise MoA, limited off-target profile, improved safety vs. steroids, hydrogels, stem cell therapies, and non-specific growth factor blockers (e.g., TGFb targeting)."
+    },
+    {
+      "page": 5,
+      "type": "table",
+      "title": "Disease Area Opportunity Comparison Table",
+      "content": "Comparison of FOXO3-targeted therapeutic opportunities across disease areas:\n\n| Disease Area | Key Advantages | Key Challenges | Est. 2025 Market |\n|---|---|---|---|\n| DDD/IDD | Local injection, moderately crowded pipeline (~15 assets), validated endpoints | Competitive low-back-pain space | $35B global |\n| CVD | Huge market, hard biomarkers, clear FDA pathways | >100 late-phase drugs, systemic delivery required | $160B (drugs only) |\n| Neurodegenerative | Orphan incentives, enormous unmet need | BBB delivery, high trial failure, heterogeneous population | $20B |\n| Cancer | Largest market, fast-track pathways, biomarker niches | Extremely crowded, heterogeneous, complex safety | $200B |\n| Autoimmune | Chronic high-value segment, clear scales, local dosing potential | Humira-class dominance, heterogeneous, infection risk | $170B |\n| Sarcopenia/Frailty | First-in-class potential, ageing biology relevant | Regulatory endpoints debated, smaller market, systemic delivery | $4B projected |\n| Diabetes | Fast-growing, hard biomarkers, clear reimbursement | Very crowded (GLP-1/SGLT2), chronic systemic dosing, lifestyle confounders | $40B |"
+    },
+    {
+      "page": 6,
+      "type": "text",
+      "title": "Relevance to Longevity and IP Roadmap",
+      "content": "Longevity relevance: FOXO3 modulation targets autophagy, mitochondrial maintenance, DNA-damage repair, and anti-inflammatory signaling — processes that slow functional decline across multiple tissues. Same antisense strategy could be retargeted to sarcopenia, vascular aging, immune dysfunction, and metabolic disease.\n\nIP Roadmap: Phase 1 outputs (prototype oligonucleotides + 2D/3D tissue culture data) will support an initial patent filing. Claims to be bolstered within 12 months by in vivo data (contingent on further funding). IP ownership: Vitality Now (Swiss association representing VitaDAO) will own IP developed under the contract research agreement with Exeter University."
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "title": "Experimental Plan: Hypothesis and Phase 1 Overview",
+      "content": "Hypothesis: Targeted moderation of FOXO3 isoform expression profiles will attenuate cellular ageing and tissue health parameters in vitro and ex vivo and will bring functional benefits in vivo.\n\nPhase 1 (IP Building Round, covered by current fundraise) consists of three milestones:\n- Milestone 1a: AON Design and Validation in Monolayer Culture\n- Milestone 1b: Evaluate AON Efficacy in 2D Culture\n- Go/No-Go decision point after Milestones 1a and 1b\n- Milestone 2: Evaluate AON Efficacy in Human ex vivo Model\n\nAll Phase 1 work is PLANNED (not yet started). No experimental results are reported in this document."
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "title": "Milestone 1a: AON Design and Validation in Monolayer Culture",
+      "content": "Objective: Design and validate AONs that effectively and specifically modulate FOXO3 isoform expression in human monolayer culture of primary fibroblasts (NHDF), Human Nucleus Pulposus Cells (HNPC), and Human Annulus Fibrosus Cells (HAFC).\n\nWorkplan: Steric hindrance translation blockers against isoform-specific translation start sites of FOXO3-short or -long, or blocking negative regulatory elements. Efficiency measured by Western blot (anti-FOXO3 antibody binding epitope in both isoforms) and RT-qPCR. Will produce cells expressing primarily FOXO3-long, FOXO3-short, or both.\n\nOutcome: Identification of at least two lead AON candidates demonstrating potent and specific modulation of FOXO3 isoforms and reduction in senescence markers.\n\nStatus: PLANNED (pre-funding)."
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "title": "Milestone 1b: Evaluate AON Efficacy in 2D Culture",
+      "content": "Objective: Determine if FOXO3 isoform expression changes translate to functional rescue of senescent phenotype in DDD-relevant cells.\n\nWorkplan: Subcellular localisation by immunofluorescence microscopy in NHDF, HNPC, HAFC. DDD-like state induced with TNFa and IL-1b under serum-limiting conditions. FOXO3 activity measured via luciferase reporter (FOXO binding sites). Mitochondrial function: Seahorse XF24 (respiration and glycolysis). Senescence markers: SA-beta-Gal, EdU incorporation, gamma H2AX, autophagy (Operetta high-content imager with ML algorithm). SASP markers: CDKN2A (p16), CDKN1A (p21), TP53 (p53), LAMINB1. Disease markers: MMP9, MMP13, MMP3, ACAN by qPCR and ELISA.\n\nOutcome: Validation of impact on FOXO3 activity/localisation, mitochondrial function, senescence kinetics, autophagy, and cell survival in DDD-relevant human primary cells in 2D.\n\nStatus: PLANNED."
+    },
+    {
+      "page": 8,
+      "type": "text",
+      "title": "Go/No-Go Decision Point and Phase 2 Criteria",
+      "content": "Go/No-Go after Milestones 1a and 1b: Proceed only if AONs robustly shift FOXO3 isoform ratios AND produce statistically significant improvement in at least two key markers of cellular health (e.g., reduced senescence, increased matrix production).\n\nGo/No-Go criteria for Phase 2:\n1. Identification of prototype oligo producing desired effect on FOXO3 isoform usage and activity in 5nM–400nM range.\n2. Identification of prototype oligo with beneficial effects on cellular ageing and disease markers in 2D monocultures and 3D human primary cell organoid models of DDD."
+    },
+    {
+      "page": 8,
+      "type": "text",
+      "title": "Milestone 2: AON Efficacy in Human ex vivo Model",
+      "content": "Objective: Evaluate AONs targeting specific FOXO3 isoforms to modulate markers of disc health and degeneration in a physiologically relevant ex vivo model of DDD.\n\nWorkplan: Ex vivo organotypic organ-on-a-chip cultures (and if available, primary human IVD explants). Incorporates human primary NP and AF cells induced into DDD-like phenotype using TNF-α and IL-1β. Organ-on-a-chip replicates native disc architecture (NP cells in centre, AF cells at periphery). Co-culture with stromal fibroblasts possible. Paracrine signaling effects assessed. Disease-relevant outcomes: collagens, fibromodulin, IL-6, IL-8, aggrecan (ACAN), MMP13, MMP9, MMP3, morphological analysis.\n\nOutcome: Validation data demonstrating impact of FOXO3-targeted AONs on molecular and structural features of disc degeneration in human-relevant ex vivo system.\n\nStatus: PLANNED (contingent on Go/No-Go after Milestones 1a/1b)."
+    },
+    {
+      "page": 8,
+      "type": "figure",
+      "title": "Figure 3: Diagrammatic Workplan",
+      "content": "Diagram showing the three-milestone Phase 1 workflow: (1) Targeting sequences identified → Design AON (Milestone 1a) → (2) Evaluate in vitro (Milestone 1b) → Target engagement assessment → (3) Evaluate ex vivo (Milestone 2) → Cell physiology. Illustrates sequential progression with a threshold/decision point between in vitro and ex vivo stages."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "title": "Phase 2: Translation Round (Future Funding)",
+      "content": "Phase 2 (to be covered by subsequent fundraise) includes: (1) Oligo sequence and chemistry optimization ('walking' base by base); (2) In vivo PK/PD and toxicology studies via CRO using rodent DDD models (lumbar spine instability, chemonucleosis, compression); (3) Outcome measures: macroscopic pain/behaviour tests, imaging, molecular features of inflammation/senescence/matrix remodelling, standard toxicology; (4) CMC and toxicology packages in 2 mammalian species; (5) Potential NHP studies if sequence not conserved in rodents. PI has established CRO network through SENISCA."
+    },
+    {
+      "page": 10,
+      "type": "figure",
+      "title": "Figure 4: Path to Clinical for Oligonucleotide Geroprotective Drug",
+      "content": "Timeline diagram showing development path from 2025 to 2029+:\n- 2025: Oligo design and validation (this funding)\n- 2026: In vitro dataset, ex vivo dataset\n- 2027: In vivo dataset, oligo sequence and chemistry optimisation, initial patent filing\n- 2028: Rodent PK/PD study, second animal PK/PD study (NHP)\n- 2029: Tox and CMC, IND application, Human Phase 1\n\nFunding: 'This funding' covers 2025–2026; 'Continuation funding' covers 2027–2029+."
+    },
+    {
+      "page": 10,
+      "type": "table",
+      "title": "Budget - Phase 1: Milestones 1a and 1b",
+      "content": "Detailed budget for Milestones 1a and 1b:\n\nStaffing:\n- PI Lorna Harries (2hr/week project management): £18,371 / $24,885\n- PDRA (full-time): £70,124 / $94,989\n\nReagents for Milestone 1a:\n- AON Oligos (8 sequences, £200 each): £1,600 / $2,168\n- General Cellular/Molecular Consumables: £2,500 / $3,387\n- Oligofectamine: £1,600 / $2,168\n- Primary Cells (AF and NP): £2,200 / $2,981\n- Specialist Tissue Culture Reagents: £3,000 / $4,064\n- qPCR: £1,000 / $1,355\n- Laptop Computer for PDRA: £2,000 / $2,710\n\nReagents for Milestone 1b:\n- Agilent Seahorse XF Cell Mito Stress Test Kit (6x96 well): £700 / $949\n- Antibodies: £1,250 / $1,694\n- EdU Kits: £500 / $678\n- H2Ax Kits: £600 / $813\n- Immunofluorescence Consumables: £750 / $1,016\n- Luciferase Reporter Gene Kits (2): £1,200 / $1,626\n- ELISA: £1,500 / $2,032\n- SAB Kits: £500 / $678\n- TUNEL: £900 / $1,219\n- Western Blotting: £500 / $678\n- qPCR: £1,000 / $1,355\n- Specialist Tissue Culture Reagents: £3,000 / $4,064\n\nSUBTOTAL: £114,795 / $155,509"
+    },
+    {
+      "page": 11,
+      "type": "table",
+      "title": "Budget - Phase 1: Milestone 2 (Ex vivo)",
+      "content": "Detailed budget for Milestone 2 (ex vivo evaluation):\n\nStaffing:\n- PI Lorna Harries (2hr/week): £18,371 / $24,885\n- PDRA: £70,124 / $94,989\n\nReagents:\n- OOC System: £7,806 / $10,570\n- Antibodies: £1,250 / $1,693\n- Immunofluorescence Consumables: £750 / $1,016\n- ELISA: £1,500 / $2,032\n- SAB Kits: £500 / $678\n- LDH: £250 / $339\n- Western Blotting: £500 / $678\n- Specialist Tissue Culture Reagents: £4,000 / $5,416\n\nSUBTOTAL: £105,051 / $142,296\n\nGRAND TOTAL: £219,846 / $297,805"
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "title": "Financing and VitaDAO Funding Terms",
+      "content": "Financing mechanism: Intellectual Property Tokens (IPTs) on Bio Protocol's platform. VitaDAO anchor commitment: $50,000 (same terms as all contributors including SpineDAO). Contract research services agreement with Exeter University. IP ownership: Vitality Now (Swiss association representing VitaDAO). SpineDAO has expressed interest in contributing funding and expertise."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "title": "Team and Research Environment",
+      "content": "Principal Investigator: Prof. Lorna Harries, PhD (UCL, 1994). Chair in Molecular Genetics, University of Exeter Medical School. Co-founder, co-director, and CSO of SENISCA Ltd. (oligonucleotide drug development spinout). Awards: Diabetes UK RD Lawrence Rising Star Award (2011), Queen's Anniversary Prize (2006, 2019), Proteomass Lifetime Career Award (2021). Publications: >160 peer-reviewed, >20,000 citations, H-index 56. IP: inventor on 2 patents, 7 more in draft. Research team: 7 individuals (primary cell biology, multi-omics, organ-on-a-chip, bioinformatics, molecular genetics). SENISCA: 16 staff, specialises in oligonucleotide drug development. PDRA to be hired exclusively for this project."
+    },
+    {
+      "page": 14,
+      "type": "text",
+      "title": "Community Discussion: Safety and Biomarkers",
+      "content": "Community questions (Suhail, Aug 9 2025): (1) How will safety be tracked long-term given FOXO3's systemic roles? (2) Will there be early biomarkers to prove efficacy before large trials?\n\nPI responses (Lorna Harries, Aug 19 2025):\n- Safety: Local delivery limits systemic exposure. Long-term safety tracked via cardiac, hepatic, renal, respiratory markers. Metabolic endpoints (glycolysis, gluconeogenesis, glycation) also monitored. Oligo toxicity risks (inflammation, liver tox, complement activation) screened via defined sequence motifs during optimization. No nanoparticle carriers needed (reduces toxicity risk). Asset will be screened in vivo and/or ex vivo (DILI chips) before clinical use. Approach is reversible (unlike gene therapy).\n- Biomarkers: No clinically recognised circulating biomarkers for DDD yet, but promising candidates include GDF-15, IL-6, miR-155, miR-26a, ACAN, MMP2, MMP3, MMP7 (PMIDs 38156062, 34954738, 31770330). Clinical endpoints: spine MRI, CT, pain and mobility assessment.\n\nCommunity comment (bowtiedshrike, Aug 6 2025): Organ-on-a-chip strengthens proposal in current US regulatory environment (FDA Modernisation Act 3.0). May not need NHP if human biomarkers available. PI confirmed alignment with FDA's move toward human-relevant model systems and her role as centre lead for AFRUK Animal Free Centre of Excellence."
+    }
+  ],
+  "key_findings": [
+    "Project is at TRL 1-2: no experiments have been conducted yet under this proposal; all work is planned pending funding approval.",
+    "Novel mechanism: FOXO3 isoform switching (long vs. short) as therapeutic target — supported by published genetic association data (36% increased longevity odds, >11 populations) and published DDD correlation data (refs 18-21).",
+    "Therapeutic modality: antisense oligonucleotides (AONs) using steric hindrance to shift FOXO3-long/short isoform balance; PI has existing oligonucleotides with similar MoA at SENISCA Ltd.",
+    "No prior experimental data from this specific project is presented; scientific rationale is based on published literature and PI's prior work at SENISCA.",
+    "Phase 1 experimental plan: 2D monolayer validation (NHDF, HNPC, HAFC) → functional rescue assays (Seahorse, senescence markers, SASP) → ex vivo organ-on-a-chip with human NP/AF cells.",
+    "Go/No-Go criteria defined: AONs must shift FOXO3 isoform ratios AND show statistically significant improvement in ≥2 cellular health markers; prototype oligo must be active in 5nM–400nM range.",
+    "IP ownership: Vitality Now (VitaDAO) will own all IP developed; initial patent filing planned after Phase 1 data generation (~2027 per timeline).",
+    "Total Phase 1 budget: £219,846 (~$297,805); majority allocated to staffing (PI + PDRA); Go/No-Go after Year 1 (Milestones 1a/1b subtotal: $155,509).",
+    "Financing via IPT issuance on Bio Protocol; $50k VitaDAO anchor; SpineDAO expressed interest in co-funding.",
+    "PI credentials: >160 publications, H-index 56, >20,000 citations, inventor on 2 patents (7 in draft), founder/CSO of SENISCA Ltd. (16-person oligonucleotide drug company).",
+    "Development timeline: Phase 1 (2025–2026), initial patent filing (~2027), rodent PK/PD (2027–2028), NHP studies (2028), Tox/CMC (2029), IND application (~2029), Human Phase 1 (post-2029).",
+    "DDD market: ~$35B globally in 2025, projected $45B by 2029 (7.5% CAGR); no disease-modifying treatment currently exists.",
+    "Safety strategy: local intradiscal delivery limits systemic exposure; approach is reversible (unlike gene therapy); toxicity screening via defined sequence motifs; no nanoparticle carriers needed."
+  ],
+  "document_date": "2025-08-01",
+  "milestones": [
+    {
+      "title": "VDP-146 Discourse Approval",
+      "description": "Predecessor proposal VDP-146 was approved on Discourse community forum but failed to reach quorum in the on-chain Snapshot vote.",
+      "date": "2024-06",
+      "date_precision": "month",
+      "status": "completed",
+      "category": "funding",
+      "source_quote": "This proposal is a revised version of VDP-146, which was approved on Discourse but did not reach quorum in the on-chain vote.",
+      "page": 1
+    },
+    {
+      "title": "VDP-163 Published for Community Comment",
+      "description": "Revised proposal VDP-163 published on Discourse for community comments before Snapshot vote.",
+      "date": "2025-08-01",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "funding",
+      "source_quote": "Paolo 1 August 1, 2025, 11:36pm",
+      "page": 1
+    },
+    {
+      "title": "Phase 1 Funding Raise (IPT Issuance)",
+      "description": "Issuance of Intellectual Property Tokens (IPTs) on Bio Protocol's platform with $50,000 anchor commitment from VitaDAO and potential co-funding from SpineDAO.",
+      "date": "2025",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "funding",
+      "source_quote": "This project will be financed through the issuance of Intellectual Property Tokens (IPTs) on Bio Protocol's platform, anchored by a $50,000 commitment from VitaDAO on the same terms as all contributors, including aligned DAOs, such as SpineDAO.",
+      "page": 12
+    },
+    {
+      "title": "Milestone 1a: AON Design and Validation in Monolayer Culture",
+      "description": "Design and validate antisense oligonucleotides (AONs) that modulate FOXO3 isoform expression in human primary fibroblasts (NHDF), Human Nucleus Pulposus Cells (HNPC), and Human Annulus Fibrosus Cells (HAFC). Target: identify at least two lead AON candidates.",
+      "date": "2025",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "MILESTONE 1a is the design of appropriate oligonucleotides.",
+      "page": 7
+    },
+    {
+      "title": "Milestone 1b: Evaluate AON Efficacy in 2D Culture",
+      "description": "Determine if FOXO3 isoform expression changes translate to functional rescue of senescent phenotype in DDD-relevant cells using Seahorse XF24, immunofluorescence, luciferase reporter, ELISA, and qPCR assays.",
+      "date": "2025",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "MILESTONE 1b is the evaluation of their performance in an in vitro system.",
+      "page": 7
+    },
+    {
+      "title": "Go/No-Go Decision Point (End of Year 1)",
+      "description": "Decision to proceed to Milestone 2 based on: AONs robustly shifting FOXO3 isoform ratios AND statistically significant improvement in at least two key markers of cellular health (e.g., reduced senescence, increased matrix production).",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "Go/No-Go Point at the End of Year 1",
+      "page": 11
+    },
+    {
+      "title": "Milestone 2: AON Efficacy in Human ex vivo Model",
+      "description": "Evaluate FOXO3-targeted AONs in ex vivo organotypic organ-on-a-chip cultures using human primary NP and AF cells induced into DDD-like phenotype. Assess collagens, fibromodulin, IL-6, IL-8, ACAN, MMP13, MMP9, MMP3, and morphology.",
+      "date": "2026",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "MILESTONE 2 is evaluation of oligos in an ex vivo human disease model system.",
+      "page": 8
+    },
+    {
+      "title": "Initial Patent Filing",
+      "description": "Initial patent filing based on Phase 1 data (prototype oligonucleotides + 2D/3D tissue culture validation data). Claims to be bolstered by in vivo data within 12 months.",
+      "date": "2027",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "ip",
+      "source_quote": "This would provide enough data to make an initial patent filing. Following initial filing, claims would be bolstered by provision of additional data from in vivo model systems within the following 12 months, but this would be contingent on further funding.",
+      "page": 6
+    },
+    {
+      "title": "Phase 2: Oligo Sequence and Chemistry Optimisation",
+      "description": "Optimise oligo sequence by 'walking' base by base and assess different nucleoside/backbone moieties and dosages (25nM–400nM) in vitro for target engagement. Covered by subsequent fundraise.",
+      "date": "2027",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "The first steps in translating the IP arising from phase 1 would be to optimise the oligo sequence and chemistries.",
+      "page": 9
+    },
+    {
+      "title": "Phase 2: Rodent In vivo PK/PD and Toxicology Studies",
+      "description": "In vivo PK/PD and toxicology studies in rodent DDD models (lumbar spine instability, chemonucleosis, compression) via CRO. Outcome measures: pain/behaviour, imaging, inflammation/senescence/matrix remodelling markers, standard toxicology.",
+      "date": "2027",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "This would use an appropriate rodent animal model for DDD.",
+      "page": 9
+    },
+    {
+      "title": "Phase 2: NHP PK/PD Study",
+      "description": "Second animal PK/PD study in non-human primates (NHP), if oligo sequence is primate-specific and not conserved in rodents.",
+      "date": "2028",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Second animal PK/PD study (NHP)",
+      "page": 10
+    },
+    {
+      "title": "Toxicology and CMC Package",
+      "description": "Traditional preclinical CMC and safety toxicology package in 2 mammalian species, to begin once candidate molecule identified.",
+      "date": "2029",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "cmc",
+      "source_quote": "CMC and toxicology packages (traditionally in 2 mammalian species) are undertaken somewhat later for AON drugs than they are for a conventional small molecule, as the test item has to be exactly what is proposed in the IND package.",
+      "page": 9
+    },
+    {
+      "title": "IND Application",
+      "description": "Investigational New Drug (IND) application submission to regulatory authorities, following completion of preclinical package.",
+      "date": "2029",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "regulatory",
+      "source_quote": "IND application",
+      "page": 10
+    },
+    {
+      "title": "Human Phase 1 Clinical Trial",
+      "description": "First-in-human Phase 1 clinical trial, planned following IND approval.",
+      "date": "2029",
+      "date_precision": "year",
+      "status": "planned",
+      "category": "clinical",
+      "source_quote": "Human phase 1",
+      "page": 10
+    }
+  ]
+}
