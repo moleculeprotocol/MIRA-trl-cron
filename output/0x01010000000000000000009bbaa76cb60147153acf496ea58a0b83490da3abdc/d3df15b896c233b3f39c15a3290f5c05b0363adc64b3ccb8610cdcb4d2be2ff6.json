@@ -1,0 +1,40 @@
+{
+  "file_path": "/screenshot-2026-11-24-at-165120",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "low",
+  "summary": "This image shows the Molecule.to platform dashboard for a lab called \"Peptai.\" It is a data room management interface, not a scientific document. The only substantive content is a brief company description and platform analytics (page views, file views). No experimental data, results, or scientific content is visible.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Peptai – Company Description",
+      "content": "Peptai is described as: 'Generative AI, grounded in biology. We design peptides and proteins around real molecular targets, then carry the strongest ideas from first structure to experimental proof.' This indicates the company uses generative AI for peptide/protein design with an experimental validation pipeline, but no specific experimental data is shown."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Platform Analytics",
+      "content": "The Molecule.to data room dashboard shows: Page Views = 75, File Views = 0. This suggests the data room has received visitor traffic but no files have been viewed, likely because no files have been uploaded yet."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Lab Files / Data Room",
+      "content": "The 'Lab Files' section shows a project files table with columns: Name, Permission, Submission Date, Last Changed By, Actions. The table rows appear to be loading placeholders (greyed out), indicating no files are currently visible or uploaded. The interface notes: 'Track lab updates in your data room. Uploads are reflected on your public timeline.'"
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Platform Navigation / Features",
+      "content": "The Molecule.to platform sidebar includes: Dashboard, Data Room, AI Analysis, Lab Members, Organization, Legal Agreements, Funds Manager, Service Providers, Address Book, Fundraising, Settings. A 'What's New' notification states: 'See exactly what changed in a data room file.' Logged-in user is kevin@molecule.to."
+    }
+  ],
+  "key_findings": [
+    "Peptai uses generative AI to design peptides and proteins against real molecular targets, with an intent to validate computationally designed molecules experimentally ('from first structure to experimental proof').",
+    "No experimental data, assay results, or scientific documents are present in this dashboard view — the data room appears to have no uploaded files (File Views = 0).",
+    "The platform is hosted on Molecule.to, a biotech data room and lab management platform.",
+    "The dashboard has received 75 page views but 0 file views, suggesting early-stage data room setup with no shared scientific content yet."
+  ],
+  "milestones": []
+}

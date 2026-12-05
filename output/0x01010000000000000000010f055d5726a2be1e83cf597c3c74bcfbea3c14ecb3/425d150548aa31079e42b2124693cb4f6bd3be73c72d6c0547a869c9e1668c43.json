@@ -1,0 +1,19 @@
+{
+  "file_path": "/screenshot-2026-12-03-at-150057",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "The image contains only a partial UI/interface element showing a timestamp (\"00 PM\") and a label (\"TRIAL Prod Tes...\") against a dark background. This appears to be a cropped screenshot of a software interface or header bar, with no scientifically relevant content visible. There is no experimental data, project context, or TRL-relevant information present.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "image",
+      "title": "Partial UI Screenshot",
+      "content": "Partial screenshot of a software/application interface showing a time indicator ('00 PM') and a truncated label ('TRIAL Prod Tes...'). No scientific, experimental, or project-relevant content is visible. The image appears to be a cropped UI header or toolbar element."
+    }
+  ],
+  "key_findings": [
+    "No scientifically relevant content is present in this image. The document appears to be a partial screenshot of a software interface with no experimental data, methodology, results, or project context visible."
+  ],
+  "milestones": []
+}

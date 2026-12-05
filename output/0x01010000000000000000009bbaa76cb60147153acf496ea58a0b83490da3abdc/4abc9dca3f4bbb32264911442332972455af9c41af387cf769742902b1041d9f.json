@@ -1,0 +1,21 @@
+{
+  "file_path": "/screenshot-2026-12-01-at-174127",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "This image shows a file upload dialog box from a web application (likely a lab management or document sharing platform). It displays a file named \"Screenshot 2026-11-24 at 16.09.19.png\" (266 KB) being uploaded with \"Confidential\" access settings. There is no scientific, experimental, or biotech content present — only a UI screenshot of an upload interface.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "image",
+      "title": "File Upload Dialog",
+      "content": "A web application upload modal showing: (1) File selected: 'Screenshot 2026-11-24 at 16.09.19.png', 266 KB. (2) Access setting: 'Confidential — Only people in this lab can open it' is selected (radio button active). 'Public — Anyone can open it from the lab's public page' is not selected. (3) Status indicator: 'Adding it to the lab...' with a loading spinner. (4) Action buttons: Cancel and Upload. No scientific content is present."
+    }
+  ],
+  "key_findings": [
+    "This document contains no scientifically relevant content. It is a UI screenshot of a file upload dialog from a lab document management platform.",
+    "The file being uploaded is itself a PNG screenshot dated 2026-11-24, but its contents are not visible.",
+    "No experimental data, results, milestones, or TRL-relevant information can be extracted from this image."
+  ],
+  "milestones": []
+}
