@@ -1,0 +1,102 @@
+{
+  "file_path": "/project-description.md",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "medium",
+  "summary": "Hypnos SWS-001 is a preclinical-stage small-molecule program aimed at restoring slow-wave sleep (SWS) architecture to enhance glymphatic clearance of amyloid-beta and tau in early neurodegeneration. The document is a project description template with the scientific rationale, approach, and planned milestones largely filled in, but key specifics (target, model systems, results, team, IP, funding, and current TRL) remain as unfilled placeholders. No experimental data or completed milestones with dates are reported.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Program Overview & Problem Statement",
+      "content": "Hypnos SWS-001 is developing a novel small-molecule series to restore slow-wave sleep (SWS) architecture (rather than induce sedation) as a route to sustained glymphatic clearance in early neurodegeneration. The scientific rationale is that SWS is the period of peak glymphatic clearance of waste proteins (amyloid-beta, tau), that SWS is disrupted early in neurodegenerative disease potentially accelerating protein accumulation, and that existing sleep-promoting drugs increase sedation or total sleep time without restoring physiological SWS and therefore may not support clearance."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Hypothesis",
+      "content": "Restoring the depth and architecture of native SWS — not sedation — will improve glymphatic clearance and may slow neurodegenerative progression when treatment starts early. This is a mechanistic hypothesis without supporting experimental data presented in this document."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Scientific Approach",
+      "content": "Five-step approach: (1) Compound design — build and optimize a small-molecule series against an unspecified target/mechanism [placeholder]. (2) Sleep architecture — test candidates for SWS enhancement versus sedation using EEG/behavioral models [model unspecified, placeholder]. (3) Neural activity — calcium imaging to measure cell-level activity (ΔF/F traces and event rates) in an unspecified brain region/model to assess how candidates change network activity during sleep-like states. (4) Clearance readouts — measure glymphatic clearance using unspecified tracer/biomarker methods [placeholder]. (5) Advance the best candidate toward preclinical development. Key specifics (target, model systems, assay details) are all placeholders and not yet disclosed."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Data & Tools",
+      "content": "Calcium imaging recordings are analyzed with an in-house analyzer supporting: ROI selection, ΔF/F calculation with a rolling baseline, and threshold-based event detection. Raw stacks, traces, per-cell summaries, and analysis parameters are stored in the lab data room under /calcium-imaging/. This indicates infrastructure for calcium imaging analysis exists, but no results or datasets are presented in this document."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Current Stage",
+      "content": "The current TRL level and completed work are explicitly marked as a placeholder: '[TRL level and what has been completed so far]'. No completed experiments, results, or stage information are disclosed."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Planned Milestones",
+      "content": "Four milestones are listed but all are placeholders without dates or completion status: (1) Lead series nominated; (2) In vivo proof of SWS restoration without sedation; (3) Glymphatic clearance readout demonstrated; (4) Candidate selection for IND-enabling studies. No dates, timelines, or completion indicators are provided."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Team, IP & Funding",
+      "content": "Team names and roles, patent status, funding to date, and funding sought are all listed as placeholders ('[Names and roles]', '[Patent status, funding to date, funding sought]'). No substantive information is available in this document."
+    }
+  ],
+  "key_findings": [
+    "Program is a small-molecule series targeting SWS restoration (not sedation) to enhance glymphatic clearance of amyloid-beta and tau — a mechanistically differentiated approach from existing sleep drugs.",
+    "Scientific rationale is well-articulated: SWS disruption occurs early in neurodegeneration and correlates with impaired glymphatic clearance; current sleep drugs do not restore physiological SWS architecture.",
+    "Planned experimental toolkit includes EEG/behavioral sleep architecture assays, calcium imaging (ΔF/F, event detection via in-house analyzer), and glymphatic clearance readouts — but none have been reported as completed.",
+    "All critical specifics are placeholders: molecular target/mechanism, model systems, assay details, quantitative results, current TRL, team, IP status, and funding are undisclosed.",
+    "In-house calcium imaging analysis infrastructure exists (ROI selection, rolling-baseline ΔF/F, threshold event detection; data stored at /calcium-imaging/), suggesting some lab capability, but no data are presented.",
+    "Four milestone stages are defined (lead nomination → in vivo SWS proof → glymphatic clearance readout → IND-enabling candidate selection) but none carry dates or completion status.",
+    "No experimental data, efficacy results, or completed studies are reported; the document represents a concept/early-planning stage (consistent with TRL 1–2)."
+  ],
+  "milestones": [
+    {
+      "title": "Lead Series Nomination",
+      "description": "Nominate a lead small-molecule series from the SWS-001 program for further development.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "unknown",
+      "category": "research",
+      "source_quote": "[Lead series nominated]",
+      "page": 1
+    },
+    {
+      "title": "In Vivo Proof of SWS Restoration Without Sedation",
+      "description": "Demonstrate in vivo that a candidate compound restores slow-wave sleep architecture without inducing sedation.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "unknown",
+      "category": "preclinical",
+      "source_quote": "[In vivo proof of SWS restoration without sedation]",
+      "page": 1
+    },
+    {
+      "title": "Glymphatic Clearance Readout Demonstrated",
+      "description": "Demonstrate measurable improvement in glymphatic clearance using tracer or biomarker methods in a relevant model.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "unknown",
+      "category": "preclinical",
+      "source_quote": "[Glymphatic clearance readout demonstrated]",
+      "page": 1
+    },
+    {
+      "title": "Candidate Selection for IND-Enabling Studies",
+      "description": "Select the best candidate compound to advance into IND-enabling preclinical development studies.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "unknown",
+      "category": "preclinical",
+      "source_quote": "[Candidate selection for IND-enabling studies]",
+      "page": 1
+    }
+  ]
+}
