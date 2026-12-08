@@ -1,0 +1,140 @@
+{
+  "file_path": "/vdp18-periodontal.pdf",
+  "extraction_version": 2,
+  "document_type": "pitch_deck",
+  "relevance": "high",
+  "summary": "VitaDAO funding proposal (VDP-18) requesting up to $300,000 USD to fund Dr. Jonathan An's geroscience-based research on reversing periodontal disease. The project proposes preclinical mouse studies testing small molecule inhibitors of the PI3K/NFkB/mTOR pathway (with rapamycin as positive control) in an age-related periodontitis model, building on prior published eLife data showing rapamycin efficacy. The proposal was passed by VitaDAO with unanimous evaluator recommendation for funding via IP-NFT.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Proposal Overview",
+      "content": "VDP-18 [Funding] - VitaDAO proposal requesting up to $300,000 USD to fund Dr. Jonathan An's research on geroscience-based treatments for periodontitis. Status: Passed. Proposal ID: #84647. Posted ~4 years ago on VitaDAO platform. Scientific evaluation by Jason Colasanti, Ariella Coler-Reilly, Tyler Golato, and 2 anonymous professor reviewers. Business evaluation by Tim Peterson and Sara Ramos Colmenarejo. Shepherd: Estéfano Pinilla."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Simple Summary / Problem Statement",
+      "content": "Periodontal disease (periodontitis) is a chronic oral disease impacting over 70% of older adults, causing inflammation of tooth-supporting tissues leading to loss of connective tissue attachment, bone, and ultimately the tooth. Age is the greatest underlying risk factor. Associated with heart disease, diabetes, and Alzheimer's disease. Current therapies (scaling/root planing, antibacterial adjuncts) are invasive, require repetition, and only treat symptoms — failing to address underlying cellular/molecular causes hypothesized to be a direct consequence of biological aging."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Scientific Opportunity and Approach",
+      "content": "Therapeutic hypothesis: 'Inflammaging' (low-grade chronic inflammation without overt infection) is a key component of age-related disease and is central to periodontal disease. Targeting inflammaging via PI3K/NFkB/mTOR pathway inhibition may provide a geroscience-based treatment to reverse periodontal disease — potentially the first medical, non-surgical treatment for an age-related oral disease.\n\nProposed Study Design:\n- Study 1 (Systemic): Test 5 small molecule inhibitors of PI3K/NFkB/mTOR pathway administered orally in chow in an 8-week mouse study. Rapamycin used as positive control. Drugs have well-established pharmacokinetics/pharmacology from other indications (repurposing approach).\n- Study 2 (Local, conditional): If Study 1 shows efficacy, test local delivery by brushing interventions across the gum line, comparing with locally delivered rapamycin.\n\nPrior published evidence: eLife paper (https://doi.org/10.7554/eLife.54318.sa2) by the research group showing positive effects of 8-week oral rapamycin treatment on age-related periodontal bone loss in mice.\n\nAdditional endpoints: cognitive function and lifespan (collaborators have preliminary data on neurodegeneration benefits from some tested interventions).\n\nGoal: Generate pre-clinical IP data to support a future spin-out company targeting periodontal disease through geroscience."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "IP Roadmap",
+      "content": "If locally administered treatments reverse periodontal disease, IP strategy includes:\n1. Localized Delivery of Compound X to Oral Cavity\n   - Indications: Age-related periodontal disease in older adults; Peri-implantitis in older adults\n   - Method 1: Compound X Toothpaste (prescription or OTC in low doses)\n   - Method 2: Direct Delivery to periodontal pockets (IP on both formulation and delivery mode; completed in dental/medical offices; analogous to Arestin local antimicrobial delivery)\n   - Method 3: Compound X trays (analogous to whitening trays)\n\nIf lifespan/healthspan effects observed: additional feasibility and safety testing in non-human primates for clinical application targeting aging.\n\nNote: Patents generated would NOT be novel composition of matter (a risk/limitation noted by evaluators)."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Team",
+      "content": "- Jonathan An: Project Lead, Assistant Professor at University of Washington (UW). Access to dental clinic for future human studies.\n- Matt Kaeberlein: Professor at UW. Will assess long-term healthspan and lifespan of mice after drug interventions.\n- Simon Johnson: Assistant Professor at UW / Seattle Children's. Collaborator for brain aging biology evaluation (neurodegeneration and cognition) in the same animals."
+    },
+    {
+      "page": 3,
+      "type": "table",
+      "title": "Budget Breakdown",
+      "content": "| Budget Item | Cost |\n|---|---|\n| Animal Ordering and Facility Cost | $120,443.80 |\n| Research Staff | $68,230.00 |\n| Inflammatory Panels and Antibodies | $25,392.00 |\n| General Laboratory Consumables and Drug Costs | $15,000.00 |\n| microCT usage | $10,150.00 |\n| FTE for all personnel combined | $10,784.20 |\n| **TOTAL** | **$250,000 – $300,000 (including TTO overhead)** |"
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Highlights and Risks",
+      "content": "HIGHLIGHTS:\n- Periodontitis is an unmet need with great impact on healthspan\n- Geroscience/inflammaging approach may impact other age-related diseases and cognitive decline\n- Potential discovery of novel targets in PI3K/NFkB/mTOR pathway beyond mTOR to increase lifespan\n- High feasibility: established experimental model and straightforward research plan\n- Repurposing study: easier transition to clinical trials\n- Project lead has access to a dental clinic to accelerate future human studies\n- Young investigator interested in spin-out with VitaDAO, backed by strong team\n\nRISKS:\n- Team lead lacks previous entrepreneurial experience\n- Patents generated would not be novel composition of matter (weakest IP type)\n- Product development pathway requires partnerships\n- Periodontal outcomes may not broadly extrapolate to aging in general"
+    },
+    {
+      "page": 4,
+      "type": "table",
+      "title": "Evaluation Scores Summary",
+      "content": "4 independent evaluators scored the proposal on a scale: (1) Outstanding, (2) Strong, (3) Satisfactory, (4) Weak, (5) Unacceptable.\n\n| Category | Score | Evaluator Consensus |\n|---|---|---|\n| Novelty and Impact | (2) Strong | 4/4 evaluators |\n| Feasibility and Data | (2) Strong / (3) Satisfactory | 3/4 Strong; 1/4 Satisfactory |\n| Relevance to Longevity | (1) Outstanding / (2) Strong | 1/4 Outstanding; 3/4 Strong |\n| Science Team | (1) Outstanding / (2) Strong | 1/4 Outstanding; 3/4 Strong |\n| Market Advantage | (2) Strong / (3) Satisfactory | 2/4 Strong; 2/4 Satisfactory |\n| IP-NFT Potential | (1) Outstanding / (2) Strong | 2/4 Outstanding; 2/4 Strong |\n\nConclusion: All evaluators consider the project worth funding by the VitaDAO community."
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Mechanism of Funding",
+      "content": "VitaDAO commits funding via an IP-NFT mechanism. Additional details available in the phase 2 proposal and discussion on Discourse."
+    }
+  ],
+  "key_findings": [
+    "Prior published eLife paper (doi: 10.7554/eLife.54318.sa2) by the An lab demonstrates positive effects of 8-week oral rapamycin treatment on age-related periodontal bone loss in mice — key preclinical proof-of-concept underpinning the proposal.",
+    "Proposed preclinical study: 5 small molecule inhibitors of PI3K/NFkB/mTOR pathway tested orally in chow in an 8-week mouse model of age-related periodontitis, with rapamycin as positive control (TRL 2-3 stage).",
+    "Repurposing approach: candidate compounds have well-established pharmacokinetics and pharmacology from other indications, reducing development risk and facilitating clinical translation.",
+    "Conditional Study 2 planned: local delivery of effective compounds by brushing across gum line, compared to locally delivered rapamycin — contingent on Study 1 results.",
+    "Additional endpoints include cognitive function and lifespan; collaborators have preliminary data showing some tested interventions benefit neurodegeneration.",
+    "IP strategy is based on formulation and delivery methods (not novel composition of matter), which evaluators flagged as a weakness.",
+    "All 4 independent evaluators unanimously recommended funding; Novelty/Impact rated 'Strong' by all 4; IP-NFT Potential rated 'Outstanding' by 2/4.",
+    "Budget totals $250,000–$300,000 with largest cost being animal ordering and facility ($120,443.80), indicating a substantial in vivo mouse study.",
+    "microCT usage budgeted ($10,150) indicating quantitative bone loss measurement as a primary endpoint.",
+    "Project lead (Jonathan An) has access to a dental clinic, which could accelerate future human studies.",
+    "Intended spin-out company with VitaDAO support following generation of pre-clinical IP data.",
+    "Periodontitis affects >70% of older adults and is associated with heart disease, diabetes, and Alzheimer's disease — large addressable population."
+  ],
+  "document_date": "2021",
+  "milestones": [
+    {
+      "title": "Published eLife Rapamycin Study",
+      "description": "Research group published an eLife paper demonstrating positive effects of 8-week oral rapamycin treatment on age-related periodontal bone loss in mice, providing the scientific foundation for this proposal.",
+      "date": "2020",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "The proposal is mainly based on a recent eLife paper (https://doi.org/10.7554/eLife.54318.sa2) by the research group, where they find positive effects of 8-week treatment with oral rapamycin in age-related periodontal bone loss in mice.",
+      "page": 2
+    },
+    {
+      "title": "VitaDAO VDP-18 Funding Proposal Passed",
+      "description": "VitaDAO community passed the VDP-18 funding proposal for up to $300,000 USD to fund Jonathan An's geroscience-based periodontitis research via IP-NFT mechanism.",
+      "date": "2021",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "funding",
+      "source_quote": "This proposal asks for up to 300.000 USD to fund Jonathan An's research on geroscience-based treatments for periodontitis.",
+      "page": 1
+    },
+    {
+      "title": "Study 1: Systemic Small Molecule Screen in Mouse Periodontitis Model",
+      "description": "8-week in vivo mouse study testing 5 small molecule inhibitors of PI3K/NFkB/mTOR pathway administered orally in chow, with rapamycin as positive control, measuring periodontal bone loss (microCT), inflammatory panels, cognitive function, and lifespan.",
+      "date": "after funding",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Jonathan An's Lab proposes to use small molecule inhibitors of the PI3K/NFkB/mTOR pathway to treat periodontal disease, and will test 5 candidates administered orally in the chow in an 8-week study, using rapamycin as a positive control.",
+      "page": 2
+    },
+    {
+      "title": "Study 2: Local Delivery Sub-Study (Conditional)",
+      "description": "If Study 1 demonstrates efficacy of any small molecule systemically, a second sub-study will test local delivery by brushing interventions across the gum line, compared with locally delivered rapamycin.",
+      "date": "after Study 1 results",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "If this first study demonstrates that any of the small molecules is effective in reversing periodontal disease when administered systemically, a second sub-study will be carried out to test the effectiveness of their local delivery by brushing the interventions across the gum line, comparing them with locally delivered rapamycin.",
+      "page": 2
+    },
+    {
+      "title": "Non-Human Primate Feasibility and Safety Testing (Conditional)",
+      "description": "If lifespan and healthspan effects are observed in mice, additional feasibility and safety testing in non-human primates will begin for clinical application targeting aging.",
+      "date": "after mouse lifespan/healthspan results",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "If Jonathan An's Lab observes an effect in lifespan and healthspan, additional test of feasibility and safety in other mammalian models (i.e., non-human primates) will begin for application in clinic to target aging.",
+      "page": 3
+    },
+    {
+      "title": "Spin-Out Company Formation",
+      "description": "Results from the proposed study will provide critical pre-clinical IP data to support a future company targeting periodontal disease through geroscience, which the investigator(s) intend to spin out with support from VitaDAO.",
+      "date": "after preclinical data generation",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "commercial",
+      "source_quote": "Results from the proposed study will provide critical pre-clinical IP data to support a future company targeting periodontal disease through geroscience, which the investigator(s) intend to spin out with support from VitaDAO.",
+      "page": 2
+    }
+  ]
+}

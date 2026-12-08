@@ -1,0 +1,173 @@
+{
+  "file_path": "/dr-jonothan-an-supporting-paper",
+  "extraction_version": 2,
+  "document_type": "publication",
+  "relevance": "high",
+  "summary": "This eLife research article (An et al., 2020) demonstrates that 8 weeks of rapamycin treatment in aged mice reverses three clinically defining features of periodontal disease: periodontal bone loss, gingival/periodontal bone inflammation, and oral microbiome dysbiosis. The study was conducted across two independent cohorts (NIA-UW and JAX) using C57BL/6 mice, providing robust preclinical evidence for rapamycin as a geroscience-based therapy for oral health rejuvenation. This represents TRL 3 evidence — validated in a disease-relevant animal model with quantitative outcomes.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Abstract and Introduction – Study Overview",
+      "content": "Periodontal disease is an age-associated disorder defined by periodontal bone loss, gingival inflammation, and oral microbiome dysbiosis. No therapy currently exists for reversing periodontal disease. The FDA-approved drug rapamycin (mTORC1 inhibitor) extends lifespan in multiple organisms. This study demonstrates that short-term (8-week) rapamycin treatment in aged mice: (1) regenerates periodontal bone, (2) attenuates gingival and periodontal bone inflammation, and (3) reverts the oral microbiome toward a more youthful composition. Prior work showed rapamycin extends lifespan when started at 9 or 20 months in mice, and short-term treatments (6–12 weeks) increase lifespan, improve cardiac function, and restore immune function. mTORC1 inhibition has also shown effects in companion dogs (heart function) and humans (immune function, skin aging). Epidemiologic data: >60% of U.S. adults aged ≥65 have periodontitis; periodontal disease is associated with increased risk of heart disease, diabetes, and Alzheimer's disease."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Study Design – Two-Cohort Longitudinal Animal Study",
+      "content": "Two parallel longitudinal studies at two independent sites: (1) NIA-UW cohort: C57BL/6Nia mice housed at University of Washington. Young (6 mo), Adult (13 mo), Old (20 mo) groups. Old mice treated with eudragit (control) or 42ppm eRAPA (rapamycin) for 8 weeks. n=5 young, 5 adult, 20 old (10 eudragit, 10 rapamycin). (2) JAX cohort: C57BL/6J mice at The Jackson Laboratory. n=13 young, 26 old (13 eudragit, 13 rapamycin). JAX cohort had pre- and post-treatment microCT imaging to confirm new bone growth vs. attenuation of loss. All data from female mice. Animals sacrificed at ~22 months. Drug: encapsulated rapamycin (eRAPA) at 42ppm in chow — dose previously shown to significantly increase lifespan in UMHET3 and C57BL/6J mice."
+    },
+    {
+      "page": 3,
+      "type": "figure",
+      "title": "Figure 1 – Experimental Design and Periodontal Bone Loss Measurement",
+      "content": "Panel A: Timeline diagram showing NIA-UW (C57BL/6Nia) and JAX (C57BL/6J) cohort designs. NIA-UW: received from NIA at 4, 11, 18 months; acclimated 2 months; tissue collection at 6 and 13 months; 8-week treatment starting at 20 months; sacrifice at ~22 months. JAX: initial microCT before treatment, final microCT after 8 weeks; sacrifice at ~22 months. Panel B: Representative mandible microCT image showing measurement methodology. Periodontal bone loss measured as distance from cementoenamel junction (CEJ) to alveolar bone crest (ABC) at 16 predetermined landmarks on buccal aspect of maxillary and mandibular periodontium. Larger CEJ-ABC values = greater bone loss. 3–4 independent observers performed blinded analysis."
+    },
+    {
+      "page": 4,
+      "type": "figure",
+      "title": "Figure 2 – Rapamycin Reverses Age-Associated Periodontal Bone Loss (NIA-UW and JAX)",
+      "content": "Panels A & B: Representative microCT images of NIA-UW maxillary (A) and mandibular (B) teeth in Young, Old, and Old+Rapamycin groups. Visible bone loss in Old group reversed in Old+Rapamycin. Panel C (NIA-UW): Box-and-whisker plots of CEJ-ABC distances (μm) for maxilla and mandible. Significant age-associated bone loss (Young < Adult < Old). Old+Rapamycin had significantly more bone than Old controls. Statistical significance: *p<0.05, **p<0.01, ***p<0.005 (unpaired t-test). Panels D & E (JAX): Representative microCT images of same animals before (Old) and after (Old+Rapamycin) 8-week treatment. Bone loss visible before treatment; reversed after rapamycin. White arrowheads indicate areas of bone loss and reversal. Panel F (JAX): Longitudinal comparison (paired t-test) showing Old rapamycin-treated mice had significantly more periodontal bone vs. eudragit controls AND vs. their own pre-treatment baseline. Confirms new bone growth, not just attenuation of loss. Statistical significance: *p<0.05, **p<0.01, ***p<0.005."
+    },
+    {
+      "page": 5,
+      "type": "figure",
+      "title": "Figure 3 – Rapamycin Attenuates RANKL Expression and TRAP+ Osteoclasts in Periodontal Bone",
+      "content": "Panels A & B: Western blot analysis of RANKL and OPG in periodontal bone from NIA-UW (A) and JAX (B) cohorts. Both cohorts show increased RANKL expression with age; 8 weeks rapamycin ameliorated increased RANKL. OPG levels relatively stable. Panel C: Quantification of RANKL/OPG ratio (NIA-UW). Ratio increases with age (Young < Adult < Old), indicating bone resorption exceeding formation. Old+Rapamycin shows significantly reduced RANKL/OPG ratio. *p<0.05 (unpaired t-test). Panel D: Representative histological sections of alveolar bone furcation stained with TRAP azo-dye and FastGreen counterstain (40x). Young shows few TRAP+ cells; Old shows many; Old+Rapamycin shows reduced TRAP+ cells. Panel E: Enumeration of TRAP+ cells by two independent observers. Significant increase with age; significant decrease with rapamycin treatment. ***p<0.005, *p<0.05. Conclusion: Rapamycin reverses periodontal bone loss at least in part through inhibition of bone resorption (osteoclast suppression)."
+    },
+    {
+      "page": 6,
+      "type": "figure",
+      "title": "Figure 4 – Rapamycin Reverses NF-κB Inflammatory Signaling and Cytokine Profiles in Periodontium",
+      "content": "Panels A & B: Western blot of NF-κB p65 and IκBα in gingiva (A) and periodontal bone (B) from Young, Adult, Old, and Old+Rapamycin groups. Age-associated increase in NF-κB p65 with corresponding decrease in IκBα (indicating increased NF-κB activation). 8 weeks rapamycin reversed these changes in both tissues. Panels C & D: Quantification of NF-κB p65 and IκBα/p-IκBα fold change relative to GAPDH. Panels E & F: Cytokine/chemokine proteome profiler (Mouse XL Cytokine Array, R&D Systems) from pooled gingiva (E) and periodontal bone (F) samples. Cytokines measured include: TNF-α, IL-1β, IL-6, IL-7, MIP-1α/β, MIP-3α/β, RANTES (CCL5), IGFBP-6, MMP2, MMP3, OPN, VEGF, IGFBP-2, CXCL16, MCSF, MPO, NMM9, LIX (CXCL5). Data shown as fold-change relative to Young (set to 1). Old mice show elevated expression of most cytokines vs. Young. Old+Rapamycin shows reversal of most age-associated cytokine changes in both gingiva and periodontal bone. All shown changes statistically significant (p<0.05) except CXCL16 and MCSF in gingiva."
+    },
+    {
+      "page": 7,
+      "type": "figure",
+      "title": "Figure 5 – Rapamycin Shifts Aged Oral Microbiome Toward Youthful Composition",
+      "content": "16S rRNA gene sequencing (V3-V4 region) with ASV analysis. Panel A: Alpha diversity (Observed and Chao1 measures) for Young (Y), Old (O), and Old+Rapamycin (R). Significant increase in species richness with aging (p<0.05); rapamycin attenuated this increase. Panel B: Phylum-level abundance (normalized, log10 scale). Bacteroidetes: significantly elevated in Old vs. Young (p<0.001); significantly reduced in Old+Rapamycin vs. Old. No significant difference between Young and Old+Rapamycin (pooled across sites). JAX cohort: Old+Rapamycin had even lower Bacteroidetes than Young (p<0.05). UW cohort: rapamycin lowered Bacteroidetes to Young levels. Firmicutes and Proteobacteria: significant age-dependent differences (p<0.05, p<0.01) but not significantly altered by rapamycin. Panel C: PCoA using weighted UniFrac distances. Old+Rapamycin clusters with Young; significant separation between Old and Old+Rapamycin (p<0.01; Axis 1 = 70.3%). No significant difference between Young and Old+Rapamycin. No batch effect between JAX and NIA-UW cohorts (PERMANOVA, nperm=999, p=0.34). Conclusion: 8-week rapamycin treatment reverts aged oral microbiome to youthful state."
+    },
+    {
+      "page": 6,
+      "type": "text",
+      "title": "Discussion – Key Conclusions and Future Directions",
+      "content": "Short-term rapamycin treatment in aged mice reverses all three clinically defining features of periodontal disease: bone loss, inflammation, and microbiome dysbiosis. Authors claim this is the first report of rejuvenation in the aged oral cavity. Supports the Geroscience Hypothesis. Key open questions for future studies: (1) Whether effects persist after treatment cessation (cardiac function improvements from similar regimen persist ≥8 weeks post-treatment per Quarles et al., 2020); (2) Whether effects are mediated locally (mTORC1 in gingiva/bone) or systemically (immune function); (3) Whether other oral health features (e.g., salivary function) are improved; (4) Whether other geroscience interventions (e.g., senolytic clearance) phenocopy rapamycin effects. Clinical implication: rapamycin is already FDA-approved, so clinical trials in humans are feasible."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "title": "Methods – Animal Studies, Drug Administration, and Imaging",
+      "content": "Animal strains: C57BL/6Nia (NIA-UW) and C57BL/6J (JAX). Drug: encapsulated rapamycin (eRAPA) from Rapamycin Holdings, Inc. at 42ppm in chow. Control: eudragit (encapsulation material without rapamycin) at 42ppm. All data from female mice. NIA-UW: 5 young, 5 adult, 20 old (10 eudragit, 10 rapamycin). JAX: 13 young, 26 old (13 eudragit, 13 rapamycin). MicroCT imaging: NIA-UW — Skyscan 1076/1173 at 8–18 μm resolution (5 kV, 179 μA, 360 ms, 0.5 Al filter, 0.7° rotation, 3-frame averaging); JAX — Perkin-Elmer Quantum GX at 17–50 μm (55 kV, 145 μA, 4 min, 360°). Bone loss measured as CEJ-ABC distance at 16 landmarks; 3–4 independent blinded observers. IACUC protocols: UW #4359-01, JAX #06005-A24."
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "title": "Methods – Western Blot, Histology, Microbiome Sequencing, and Statistics",
+      "content": "Western blot: RIPA lysis, SDS-PAGE (10–12%), PVDF membrane. Antibodies: NF-κB p65 (Cell Signaling 8242), p-IκBα (Santa Cruz sc8404), IκBα (Abcam 32518), GAPDH (Cell Signaling 5174), RANKL (Santa Cruz sc377079), OPG (R&D Systems AF459). Cytokine array: Mouse XL Cytokine Array Kit (R&D Systems ARY028), 200 μg protein lysate. Histology: Bouin's fixation, AFS demineralization, paraffin embedding, 5 μm coronal sections, TRAP staining (Sigma-Aldrich 387A-1KT), FastGreen counterstain, Nikon Eclipse 90i (40x). Microbiome: QIAamp DNA Microbiome Kit (Qiagen); V3-V4 16S rRNA amplification; Illumina MiSeq (600 cycle, 478 cycles run); 5.68 million paired-end reads (2×239 bp); Qiime2 v2019.1; DADA2 denoising; HOMD v15.1 taxonomy; samples with <10,000 reads excluded. Statistics: Student's t-test or paired t-test; one-way ANOVA with Tukey post-hoc; p<0.05 significant. Microbiome: Wilcoxon rank-sum and two-tailed paired t-test (α=0.05); weighted UniFrac for beta diversity. Data deposited: ENA accession PRJEB35672; Dryad DOI: 10.5061/dryad.f4qrfj6sn."
+    },
+    {
+      "page": 13,
+      "type": "table",
+      "title": "Funding Sources",
+      "content": "National Institute of Dental and Craniofacial Research: DE027254 (Jonathan Y An), DE023810 (Jonathan Y An, Jeffrey S McLean), DE020102 (Jonathan Y An, Jeffrey S McLean). National Institute on Aging: AG054180 (Catherine Kaczorowski), AG038070 (Catherine Kaczorowski, x2), AG013280 (Matt Kaeberlein). National Institutes of Health: TR002318 (Kristopher A Kerns). Funders had no role in study design, data collection, interpretation, or publication decision."
+    }
+  ],
+  "key_findings": [
+    "8 weeks of rapamycin (42ppm eRAPA) in aged mice (20 months) significantly reversed periodontal bone loss in both maxilla and mandible, confirmed by microCT in two independent cohorts (NIA-UW and JAX).",
+    "Longitudinal microCT in JAX cohort confirmed actual new bone growth (not just attenuation of loss): rapamycin-treated old mice had significantly more bone than their own pre-treatment baseline.",
+    "Rapamycin suppressed age-associated increases in RANKL expression and RANKL:OPG ratio in periodontal bone, indicating inhibition of osteoclast-driven bone resorption.",
+    "TRAP+ osteoclast cell counts were significantly elevated with age and significantly reduced by rapamycin treatment (p<0.005).",
+    "Rapamycin reversed age-associated NF-κB p65 upregulation and IκBα downregulation in both gingival tissue and periodontal bone, restoring a youthful inflammatory state.",
+    "Rapamycin reversed most age-associated cytokine/chemokine elevations (TNF-α, IL-1β, IL-6, MMPs, MIPs, RANTES, OPN, etc.) in both gingiva and periodontal bone (all p<0.05).",
+    "Oral microbiome alpha diversity increased significantly with aging; rapamycin attenuated this increase.",
+    "Bacteroidetes phylum (includes periodontal pathogens P. gingivalis, T. denticola, B. forsythus) was significantly elevated in old mice and significantly reduced by rapamycin to young-equivalent levels.",
+    "Beta diversity (weighted UniFrac PCoA): old+rapamycin clustered with young mice; significant separation from old controls (p<0.01, Axis 1 = 70.3%). No significant difference between young and old+rapamycin.",
+    "No batch effect detected between JAX and NIA-UW cohorts (PERMANOVA p=0.34), strengthening cross-site reproducibility.",
+    "Study used female mice only; rapamycin at 42ppm has been shown to significantly increase lifespan in C57BL/6J mice.",
+    "This is described as the first report of rejuvenation in the aged oral cavity, supporting the Geroscience Hypothesis.",
+    "Rapamycin is FDA-approved, making clinical translation feasible; authors suggest clinical trials are warranted."
+  ],
+  "document_date": "2020-04-28",
+  "milestones": [
+    {
+      "title": "Prior rapamycin periodontitis study published",
+      "description": "An et al. 2017 published showing rapamycin treatment attenuates age-associated periodontitis in mice (GeroScience), providing the foundational prior work for this study.",
+      "date": "2017",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Consistent with that hypothesis, aged mice treated with rapamycin have greater levels of periodontal bone than control animals (An et al., 2017).",
+      "page": 2
+    },
+    {
+      "title": "Manuscript received by eLife",
+      "description": "The manuscript was received by eLife journal for peer review.",
+      "date": "2019-12-10",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Received: 10 December 2019",
+      "page": 1
+    },
+    {
+      "title": "Manuscript accepted by eLife",
+      "description": "The manuscript was accepted for publication in eLife.",
+      "date": "2020-04-17",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Accepted: 17 April 2020",
+      "page": 1
+    },
+    {
+      "title": "Publication in eLife",
+      "description": "Research article published in eLife (DOI: 10.7554/eLife.54318).",
+      "date": "2020-04-28",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Published: 28 April 2020",
+      "page": 1
+    },
+    {
+      "title": "16S rDNA sequences deposited to ENA",
+      "description": "Raw V4-16S rDNA sequences deposited at the European Nucleotide Archive under study accession PRJEB35672.",
+      "date": "2019",
+      "date_precision": "year",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "The V4-16S rDNA sequences in raw format, prior to post-processing and data analysis, have been deposited at the European Nucleotide Archive (ENA) under study accession no. PRJEB35672.",
+      "page": 13
+    },
+    {
+      "title": "Future: Durability study of rapamycin oral health effects post-treatment",
+      "description": "Planned future study to determine whether oral health improvements persist after rapamycin treatment cessation, analogous to cardiac function persistence observed by Quarles et al. 2020.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "One such question is whether the effects of rapamycin on the aged periodontium will persist after the treatment period or will rapidly revert back to the aged state.",
+      "page": 7
+    },
+    {
+      "title": "Future: Mechanism of action study (local vs. systemic mTORC1 inhibition)",
+      "description": "Planned future study to determine whether rapamycin effects on periodontium are mediated through local mTORC1 inhibition in gingiva/bone or through systemic immune effects.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "It will also be important in future studies to determine whether these effects are mediated through local inhibition of mTORC1 in the gingiva and periodontal bone or through systemic effects on immune function or other tissues.",
+      "page": 7
+    },
+    {
+      "title": "Future: Clinical trial in humans",
+      "description": "Suggested future clinical trial to evaluate whether rapamycin has the same effects on gum health in humans as in mice, leveraging its existing FDA approval.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "clinical",
+      "source_quote": "Rapamycin is already approved for use in people, so a clinical trial could reveal whether it has the same effects on gum health in humans as it does in mice.",
+      "page": 2
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file_path": "/test-document-1",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "This is a single-page test document containing only the phrase \"This is a test document.\" There is no scientific, experimental, or project-related content present. The document provides no information relevant to TRL assessment.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Test Document Content",
+      "content": "The document contains only the text: 'This is a test document.' No scientific, experimental, regulatory, or project-related content is present."
+    }
+  ],
+  "key_findings": [
+    "Document contains no scientifically relevant content. Only text present is 'This is a test document.'"
+  ],
+  "milestones": []
+}

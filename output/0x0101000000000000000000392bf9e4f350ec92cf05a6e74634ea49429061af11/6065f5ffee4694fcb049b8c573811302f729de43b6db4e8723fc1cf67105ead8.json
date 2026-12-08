@@ -1,0 +1,101 @@
+{
+  "file_path": "/periodontal-updates202512.pdf",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "high",
+  "summary": "This is a project overview document for a geroscience-based approach to treating age-related periodontal disease using small-molecule inhibitors of the PI3K/NFκB/mTOR inflammatory pathway. The project is at the preclinical stage, building on prior published in vivo evidence (eLife publication) showing reversal of periodontal bone loss in aged mice with rapamycin. The document covers therapeutic concept, team, IP status, and planned milestones for future animal studies.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Project Overview & Scientific Foundation",
+      "content": "Project Title: Geroscience-Based Reversal of Periodontal Disease (noted as 'finished, seminar to be organized').\n\nTherapeutic Concept: Applies a geroscience approach to treat age-related periodontal disease by targeting underlying biological aging rather than symptoms. Uses small-molecule inhibitors of the PI3K/NFκB/mTOR inflammatory pathway to reverse periodontal tissue and bone loss in aged mouse models. Aims to establish the first non-surgical, medical therapy for an age-related oral disease with systemic health implications.\n\nTarget Indication: Primary – Age-related periodontal disease (periodontitis). Secondary – Peri-implantitis, and broader impacts on cognitive decline and healthspan.\n\nPatient Population: Very large; >70% of older adults are affected by periodontal disease, representing a major global unmet medical need.\n\nMechanism of Action: Systemic or local administration of small-molecule inhibitors targeting inflammaging pathways (PI3K/NFκB/mTOR) to reduce chronic inflammation, restore periodontal tissue homeostasis, reverse bone loss, and potentially improve systemic aging phenotypes. Rapamycin is used as a positive control.\n\nBiological Target: Inflammatory signaling pathways associated with aging, specifically PI3K / NFκB / mTOR (pathway-level modulation)."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Current Development Stage",
+      "content": "Status: Finished; seminar to be organized.\n\nPreclinical stage. The project builds on prior in vivo evidence (eLife publication) showing reversal of age-related periodontal bone loss in mice following 8-week oral rapamycin treatment. The current study proposes testing five candidate compounds in aged mouse models.\n\nKey evidence base: Published eLife paper demonstrating in vivo reversal of age-related periodontal bone loss in mice with 8-week oral rapamycin treatment. This constitutes the foundational proof-of-concept for the therapeutic approach."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Development Timeline & Milestones",
+      "content": "Three planned major milestones (no specific dates provided):\n1. 8-week systemic administration study of five candidate compounds in aged mice with periodontal disease.\n2. Local delivery sub-study (gum-line application) comparing effective compounds to locally delivered rapamycin.\n3. Evaluation of periodontal outcomes, cognitive function, and lifespan, generating preclinical IP for future spin-out."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Team Information",
+      "content": "Key Personnel:\n- Jonathan An, PhD – Project Lead / Principal Investigator\n- Matt Kaeberlein, PhD – Collaborator (healthspan and lifespan analysis)\n- Simon Johnson, PhD – Collaborator (neurodegeneration and cognition assessment)\n\nAffiliation: University of Washington, Seattle, USA\n\nTeam Expertise: Geroscience, periodontal biology, aging-related inflammation, animal models of aging, lifespan and healthspan analysis, neurodegeneration, translational aging research. The PI has direct access to a dental clinic to accelerate future human studies."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Intellectual Property Status",
+      "content": "Patent Application Status: No patents filed yet; IP to be generated contingent on successful outcomes.\n\nScope of IP Protection: Primarily methods of use, formulation, and delivery (e.g., toothpaste, trays, local pocket delivery) for existing small molecules targeting age-related periodontal disease and peri-implantitis.\n\nFreedom-to-Operate: Composition-of-matter IP is not expected (repurposing strategy). IP strength relies on delivery and formulation claims. Product development will likely require partnerships; no specific blocking patents identified."
+    }
+  ],
+  "key_findings": [
+    "Project is at preclinical stage (TRL 2-3), with foundational in vivo evidence from a published eLife paper showing reversal of age-related periodontal bone loss in aged mice following 8-week oral rapamycin treatment.",
+    "Therapeutic approach uses small-molecule inhibitors of PI3K/NFκB/mTOR inflammaging pathways; rapamycin serves as positive control in animal studies.",
+    "Five candidate compounds are proposed for testing in aged mouse models via systemic administration (8-week study), with a follow-on local delivery sub-study.",
+    "No patents have been filed yet; IP strategy is based on methods of use, formulation, and delivery claims (repurposing strategy, no composition-of-matter IP expected).",
+    "Team is based at University of Washington; PI (Jonathan An, PhD) has direct access to a dental clinic, enabling future translational/human studies.",
+    "Secondary endpoints include cognitive function and lifespan assessment, reflecting the broader geroscience framing of the project.",
+    "Target patient population is very large: >70% of older adults affected by periodontal disease.",
+    "Project is described as 'finished' with a seminar to be organized, suggesting the preclinical work described may be complete or near-complete."
+  ],
+  "milestones": [
+    {
+      "title": "Prior In Vivo Rapamycin Study (eLife Publication)",
+      "description": "Published in vivo evidence in eLife showing reversal of age-related periodontal bone loss in mice following 8-week oral rapamycin treatment. This is the foundational proof-of-concept study for the project.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "The project builds on prior in vivo evidence (eLife publication) showing reversal of age-related periodontal bone loss in mice following 8-week oral rapamycin treatment.",
+      "page": 2
+    },
+    {
+      "title": "8-Week Systemic Compound Administration Study",
+      "description": "8-week systemic administration study of five candidate small-molecule compounds in aged mice with periodontal disease, comparing efficacy against rapamycin positive control.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "8-week systemic administration study of five candidate compounds in aged mice with periodontal disease.",
+      "page": 2
+    },
+    {
+      "title": "Local Delivery Sub-Study",
+      "description": "Local delivery sub-study using gum-line application, comparing effective compounds identified in the systemic study to locally delivered rapamycin.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Local delivery sub-study (gum-line application) comparing effective compounds to locally delivered rapamycin.",
+      "page": 2
+    },
+    {
+      "title": "Evaluation of Periodontal, Cognitive, and Lifespan Outcomes / Preclinical IP Generation",
+      "description": "Comprehensive evaluation of periodontal outcomes, cognitive function, and lifespan in treated aged mice, with the goal of generating preclinical IP for a future spin-out company.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "research",
+      "source_quote": "Evaluation of periodontal outcomes, cognitive function, and lifespan, generating preclinical IP for future spin-out.",
+      "page": 2
+    },
+    {
+      "title": "IP Filing (Contingent on Study Outcomes)",
+      "description": "Patent applications to be filed covering methods of use, formulation, and delivery of small molecules for age-related periodontal disease and peri-implantitis, contingent on successful experimental outcomes.",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "ip",
+      "source_quote": "No patents filed yet; IP to be generated contingent on successful outcomes.",
+      "page": 3
+    }
+  ]
+}
