@@ -1,5 +1,6 @@
 import { createClient } from "@sanity/client"
-import { SANITY_DATASETS, SANITY_PROJECT_ID } from "./config.js"
+import { SANITY_PROJECT_ID } from "./config.js"
+import { sanityDataset } from "./environment.js"
 import type {
   ScheduleStatus,
   ScoringResult,
@@ -9,22 +10,13 @@ import type {
 import { notifySlack } from "./slack.js"
 import { closedTodosOf, mergeTodos, type StoredTodo } from "./todos.js"
 
-type Environment = "staging" | "production"
-
-const environment: Environment =
-  process.env.ENVIRONMENT === "production" ? "production" : "staging"
-
-const dataset = SANITY_DATASETS[environment]
-
-console.log(`Using ${environment} environment (dataset: ${dataset})`)
-
 const publishImmediately = process.env.SANITY_PUBLISH_IMMEDIATELY === "true"
 
 const ONCHAIN_LAB_TYPE = "onChainLab"
 
 const client = createClient({
   projectId: SANITY_PROJECT_ID,
-  dataset,
+  dataset: sanityDataset,
   apiVersion: "2026-01-21",
   token: process.env.SANITY_API_TOKEN,
   useCdn: false,

@@ -18,8 +18,11 @@ export const TEMPERATURE = {
 
 export const EXTRACTION_VERSION = 2
 
-export const MOLECULE_GRAPHQL_ENDPOINT =
-  "https://production.graphql.api.molecule.xyz/graphql"
+/** Molecule GraphQL API per environment; ENVIRONMENT picks it together with the Sanity dataset. */
+export const MOLECULE_GRAPHQL_ENDPOINTS = {
+  staging: "https://staging.graphql.api.molecule.xyz/graphql",
+  production: "https://production.graphql.api.molecule.xyz/graphql",
+} as const
 
 /** Public project page base URL; a project's `shortname` is appended to it. */
 export const MOLECULE_PROJECT_BASE_URL = "https://molecule.xyz/projects"

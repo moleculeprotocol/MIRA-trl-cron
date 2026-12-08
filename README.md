@@ -178,6 +178,7 @@ The themes step (`src/mira-report/insights.ts`) is the only LLM call. It uses th
 src/index.ts          Main entry point and pipeline orchestrator
 src/mira-report/      MIRA chat report: Langfuse -> aggregate -> LLM themes -> console | Slack
 lib/config.ts         Constants: model IDs, API endpoints, contract addresses, test projects
+lib/environment.ts    Picks the Molecule API and Sanity dataset from ENVIRONMENT
 lib/llm.ts            All AI logic: extraction, questionnaire, classification, scoring, todos
 lib/molecule.ts       Molecule GraphQL API client (fetches projects and dataroom files)
 lib/sanity.ts         Sanity CMS integration (storage and change detection)
@@ -236,12 +237,12 @@ pnpm dev:all
 | Variable | Required | Description |
 |----------|----------|-------------|
 | `ANTHROPIC_API_KEY` | Yes | Anthropic API key for Claude models |
-| `MOLECULE_API_KEY` | Yes | API key for Molecule's GraphQL endpoint |
+| `MOLECULE_API_KEY` | Yes | API key for Molecule's GraphQL endpoint, issued by the environment's API (a staging key for staging) |
 | `SANITY_API_TOKEN` | Yes | Authentication token for Sanity CMS |
 | `SLACK_BOT_TOKEN` | No | Slack bot user OAuth token (`xoxb-...`) for notifications (production only) |
 | `SLACK_CHANNEL_ID` | No | Slack channel ID (`C...`) to post notifications to |
 | `SANITY_STUDIO_URL` | No | Base URL for Sanity Studio (required for Slack notification links) |
-| `ENVIRONMENT` | No | `staging` or `production` -- controls Sanity dataset |
+| `ENVIRONMENT` | No | `staging` or `production` -- controls both the Molecule API the data rooms are read from and the Sanity dataset written to. Anything but `production` is staging |
 | `SANITY_PUBLISH_IMMEDIATELY` | No | `true` to write TRL/scoring data directly to the published document instead of a draft |
 | `OCL_ID` | No | Process only this single OCL ID; overrides `USE_ALL_PROJECTS` when set |
 | `USE_ALL_PROJECTS` | No | `true` to fetch all projects; otherwise uses test projects (ignored when `OCL_ID` is set) |
@@ -272,4 +273,4 @@ Two GitHub Actions workflows run on a schedule:
 | `.github/workflows/trl-assessment.yml` | Daily, 08:00 UTC | Runs the TRL pipeline over all projects, commits updated extraction caches back to the repo |
 | `.github/workflows/mira-report.yml` | Mondays, 08:00 UTC, even ISO weeks only | Builds the MIRA chat report for the last 14 days and posts it to Slack |
 
-Both can be triggered manually. The TRL workflow takes options for environment, project scope, and force-processing. The report workflow takes a window length, a flag to print to the job log instead of posting to Slack, and a flag to ignore the even-week check (cron cannot express "every 14 days", so the first step skips odd ISO weeks). If the report fails, the workflow posts a failure notice to the same Slack channel.
+Both can be triggered manually. The TRL workflow takes options for environment, project scope, and force-processing. A staging run reads the staging Molecule API with the `MOLECULE_API_KEY_STAGING` repository secret; production runs keep using `MOLECULE_API_KEY`. The report workflow takes a window length, a flag to print to the job log instead of posting to Slack, and a flag to ignore the even-week check (cron cannot express "every 14 days", so the first step skips odd ISO weeks). If the report fails, the workflow posts a failure notice to the same Slack channel.
