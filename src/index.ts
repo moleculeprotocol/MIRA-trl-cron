@@ -7,6 +7,8 @@ import {
   formatExtractedDocumentsAsText,
   generateTodos,
   getTrlAnalysis,
+  type ScheduleStatus,
+  TRAFFIC_LIGHT_LABELS,
 } from "../lib/llm.js"
 import { getLocalInputFiles } from "../lib/local-files.js"
 import {
@@ -18,8 +20,11 @@ import {
 import {
   dataroomHashChanged,
   getClosedTodos,
+  updateScheduleStatus,
   updateTrlAndScoringAsDraft,
 } from "../lib/sanity.js"
+
+const scheduleOnly = process.env.SCHEDULE_ONLY === "true"
 
 interface Project {
   oclId: string
@@ -60,6 +65,32 @@ function logScoringResults(
   console.log("=====================================\n")
 }
 
+function logScheduleStatus(
+  name: string,
+  oclId: string,
+  scheduleStatus: ScheduleStatus,
+): void {
+  console.log("\n========== PROJECT VITALS ==========")
+  console.log(`Project: ${name} (${oclId})`)
+  console.log(
+    `Status: ${TRAFFIC_LIGHT_LABELS[scheduleStatus.traffic_light]} (${scheduleStatus.traffic_light})`,
+  )
+  console.log(`Confidence: ${scheduleStatus.confidence}`)
+  console.log(`Report: ${scheduleStatus.report}`)
+  console.log("\n--- AI Analysis Page ---")
+  console.log(`Rationale (investors): ${scheduleStatus.rationale}`)
+  console.log(`\nFix (team): ${scheduleStatus.fix}`)
+  if (scheduleStatus.signals.length > 0) {
+    console.log(`\nSignals (${scheduleStatus.signals.length}):`)
+    for (const s of scheduleStatus.signals) {
+      const ref = s.reference_date ? ` [${s.reference_date}]` : ""
+      const src = s.source_document ? ` (${s.source_document})` : ""
+      console.log(`  • (${s.impact})${ref} ${s.observation}${src}`)
+    }
+  }
+  console.log("=====================================\n")
+}
+
 async function processProject(project: Project): Promise<void> {
   const { oclId, name } = project
 
@@ -72,10 +103,15 @@ async function processProject(project: Project): Promise<void> {
 
   const { shortname, files } = await getProjectDataRoom(oclId)
   const currentHash = await getDataRoomHash(files, localInputFiles)
-  const hashChanged = await dataroomHashChanged(oclId, currentHash)
   const forceProcess = process.env.FORCE_PROCESS === "true"
 
-  if (!hashChanged && !forceProcess) {
+  // The schedule status depends on today's date, not just the data room, so
+  // status-only runs never skip on an unchanged hash.
+  if (
+    !scheduleOnly &&
+    !forceProcess &&
+    !(await dataroomHashChanged(oclId, currentHash))
+  ) {
     console.log(
       `Skipping ${oclId} - dataroom hash unchanged (set FORCE_PROCESS=true to override)`,
     )
@@ -108,6 +144,17 @@ async function processProject(project: Project): Promise<void> {
     extractions,
     extractableFiles,
   )
+
+  if (scheduleOnly) {
+    const scheduleStatus = await assessScheduleStatus(
+      extractions,
+      extractableFiles,
+    )
+    if (!scheduleStatus) return
+    logScheduleStatus(name, oclId, scheduleStatus)
+    await updateScheduleStatus(oclId, scheduleStatus)
+    return
+  }
 
   if (!complete) {
     console.log(
@@ -197,21 +244,7 @@ async function processProject(project: Project): Promise<void> {
   )
 
   if (scheduleStatus) {
-    console.log("\n========== SCHEDULE STATUS ==========")
-    console.log(`Project: ${name} (${oclId})`)
-    console.log(`Traffic Light: ${scheduleStatus.traffic_light.toUpperCase()}`)
-    console.log(`Confidence: ${scheduleStatus.confidence}`)
-    console.log(`\nRationale (investors): ${scheduleStatus.rationale}`)
-    console.log(`\nFix (team): ${scheduleStatus.fix}`)
-    if (scheduleStatus.signals.length > 0) {
-      console.log(`\nSignals (${scheduleStatus.signals.length}):`)
-      for (const s of scheduleStatus.signals) {
-        const ref = s.reference_date ? ` [${s.reference_date}]` : ""
-        const src = s.source_document ? ` (${s.source_document})` : ""
-        console.log(`  • (${s.impact})${ref} ${s.observation}${src}`)
-      }
-    }
-    console.log("=====================================\n")
+    logScheduleStatus(name, oclId, scheduleStatus)
   }
 
   // Step 5: Update Sanity with TRL data, scoring results, and todos
@@ -223,6 +256,7 @@ async function processProject(project: Project): Promise<void> {
     currentHash,
     scoringResult,
     todos,
+    scheduleStatus,
     complete,
   )
 

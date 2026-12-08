@@ -1,6 +1,11 @@
 import { createClient } from "@sanity/client"
 import { SANITY_DATASETS, SANITY_PROJECT_ID } from "./config.js"
-import type { ScoringResult, TodoItem, TrlAnalysis } from "./llm.js"
+import type {
+  ScheduleStatus,
+  ScoringResult,
+  TodoItem,
+  TrlAnalysis,
+} from "./llm.js"
 import { notifySlack } from "./slack.js"
 import { closedTodosOf, mergeTodos, type StoredTodo } from "./todos.js"
 
@@ -82,6 +87,77 @@ function transformScoringForSanity(scoringResult: ScoringResult) {
   }
 }
 
+function transformScheduleStatusForSanity(scheduleStatus: ScheduleStatus) {
+  return {
+    _type: "scheduleStatus" as const,
+    trafficLight: scheduleStatus.traffic_light,
+    confidence: scheduleStatus.confidence,
+    report: scheduleStatus.report,
+    rationale: scheduleStatus.rationale,
+    fix: scheduleStatus.fix,
+    signals: scheduleStatus.signals.map((signal, index) => ({
+      _type: "scheduleSignal" as const,
+      _key: `signal-${index}`,
+      observation: signal.observation,
+      milestoneTitle: signal.milestone_title ?? null,
+      referenceDate: signal.reference_date ?? null,
+      sourceDocument: signal.source_document ?? null,
+      impact: signal.impact,
+    })),
+    assessedAt: new Date().toISOString(),
+  }
+}
+
+/**
+ * Writes only the schedule status, leaving TRL, scoring, todos and the
+ * dataroom hash untouched. When publishing immediately, an existing draft is
+ * patched as well (not deleted), so unpublished edits survive and a later
+ * publish of that draft does not drop the status.
+ */
+export async function updateScheduleStatus(
+  oclId: string,
+  scheduleStatus: ScheduleStatus,
+) {
+  const draftId = `drafts.${oclId}`
+  const [existingDraft, published] = await Promise.all([
+    client.getDocument(draftId),
+    client.getDocument(oclId),
+  ])
+
+  if (!published) {
+    throw new Error(`onChainLab ${oclId} not found`)
+  }
+
+  if (published._type !== ONCHAIN_LAB_TYPE) {
+    throw new Error(
+      `Document ${oclId} is of type "${published._type}", expected "${ONCHAIN_LAB_TYPE}"`,
+    )
+  }
+
+  const data = {
+    scheduleStatus: transformScheduleStatusForSanity(scheduleStatus),
+  }
+  const transaction = client.transaction()
+
+  if (publishImmediately) {
+    transaction.patch(oclId, (patch) => patch.set(data))
+  }
+  if (existingDraft) {
+    transaction.patch(draftId, (patch) => patch.set(data))
+  } else if (!publishImmediately) {
+    transaction.create({ ...published, _id: draftId, ...data })
+  }
+
+  await transaction.commit()
+
+  const target = publishImmediately
+    ? `published${existingDraft ? " + draft" : ""}`
+    : "draft"
+  console.log(
+    `Schedule status (${scheduleStatus.traffic_light}) written to ${target} for ${oclId}`,
+  )
+}
+
 /**
  * Returns the todos the team has closed for a project. Reads the draft first
  * (the latest editorial state), falling back to the published document.
@@ -101,8 +177,9 @@ export async function updateTrlAndScoringAsDraft(
   trlAnalysis: TrlAnalysis,
   hash: string,
   scoringResult: ScoringResult | null,
-  todos: TodoItem[] | null = null,
-  commitHash = true,
+  todos: TodoItem[] | null,
+  scheduleStatus: ScheduleStatus | null,
+  commitHash: boolean,
 ) {
   const draftId = `drafts.${oclId}`
 
@@ -120,6 +197,10 @@ export async function updateTrlAndScoringAsDraft(
 
   if (scoringResult) {
     trlData.projectScoring = transformScoringForSanity(scoringResult)
+  }
+
+  if (scheduleStatus) {
+    trlData.scheduleStatus = transformScheduleStatusForSanity(scheduleStatus)
   }
 
   // The onChainLab document must already exist. We only add TRL/scoring data.
@@ -170,7 +251,7 @@ export async function updateTrlAndScoringAsDraft(
       : ""
   const action = publishImmediately ? "Published" : "Draft created/updated"
   console.log(
-    `${action} for ${oclId} with trlValue: ${trlAnalysis.trl_classification}${scoringResult ? ` and scoring (final: ${scoringResult.scoring.final_weighted_score.toFixed(2)})` : ""}${todoSummary}`,
+    `${action} for ${oclId} with trlValue: ${trlAnalysis.trl_classification}${scoringResult ? ` and scoring (final: ${scoringResult.scoring.final_weighted_score.toFixed(2)})` : ""}${todoSummary}${scheduleStatus ? ` and schedule status: ${scheduleStatus.traffic_light}` : ""}`,
   )
 
   if (commitHash) {

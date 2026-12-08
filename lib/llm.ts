@@ -1730,6 +1730,11 @@ const scheduleStatusSchema = z.object({
   confidence: z
     .enum(["high", "medium", "low"])
     .describe("How confident the assessment is, given date coverage/recency"),
+  report: z
+    .string()
+    .describe(
+      "One plain sentence (max 12 words, one reason, no jargon or dates) for a compact UI badge, e.g. 'Work is progressing and information is up to date'.",
+    ),
   rationale: z
     .string()
     .describe(
@@ -1747,6 +1752,13 @@ const scheduleStatusSchema = z.object({
 
 export type ScheduleStatus = z.infer<typeof scheduleStatusSchema>
 export type TrafficLight = ScheduleStatus["traffic_light"]
+
+/** Display label for each traffic light, as shown in the project vitals UI. */
+export const TRAFFIC_LIGHT_LABELS: Record<TrafficLight, string> = {
+  green: "In progress — on track",
+  yellow: "Not enough information",
+  red: "Behind schedule",
+}
 
 const SCHEDULE_STATUS_PROMPT = `You are a biotech/pharma diligence analyst. Your job is to judge whether a project is ON TRACK or BEHIND SCHEDULE, using ONLY the date-anchored milestones and document dates extracted from the project's public data room.
 
@@ -1823,6 +1835,13 @@ YELLOW — Insufficient confidence to call it green or red. The evidence is spar
 YELLOW is the correct, honest answer whenever you cannot defend GREEN or RED with dated evidence.
 
 ## Writing the Outputs
+The traffic light is displayed to users with these labels: GREEN = "In progress — on track", YELLOW = "Not enough information", RED = "Behind schedule". Write every output so it reads naturally next to its label.
+- report (UI BADGE): ONE short, plain sentence of at most 12 words, readable by a non-scientist investor.
+  - State exactly ONE reason — the single main driver of the light. Never join two points with a semicolon, "and", or "but".
+  - No dates, quarters, filenames, milestone names, abbreviations, or technical jargon (e.g. not "untestable", "materiality buffer", "TRD", "G1").
+  - It must agree with the label. For YELLOW, say what information is MISSING or OUTDATED — not that something is late (lateness belongs to RED).
+  - No trailing period.
+  - Examples — GREEN: "Work is progressing and information is up to date". YELLOW: "No dated milestones to measure progress against" / "Latest information is more than a year old" / "No update yet on recently due milestones". RED: "Key milestones are overdue with no published update".
 - rationale (INVESTORS): 2-4 plain sentences explaining why the light is what it is, referencing the concrete dates/milestones that drove it. If the project has progressed but OFF its stated roadmap (dropped, replaced, or silently rescheduled milestones), say so explicitly — describe it as a deviation from the original plan rather than as progress. Be honest but measured — no hype, no unwarranted alarm. Avoid confidential specifics; keep it suitable for a prospective investor.
 - fix (PROJECT TEAM): explain which missing or outdated information caused a yellow/red, and name the specific PUBLIC documents/updates that, if added to the data room, would let the assessment reach (or confirm) green. Only suggest items that can be public and non-confidential — e.g. an updated roadmap with current target dates, a granted patent or public filing confirmation, a dated progress update or milestone summary, a published paper/preprint, a public clinical-trial registration, or a press release. Do NOT request confidential/proprietary data. If GREEN, state that no additional info is needed (or note minor items that would strengthen confidence).
 - signals: list the specific dated observations (positive, neutral, and negative) you relied on, each tied to a milestone/date and source document where possible. Include the ones that most influenced the decision.`

@@ -246,6 +246,7 @@ pnpm dev:all
 | `OCL_ID` | No | Process only this single OCL ID; overrides `USE_ALL_PROJECTS` when set |
 | `USE_ALL_PROJECTS` | No | `true` to fetch all projects; otherwise uses test projects (ignored when `OCL_ID` is set) |
 | `FORCE_PROCESS` | No | `true` to skip change detection and reprocess everything |
+| `SCHEDULE_ONLY` | No | `true` to only assess and write the schedule status (traffic light): always runs, skips TRL/scoring/todos, the dataroom hash, and Slack |
 
 The MIRA chat report (`pnpm report`) uses its own set. There are no defaults: a missing value fails before any network call.
 
