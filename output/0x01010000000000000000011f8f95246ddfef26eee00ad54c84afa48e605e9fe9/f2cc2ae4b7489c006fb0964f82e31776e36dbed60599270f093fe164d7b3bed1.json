@@ -1,0 +1,43 @@
+{
+  "file_path": "/target-product-profile-for-oral-gut-brain-candidate-bp-gb-01-in-leptin-resistance",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "medium",
+  "summary": "This document is a Target Product Profile (TPP) for BlackPearl's asset BP-GB-01, an oral gut-brain axis candidate targeting leptin resistance and metabolic syndrome. The document outlines desired efficacy, safety, and CNS penetration requirements, and references in-silico predictions (BBB crossing, ToxCast, hERG) as the primary evidence base. No wet-lab experimental data or animal/clinical results are presented, placing this project at an early TRL stage (likely TRL 1–2).",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Asset Overview & Indication",
+      "content": "Asset: BP-GB-01 (Gut-Brain Candidate). Indication: Leptin Resistance / Metabolic Syndrome. Route of Administration: Oral. Target Population: Adults with obesity and leptin resistance. Unmet Need: Current GLP-1 therapies (e.g., Wegovy) require injections and have significant side effects; patients need an oral, non-injectable alternative targeting the gut-brain axis. This section establishes the therapeutic concept and patient population but provides no experimental evidence."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Target Product Profile (TPP) — Efficacy, Safety, and Manufacturing Requirements",
+      "content": "Efficacy target: Restore leptin sensitivity. Safety target: Minimal systemic toxicity, cited as ToxCast 3/617 (interpreted as flagging only 3 out of 617 ToxCast assays — an in-silico prediction). CNS Penetration: BBB crossing required (BBB+, in-silico prediction). Stability/Manufacturing: 4–6 step synthesis for scalable manufacturing. All stated targets are aspirational TPP criteria or in-silico predictions; no wet-lab validation data are presented."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Competitive Advantage & In-Silico Evidence",
+      "content": "BlackPearl's computational engine designed BP-GB-01 to specifically cross the BBB and bind to the target without off-target toxicity. The document claims a superior safety profile compared to current oral options, supported exclusively by in-silico data. No cell-based, in vitro, or in vivo experimental results are cited. This positions the project at TRL 1–2 (concept with computational support only)."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Audit Trail & Data Integrity",
+      "content": "All predictions (BBB, ToxCast, hERG) are cryptographically secured with SHA-256 verification. Raw data files are available in the BlackPearl Data Room. This section confirms that the evidence base consists entirely of computational/in-silico predictions (BBB penetration, ToxCast safety panel, hERG cardiac safety), with no mention of experimental validation. The use of SHA-256 hashing indicates a focus on data provenance for the in-silico outputs."
+    }
+  ],
+  "key_findings": [
+    "Asset BP-GB-01 is an oral small molecule targeting the gut-brain axis for leptin resistance / metabolic syndrome — a concept-stage program.",
+    "All supporting evidence is in-silico only: BBB penetration prediction (BBB+), ToxCast safety profiling (3/617 assays flagged), and hERG cardiac safety prediction.",
+    "No wet-lab, cell-based, organoid, or animal model experiments are described — consistent with TRL 1–2.",
+    "Manufacturing feasibility is noted as a 4–6 step synthesis, but no actual synthesis or CMC data are presented.",
+    "Data integrity is maintained via SHA-256 cryptographic verification of in-silico prediction outputs stored in a data room.",
+    "Competitive differentiation is claimed over injectable GLP-1 therapies (e.g., Wegovy) based solely on computational design, not experimental comparison.",
+    "No IP (patents), regulatory interactions, funding status, or team information are disclosed in this document."
+  ],
+  "milestones": []
+}

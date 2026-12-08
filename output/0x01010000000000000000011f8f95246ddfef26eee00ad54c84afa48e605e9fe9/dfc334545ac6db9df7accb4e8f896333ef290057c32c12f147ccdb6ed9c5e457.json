@@ -1,0 +1,98 @@
+{
+  "file_path": "/blackpearl-gut-brain-leptin-candidate-computational-evidence-pack-and-validation-plan",
+  "extraction_version": 2,
+  "document_type": "pitch_deck",
+  "relevance": "medium",
+  "summary": "BlackPearl presents a computational drug discovery asset targeting leptin resistance/metabolic syndrome via the Gut-Brain axis. The document describes a lead candidate selected by a proprietary algorithm with in-silico predictions for BBB permeability, toxicity, and selectivity. No wet-lab experimental data has been generated; all results are computational, and the next step is CRO-based in-vitro validation.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 1 – Defined Indication & Rationale",
+      "content": "Target indication: Leptin Resistance / Metabolic Syndrome / Obesity. Rationale: Leptin resistance is described as a major barrier in weight management. The Gut-Brain axis is cited as a validated pathway. The key challenge identified is delivering orally available, blood-brain barrier (BBB)-penetrant molecules. No experimental evidence is provided in this section; the rationale is conceptual."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 2 – Candidate Selection Rationale (Computational)",
+      "content": "The BlackPearl Engine uses a proprietary 'Deterministic Structural Coherence Algorithm' described as pure mathematics with no neural networks. From an unspecified chemical space, 15 candidates were prioritized. The lead candidate ('Gut-Brain') was selected based on three in-silico metrics: (1) Oral Bioavailability: synthesizable in 4–6 steps (synthetic accessibility claim, not measured bioavailability); (2) BBB Permeability: 61.6% (computational prediction, not experimentally measured); (3) ToxCast score: 3/617 endpoints flagged (in-silico toxicology screen). All data are computational outputs, not experimental results."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 3 – Methodology & Reproducibility",
+      "content": "The engine is described as CPU-native and air-gapped. Reproducibility is claimed via SHA-256 cryptographic hashing of each run (same input = same output hash). The methodology is described as 'pure math, no black-box neural networks.' Cryptographic proofs are stated to be available in a data room. This section addresses computational reproducibility only; no wet-lab methodology is described. The SHA-256 hash approach confirms determinism of the algorithm but does not validate biological relevance of predictions."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 4 – Top Computational Outputs (In-Silico Results)",
+      "content": "All results listed are computational predictions, not experimental measurements:\n- BBB Prediction: Positive (61.6% confidence) — model-predicted permeability.\n- BACE-1 (Alzheimer's target): Negative — predicted selectivity, no off-target BACE-1 activity.\n- Clinical Toxicity: 1/2 (described as acceptable risk profile) — likely a binary classifier output.\n- Toxicological Screening: 3/617 endpoints flagged (ToxCast-style screen) — described as 'extremely safe.'\nNo IC50, EC50, Ki, or other quantitative experimental binding/efficacy data are present. No cell-based or animal data are reported."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 5 – IP & Patent Status",
+      "content": "IP status: (1) Trade Secret — exact SMILES of the lead candidate are masked. (2) Patent Pending — provisional patent application described as being 'finalized' (not yet filed). (3) On-Chain IP — IP is assigned to a 'BlackPearl Lab NFT' via a signed Assignment Agreement, described as providing a 'tamper-evident legal framework.' No patent numbers, filing dates, or granted patents are cited. The NFT-based IP assignment is a non-standard legal mechanism with uncertain enforceability."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Section 6 – Experimental / Partner Validation Plan (Planned Next Steps)",
+      "content": "No in-vitro or in-vivo experiments have been conducted. The document outlines a planned CRO-based in-vitro validation phase requiring external funding. Three assays are planned:\n1. Cellular Viability (MTT Assay): To confirm 0% cytotoxicity in human cell lines.\n2. hERG Inhibition Assay: To rule out cardiac toxicity.\n3. Leptin Receptor Binding Assay: To confirm biological activity against the target.\nThese are described as the next steps to 'advance the TRL.' No CRO has been named or contracted. This section is explicitly a funding solicitation."
+    }
+  ],
+  "key_findings": [
+    "All reported data (BBB permeability 61.6%, ToxCast 3/617, BACE-1 negativity, clinical toxicity 1/2) are purely computational/in-silico predictions — no wet-lab experiments have been conducted.",
+    "The lead candidate's SMILES are masked as a trade secret, making independent scientific verification of any computational claims impossible.",
+    "Provisional patent application is described as being 'finalized' but not yet filed; no patent numbers or filing dates are provided.",
+    "IP is assigned to an NFT (non-fungible token), a non-standard and legally uncertain mechanism for pharmaceutical IP protection.",
+    "The project is at TRL 1–2: concept and computational screening only. The next planned step (in-vitro CRO assays) has not started and requires external funding.",
+    "No model system, cell line, animal model, or patient data of any kind is reported.",
+    "Synthetic accessibility is claimed (4–6 steps) but the molecule has not been synthesized or characterized.",
+    "The 'Deterministic Structural Coherence Algorithm' is proprietary and unvalidated by peer review or external benchmarking data provided in this document.",
+    "The document is explicitly a funding solicitation: 'Partnering with us means funding this specific, de-risked phase.'"
+  ],
+  "milestones": [
+    {
+      "title": "Provisional Patent Application Filing",
+      "description": "Finalization and filing of a provisional patent application covering the lead Gut-Brain candidate.",
+      "date": "We are finalizing the provisional patent application",
+      "date_precision": "unknown",
+      "status": "in_progress",
+      "category": "ip",
+      "source_quote": "We are finalizing the provisional patent application.",
+      "page": 1
+    },
+    {
+      "title": "CRO In-Vitro Validation – MTT Cytotoxicity Assay",
+      "description": "Planned cellular viability (MTT) assay in human cell lines to confirm 0% cytotoxicity of the lead candidate.",
+      "date": "Next Steps",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Cellular Viability (MTT Assay): To confirm 0% cytotoxicity in human cell lines.",
+      "page": 1
+    },
+    {
+      "title": "CRO In-Vitro Validation – hERG Inhibition Assay",
+      "description": "Planned hERG inhibition assay to rule out cardiac toxicity of the lead candidate.",
+      "date": "Next Steps",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "hERG Inhibition Assay: To rule out cardiac toxicity.",
+      "page": 1
+    },
+    {
+      "title": "CRO In-Vitro Validation – Leptin Receptor Binding Assay",
+      "description": "Planned leptin receptor binding assay to confirm biological activity of the lead candidate against its intended target.",
+      "date": "Next Steps",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Leptin Receptor Binding Assay: To confirm biological activity.",
+      "page": 1
+    }
+  ]
+}
