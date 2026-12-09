@@ -1,0 +1,19 @@
+{
+  "file_path": "/notes.txt",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "The document contains only the placeholder text \"sample content for data room\" with no substantive scientific, technical, or business information. There is no experimental data, project context, milestones, or any other content relevant to a TRL assessment.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Placeholder Content",
+      "content": "The document contains only the text: 'sample content for data room'. No meaningful scientific, clinical, regulatory, IP, or business content is present."
+    }
+  ],
+  "key_findings": [
+    "Document contains only placeholder text with no TRL-relevant information."
+  ],
+  "milestones": []
+}

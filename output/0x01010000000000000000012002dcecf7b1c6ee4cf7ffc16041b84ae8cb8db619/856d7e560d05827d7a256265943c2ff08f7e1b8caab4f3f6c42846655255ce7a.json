@@ -1,0 +1,19 @@
+{
+  "file_path": "/doc_0412.txt",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "This document is a plain text marker file used for detail-page rendering tests (labeled \"room-notes-7412\"). It contains no scientific, experimental, or project-relevant content whatsoever — only a filename and a one-line description of its purpose.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Marker File",
+      "content": "Plain text marker file for detail-page rendering test. No scientific or TRL-relevant content present."
+    }
+  ],
+  "key_findings": [
+    "Document is a placeholder/marker file with no scientific content, experimental data, project context, or milestone information relevant to TRL assessment."
+  ],
+  "milestones": []
+}

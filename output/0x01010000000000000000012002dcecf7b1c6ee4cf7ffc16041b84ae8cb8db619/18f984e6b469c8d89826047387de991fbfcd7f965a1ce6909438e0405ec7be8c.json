@@ -1,0 +1,21 @@
+{
+  "file_path": "/doc_0413.md",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "This document (\"notes 0413\") contains no scientifically relevant content. It consists solely of a Markdown identifier/marker and a series of HTML/JavaScript injection payloads (XSS attack vectors targeting image onerror, SVG onload, script tags, javascript: URI links, CSS background-image, and iframe srcdoc). There is no biotech, scientific, experimental, or TRL-relevant information present.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Document Content Summary",
+      "content": "The document contains only a Markdown marker ('md-7413') and multiple HTML/JavaScript injection attempts (XSS payloads). No scientific, experimental, clinical, regulatory, manufacturing, or project-context content is present. The document is entirely irrelevant to TRL assessment."
+    }
+  ],
+  "key_findings": [
+    "Document contains no scientifically relevant content — only a text marker and HTML/JavaScript XSS injection payloads.",
+    "No experimental data, therapeutic targets, model systems, results, milestones, IP, funding, or team information is present.",
+    "All embedded HTML tags and scripts have been treated as inert text and were not executed."
+  ],
+  "milestones": []
+}
