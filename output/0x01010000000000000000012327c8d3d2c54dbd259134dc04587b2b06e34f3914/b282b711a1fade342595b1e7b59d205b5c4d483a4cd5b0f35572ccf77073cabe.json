@@ -1,0 +1,19 @@
+{
+  "file_path": "/notes/project-0412.md",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "The document contains only a title (\"Project notes\") and embedded HTML/JavaScript injection attempts (an XSS payload via an img onerror attribute and a script tag). There is no scientifically relevant content, experimental data, milestones, or any information useful for TRL assessment.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Project notes",
+      "content": "The document body consists solely of a heading 'Project notes' followed by malicious HTML/JavaScript injection attempts (XSS payloads). No scientific, technical, or project-relevant content is present."
+    }
+  ],
+  "key_findings": [
+    "Document contains no scientifically relevant content — only a page title and embedded XSS injection payloads (img onerror and script tags). No experimental data, milestones, team information, IP status, or any TRL-relevant evidence is present."
+  ],
+  "milestones": []
+}

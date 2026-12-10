@@ -1,0 +1,19 @@
+{
+  "file_path": "/notes/quarterly-0412.md",
+  "extraction_version": 2,
+  "document_type": "other",
+  "relevance": "none",
+  "summary": "The document contains only a title (\"Notes\") and a subtitle (\"Quarterly notes.\") with no substantive content. There is no scientific, experimental, regulatory, or developmental information present to support a TRL assessment.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Notes",
+      "content": "The document consists solely of a heading 'Notes' and the subtitle 'Quarterly notes.' No additional content, data, figures, tables, or narrative text is present."
+    }
+  ],
+  "key_findings": [
+    "Document is essentially empty — contains only a title and subtitle with no scientifically or developmentally relevant information."
+  ],
+  "milestones": []
+}
