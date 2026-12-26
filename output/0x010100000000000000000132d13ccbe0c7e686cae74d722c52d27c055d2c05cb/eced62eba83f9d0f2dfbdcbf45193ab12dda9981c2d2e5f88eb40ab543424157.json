@@ -1,0 +1,43 @@
+{
+  "file_path": "/modular-multi-scale-models-for-computational-drug-discovery",
+  "extraction_version": 2,
+  "document_type": "presentation",
+  "relevance": "medium",
+  "summary": "This document describes a modular multi-scale computational framework for drug discovery, comprising three main components: a multiscale pathway mapper & integrator, context-aware adapters, and a meta-learner with uncertainty layer. The framework is designed to generalize predictions across species, cell types, doses, and other biological contexts. Application to oncology and infectious disease projects is stated as begun, but no quantitative experimental results or validation data are presented.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Overview: Modular Multi-Scale Models for Computational Drug Discovery",
+      "content": "The document introduces a modular computational framework for drug discovery intended to address limitations of virtual-biology models, specifically their difficulty in capturing dynamic interactions across biological scales and generalizing across species, cell types, donors, genotypes, microenvironments, doses, and timepoints. The framework maps disease- and treatment-relevant pathways, models their effects on cellular states, and links outputs to tissue and organ-level models. Fast surrogate models support broad screening; more detailed simulations are used when uncertainty or decision consequences warrant them. Application to oncology and infectious-disease projects involving cross-species data has begun. No quantitative experimental results are provided in this section."
+    },
+    {
+      "page": 2,
+      "type": "text",
+      "title": "Component 1: Multiscale Pathway Mapper & Integrator",
+      "content": "The first framework component connects four biological levels in a single chain: molecular, pathway, tissue, and organ.\n\n- Molecular level: Binding free energy, electrostatic complementarity, and conditional dissociation are calculated with closed-form thermodynamic and electrostatic formulations. Henderson-Hasselbalch ionization models handle pH-dependent behavior. 3D structures are reconstructed with NeRF and checked for atomic clashes with MolProbity.\n- Pathway level: Curated pathways from Reactome are separated into beneficial and liability routes. A pathway modulation model (ODEs) simulates substrate accumulation, product depletion, and compensatory feedback bypasses.\n- Tissue level: Candidates are scored with quantitative efficacy indices in diseased compartments and safety margins in protected ones.\n- Organ level: Free drug concentrations feed a 14-compartment whole-body PBPK simulator using lumped compartmental equations for vascular transport, tissue partitioning, hepatic clearance, and renal elimination.\n- Stiff equations at pathway and organ levels are integrated with LSODA and Radau solvers from SciPy.\n\nNo experimental validation data or benchmarking results are presented."
+    },
+    {
+      "page": 3,
+      "type": "text",
+      "title": "Component 2: Context-Aware Adapters",
+      "content": "The second component is a set of context-aware adapters enabling a single model to make predictions across diverse biological settings without requiring separate models for each context.\n\n- Every input is defined by a seven-factor context: species, cell type, donor, genotype, microenvironment, dose, and timepoint.\n- A context embedding generator encodes these factors into a normalized 16-dimensional vector.\n- A Feature-wise Linear Modulation (FiLM) layer computes a scale and shift applied to a hidden representation; underlying model weights remain fixed while behavior adjusts to context.\n- In a multiscale graph, modulation re-weights nodes and edges based on pH, hypoxia, dose, and exposure duration, allowing the same cellular effect to carry different weights in efficacy vs. protected tissues.\n- Embedding and FiLM operations are linear and vectorized, running in milliseconds.\n\nNo experimental validation data are presented."
+    },
+    {
+      "page": 4,
+      "type": "text",
+      "title": "Component 3: Meta-Learner and Uncertainty Layer",
+      "content": "The third component is a meta-learner paired with an uncertainty layer, designed for few-shot adaptation to new biological contexts.\n\n- The meta-learner is a gradient-based neural network trained with MAML and Reptile-style updates.\n- An inner loop adapts the model to a single context using a few examples; an outer loop updates shared parameters (shared input projection weights/bias and output prediction head weights/bias) for cross-context generalization.\n- Through the shared projection, the meta-learner aligns causal graph representations across species (e.g., human and mouse), preserving biologically constant features while adjusting for context-specific changes.\n- The uncertainty layer estimates two variance types along graph edges: epistemic variance (model ignorance) and aleatoric variance (biological noise).\n- Predictions in unfamiliar contexts are flagged before reaching the medicinal chemistry stage.\n\nNo quantitative benchmarking, validation experiments, or performance metrics are provided."
+    }
+  ],
+  "key_findings": [
+    "The framework is described at a conceptual/architectural level; no experimental validation data, benchmarking results, or quantitative performance metrics are presented in this document.",
+    "Application to oncology and infectious-disease projects involving cross-species data has begun, but no results from these applications are reported.",
+    "The multiscale pathway mapper integrates four biological levels (molecular, pathway, tissue, organ) using established computational methods: NeRF for 3D structure reconstruction, MolProbity for clash checking, Reactome-curated pathways, ODE-based pathway modulation, and a 14-compartment PBPK simulator.",
+    "Context-aware adapters use a 16-dimensional context embedding and FiLM layers to generalize predictions across seven biological context factors (species, cell type, donor, genotype, microenvironment, dose, timepoint) without retraining.",
+    "The meta-learner uses MAML and Reptile-style few-shot learning to adapt across species (e.g., human and mouse) from limited data.",
+    "An uncertainty layer distinguishes epistemic (model) and aleatoric (biological) variance, flagging low-confidence predictions before medicinal chemistry decisions.",
+    "The document does not describe any wet-lab experiments, animal studies, clinical data, IP filings, regulatory interactions, or funding status — consistent with an early-stage (TRL 1-2) computational platform."
+  ],
+  "milestones": []
+}
