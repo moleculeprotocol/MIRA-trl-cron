@@ -1,0 +1,214 @@
+{
+  "file_path": "/portfolio/2026-12-29/PORTFOLIO_MASTER.md",
+  "extraction_version": 2,
+  "document_type": "experiment_report",
+  "relevance": "high",
+  "summary": "This is a multi-program candidate discovery portfolio dossier (SWARM Phase 1, Master v1, dated 2026-12-18) covering four drug discovery programs: de novo miniproteins targeting ASGR1 (P2), small-molecule carvacrol analogues (P4), Semax-class heptapeptides (P3), and Selank tuftsin-PGP peptides (P1). All candidates are computational predictions or structural analogue proposals with no wet-lab biological data; the document provides in silico scoring, novelty assessments, developability flags, and proposed falsification assay designs. CRO outreach is paused pending a go/no-go decision, placing all programs at approximately TRL 1–2.",
+  "content_blocks": [
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Document Header & Governance",
+      "content": "SWARM Phase 1 — Multi-Program Candidate Discovery Portfolio (Master v1). Dated 2026-12-18 (Europe/Berlin, UTC+1). Directive from Paul Kohlhaas: CRO outreach paused; discover candidates and build a multi-program portfolio first. Spend: $0 (MEASURED), 0 outbound messages, 0 new BIOS compute runs. Privacy: 100% sequence-free and SMILES-free in this dossier; all sequences/SMILES locked in per-program vault_hold/ directories. Status: Every candidate is a computational prediction or structural analogue proposal. No candidate is a measured target-engaging molecule, antimicrobial agent, or drug. FTO for every novel candidate is UNKNOWN pending patent counsel. Data labels used: COMPUTED, PREDICTION, MEASURED, LITERATURE, ESTIMATE, UNKNOWN."
+    },
+    {
+      "page": 1,
+      "type": "table",
+      "title": "Executive Portfolio Dashboard — 4 Programs Summary",
+      "content": "Table summarizing all 4 programs across modality, candidate counts, novelty, literature status, top leads, and signal-to-risk rank.\n\nP2_ASGR1 | De novo miniproteins (BIOS Runs 1–2) | 60 triaged → 12 shortlisted | 60 unique (21 families ≥50% id, 41 at ≥70% id) | N/A (de novo proteins; patent FTO UNKNOWN) | N/A | Target globally validated; in-silico selectivity scores disagree | ASGR1-01, ASGR1-02, ASGR1-03, ASGR1-09 | Rank #1 (Highest)\n\nP4_CARVACROL | Small-molecule phenolic monoterpenoid analogues (S1/S2/S3) | 20 analogues (+2 parent refs) | 20 unique | 6/20 novel in PubChem (14 known, 0 failed) | 16/20 novel in ChEMBL (4 known, 0 failed) | Globally replicated assay & parent SAR (PMIDs 10508096, 11916669, 25859852, 31207463, 38792138) | CRV-20, CRV-01, CRV-18, CRV-15 | Rank #2\n\nP3_SEMAX | ACTH(4-7)-PGP stability-engineered heptapeptides | 20 analogues (+1 parent ref) | 20 unique | 20/20 stereo-exact novel (19/20 connectivity-novel; 0 failed) | Parent not in ChEMBL; analogues UNKNOWN | Independent non-Russian studies FOUND (Italy, China, Indonesia); independent replication of core functional readouts NOT FOUND | SMX-06, SMX-18, SMX-02, SMX-03 | Rank #3\n\nP1_SELANK | Tuftsin-PGP peptides (48 Series 1 + 20 Series 2) | 68 rows | 64 unique (4 internal dupes in Series 1) | 60/68 rows novel (59/64 unique; 20/20 Series 2; 0 failed) | UNKNOWN (not queried) | Independent replication of synaptic ephys NOT FOUND (single Russian origin; 0 human iPSC studies) | SLK-S2-11, SLK-S2-13, SLK-045, SLK-S2-18 | Rank #4 (Assay-Gated)\n\nPORTFOLIO TOTAL | 4 programs / 3 modalities | 168 rows (108 peptide/small-mol + 60 miniproteins) | 164 unique | 86/108 rows novel in PubChem (0 failed) | 16/20 small-mol novel | — | 49 prioritized leads across 4 programs | —"
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "Portfolio Signal-to-Risk Ranking",
+      "content": "Programs ranked by expected information value per dollar and falsification clarity (all rankings ESTIMATE), assuming zero spend and awaiting Paul's go/no-go decision.\n\nRank #1 — P2_ASGR1 (De Novo Miniproteins vs ASGR1/ASGR2): Validated human protein target (ASGR1 ECD vs ASGR2 paralog), zero additional compute needed ($0, MEASURED), direct biophysical falsification assay (parallel SPR or BLI on recombinant human ASGR1 and ASGR2 ECDs). Core Risk: 6 ASGR2-screened designs show internal metric disagreement (ASGR2 ipSAE margin +0.454 to +0.582 favors ASGR1, whereas ASGR2 iPAE 3.766–8.432 and ipTM 0.713–0.938 fail the uncalibrated default gate; all PREDICTION). Wet-lab kinetics is the only way to settle this.\n\nRank #2 — P4_CARVACROL (A6 Small-Molecule Monoterpenoid Analogues): Globally standardized, cheap, fast phenotypic screen (CLSI M07 broth microdilution + HepG2 cytotoxicity counter-screen) with 0 PAINS alerts (COMPUTED), 19/20 zero Lipinski violations (COMPUTED), 20/20 Veber pass (COMPUTED). Six S1/S3 analogues absent from both PubChem and ChEMBL (MEASURED). Core Risk: S2 ring-substituted space 100% crowded in PubChem (7/7 known); capping phenolic OH in S1/S3 masks the group reported essential by PMID 11916669 — making a Step-0 parent-release test mandatory.\n\nRank #3 — P3_SEMAX (Stability-Engineered ACTH(4-7)-PGP Heptapeptides): Better literature independence than Selank (211 PubMed records vs 68, MEASURED; independent non-Russian papers from Italy, China, Indonesia, LITERATURE). N-terminal Met1 oxidation eliminated in top leads SMX-06 and SMX-18, reducing rule-based proteolytic sites from 3 to 1 (COMPUTED). 20/20 stereo-exact NOVEL_IN_PUBCHEM (MEASURED). Core Risk: Independent replication of core functional readouts (BDNF/TrkB transcript modulation, rodent behaviour) NOT FOUND (LITERATURE). Requires cheap plasma-stability pre-gate before any neuronal transcript screen.\n\nRank #4 — P1_SELANK (Tuftsin-PGP Series 1 + Series 2 Peptides): Deepest chemistry bank (68 rows, 64 unique structures, 59 unique NOVEL_IN_PUBCHEM, COMPUTED/MEASURED), expired core patent RU2155065C1 (LITERATURE), Series 2 stability gains (mean proteolytic sites reduced from 3.52 in Series 1 to 2.35 in Series 2, COMPUTED). Core Risk: Highest biological risk — independent replication of synaptic electrophysiology NOT FOUND (LITERATURE), 0 human iPSC studies exist (LITERATURE), original 12-per-group design has COMPUTED power 0.09–0.22. Must pass G0 assay qualification gate before any library synthesis."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "P2_ASGR1 — Deep Triage of 60 Existing F02 Miniprotein Designs",
+      "content": "Source & Scope: Existing Run 1 (4a9b97b5, 30 designs) and Run 2 (c78f35bb, 30 designs) on disk — 60 designs total, 0 sequence overlap between runs, 10 per engine per run (rfd4, bindcraft2, pxdesign; all MEASURED).\n\nStructural & Selectivity Audit:\n- Decoded chai1 complexes on disk: 20/60 (10 per run, MEASURED); remaining 40 have rim contacts = UNKNOWN.\n- rfd4: 9/9 decoded complexes contact 7–8/8 rim hotspots including Asn180 (ASGR1 vs ASGR2 selectivity determinant, MEASURED on chai1 prediction).\n- bindcraft2: 8/8 decoded complexes contact 6–7/8 rim hotspots, 6/8 contact Asn180 (MEASURED on chai1 prediction).\n- Key Surprise #1 (pxdesign missed the rim): 3/3 decoded pxdesign complexes hit 0–1/8 rim hotspots and 0/3 hit Asn180; 2/3 sit on the carbohydrate/Ca2+ site instead; 13/20 pxdesign sequences have a single amino acid >35% composition (COMPUTED).\n- Key Surprise #2 (diversity & acidity): Global BLOSUM62 clustering yields 21 families at ≥50% identity and 41 at ≥70% (COMPUTED). bindcraft2 produces near-clone families within each run (median within-run identity 0.80 in Run 1, 0.75 in Run 2, COMPUTED); rfd4 is highly diverse (median 0.26, COMPUTED). 57/60 designs carry a negative net charge at pH 7.4 (COMPUTED).\n- Key Surprise #3 (gate-score mismatch): BIOS baseline gate failure reasons use a stricter ipSAE value than the stored ipsae field (e.g., Run 1 rfd4-binder_6 stored ipSAE 0.564 vs failure text 0.04, MEASURED).\n\nTop-12 Diverse Shortlist (max pairwise identity 0.457, COMPUTED; 10 rfd4 + 2 bindcraft2, 0 pxdesign; 10 Tier A + 1 Tier B + 1 Tier C reserve):\n- ASGR1-01 (Run 2 rfd4-binder_3): ipTM 0.960 PREDICTION, 7/8 rim + Asn180, ASGR2 ipSAE margin +0.582 PREDICTION, 0 liability flags COMPUTED.\n- ASGR1-02 (Run 2 rfd4-binder_9): 8/8 rim + Asn180, ASGR2 iPAE 3.766 PREDICTION.\n- ASGR1-03 (Run 1 rfd4-binder_3): 8/8 rim + Asn180.\n- ASGR1-09 (Run 2 bindcraft2 family representative).\n- ASGR1-11 (Run 1 rfd4-binder_5): high confidence, flagged for 4 liabilities including pI 10.28 and 10-residue hydrophobic run (COMPUTED).\n- Flagged Reserves: ASGR1-10 (6/8 rim, misses Asn180) and ASGR1-12 (no decoded structure, rim UNKNOWN).\n\nFalsification Assay & Kill Threshold (ESTIMATE): Parallel SPR or BLI against human ASGR1 and ASGR2 ECDs with positive/negative controls. Kill design if ASGR1 KD > 500 nM OR ASGR2/ASGR1 selectivity ratio < 10×. Kill program if fewer than 2 of 12 pass both."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "P4_CARVACROL — A6 Small-Molecule Monoterpenoid Analogue Series",
+      "content": "Parents & Verified Literature (live 2026-12-18): Carvacrol (PubChem CID 10364, ChEMBL281202, MEASURED) and Thymol (PubChem CID 6989, ChEMBL29411, MEASURED). Verified PMIDs: 10508096, 11916669, 25859852, 31207463, 38792138 (LITERATURE, NCBI E-utilities + Crossref DOI verified).\n\nChemical Series (20 valid canonical RDKit structures, COMPUTED):\n- S1 (7 analogues): Ester/carbamate/ether prodrugs & phenolic-OH capped variants (volatility/solubility tuning) — 1/7 novel in PubChem (MEASURED).\n- S2 (7 analogues): Ring-substituted / halogenated / alkyl bioisosteres — 0/7 novel in PubChem (7/7 already exist, MEASURED).\n- S3 (6 analogues): Hybrids / dimers / amino-acid conjugates — 5/6 novel in BOTH PubChem and ChEMBL (MEASURED).\n\nDescriptors & Novelty Summary:\n- PubChem novelty: 6/20 NOVEL_IN_PUBCHEM (CRV-01, CRV-15, CRV-16, CRV-17, CRV-18, CRV-20), 14 known, 0 failed (MEASURED).\n- ChEMBL novelty: 16/20 NOVEL_IN_CHEMBL, 4 known, 0 failed (MEASURED). Key Surprise: 10 analogues exist in PubChem but not ChEMBL — ChEMBL-only screen severely overstates novelty.\n- Developability (COMPUTED): 0/20 PAINS alerts, 19/20 zero Lipinski violations (CRV-17 dimer has 1: cLogP 5.55), 20/20 Veber pass.\n\nTop Leads (composite drug-likeness + novelty heuristic, PREDICTION): CRV-20 (S3 triazole conjugate), CRV-01 (S1 capped prodrug), CRV-18 (S3 cinnamate hybrid), CRV-15 (S3 amino-acid ester), CRV-04, CRV-10. Prior-art caveat: Amino-acid ester codrugs published as a class (PMIDs 25859852, 31207463, LITERATURE); thymol isomers of CRV-18 and CRV-20 exist in PubChem (MEASURED).\n\nFalsification Assay & Kill Threshold (ESTIMATE):\n- Step 0 (OH-capped designs only): Unmasking stability test; kill if <10% parent phenol released at 24 h.\n- Step 1: CLSI M07 broth microdilution against S. aureus ATCC 29213 and E. coli ATCC 25922 with parent comparators; kill if growth-inhibition endpoint > 64 µg/mL for both organisms.\n- Step 2: HepG2 cytotoxicity (CC50); kill if selectivity index (CC50 / Step-1 endpoint) < 10."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "P3_SEMAX — Semax-Class Neuroactive Heptapeptide Portfolio",
+      "content": "Parent & Verified Prior Art (live 2026-12-18): Parent ACTH(4-7)-PGP heptapeptide = PubChem CID 9811102 (MW 813.9 Da, MEASURED), CAS 80714-61-0 (LITERATURE), ChEMBL ID = none found (MEASURED). PubMed volume: 211 records for semax[tiab] vs 68 for selank[tiab] (MEASURED).\n\nVerified PMIDs & Replication Finding (LITERATURE): Foundational/degradation/SAR papers (PMIDs 3006824, 1851003, 8392718, 16773243, 16212268, 22096989, 23652441 — Russian origin) plus independent non-Russian studies: Italian Cu(II)/Zn(II) coordination series (PMIDs 25310602, 27586814, 35080861, 40496623) and spinal-cord-injury studies from China (PMID 40692165) and Indonesia (PMID 41179234). Independent replication of core BDNF/TrkB and behavioural readouts (PMIDs 11457573, 16635254, 16996037) was NOT FOUND.\n\nPatent Audit (Google Patents live): Core RU2045958C1 (filed 1994-03-28, 20-yr term ESTIMATE ~2014, displayed status inconsistent → treat as UNKNOWN). Key Surprise: RU2121844C1 is NOT a Semax patent (covers a Japanese scallop extract, MEASURED). Genus patent RU2206573C1 (priority 2001) covers variable positions 1–4 + C-term PGP; FTO for all analogues = UNKNOWN.\n\nCandidate Portfolio (20 novel analogues across Classes A–D):\n- PubChem novelty: 20/20 NOVEL_IN_PUBCHEM on stereo-exact InChIKey (MEASURED, 0 failed); 19/20 novel on any-stereoisomer connectivity (SMX-05 shares connectivity with parent, COMPUTED).\n- Top Leads (composite PREDICTION): Co-leaders SMX-06 (Class A, MW 837.93 Da, charge −1.96, oxidation flags 0, proteolytic sites 1, score 89.25) and SMX-18 (Class D, MW 836.95 Da, charge −0.96, oxidation flags 0, proteolytic sites 1, score 89.25), followed by SMX-02 and SMX-03 (Class A, 86.50).\n- Key Insights: Combining Nle1 (removing Met1 oxidation) with N-terminal capping cuts proteolytic sites 3→1 (COMPUTED). Head-to-tail cyclisation (SMX-20) creates a new post-proline cleavage junction (2 POP sites, synthesis risk 4, COMPUTED/ESTIMATE).\n\nFalsification Assay & Kill Threshold (ESTIMATE): Step-0 human plasma stability gate (≥2× parent half-life); then blinded human iPSC neurons (2 independent donor lines), BDNF/TrkB RT-qPCR + orthogonal MEA firing rate, Z' ≥ 0.5 (PMID 10838414, LITERATURE). Kill if transcript modulation < 20% vs vehicle, direction fails to replicate across both donor lines, MEA contradicts transcript, or stability gate fails."
+    },
+    {
+      "page": 1,
+      "type": "text",
+      "title": "P1_SELANK — Tuftsin-PGP Series 1 + Series 2 Expansion",
+      "content": "Portfolio Scope: 48 Series 1 rows (frozen 2026-12-17 registry) + 20 new Series 2 rows across 4 modalities (M1 macrocycles, M2 D-aa/N-methyl, M3 retro-inverso/peptoid, M4 lipophilic terminal caps) = 68 rows / 64 unique structures (COMPUTED; 4 internal duplicates in Series 1: SLK-005=037, SLK-010=026=041, SLK-008=027).\n\nPubChem Novelty (live PUG-REST, 136 calls, 0 failed): 60/68 rows NOVEL_IN_PUBCHEM (59/64 unique; 40/48 Series 1, 20/20 Series 2; 8 known rows = parent, N-Ac parent, and 3 fragments; MEASURED). Caveat: 6 Series 2 D-aa rows share connectivity with parent records and are novel on stereo-exact criterion only.\n\nTop Leads (composite PREDICTION): Co-leaders SLK-S2-11 (all-D retro-inverso, M3, 0 proteolytic sites, charge +1.94, score 90.00) and SLK-S2-13 (all-D enantiomer, M3, 0 sites, charge +1.94, score 90.00), followed by SLK-045 (Series 1 dual-capped, 83.03), SLK-022/SLK-046 (82.50), SLK-031/SLK-S2-18 (78.49), SLK-S2-06/08/10/12 (78.33). Series 2 takes 9 of the overall Top 15 (COMPUTED).\n\nKey Surprises & Data Hygiene:\n- Mean rule-based proteolytic sites drop from 3.52 (Series 1) to 2.35 (Series 2), with M3 lowest at 1.6 (COMPUTED).\n- Surprise: Macrocycles (M1) are NOT the stability winners under cleavage rules (2–3 internal POP sites remain, synthesis risk 4–5, COMPUTED).\n- Data-hygiene catch: Series 1 rows SLK-010 and SLK-037 had text labels mentioning ornithine/sarcosine while stored structures were unmodified capped parent; audited and logged.\n\nFalsification Assay & Kill Threshold: Paired ±TTX human iPSC sIPSC-frequency qualification gate (08_assay_qualification_protocol.md, Z' ≥ 0.5, 4-AP / high-K+ positive controls). Numeric kill threshold for analogue screen remains UNKNOWN until G0 pilot measures baseline variance and parent effect size.\n\nExpired core patent: RU2155065C1 (LITERATURE). Original 12-per-group design has COMPUTED power 0.09–0.22. Must pass G0 assay qualification gate before any library synthesis."
+    },
+    {
+      "page": 1,
+      "type": "table",
+      "title": "Vault Integrity & Cryptographic Manifest",
+      "content": "SHA-256 checksums for vault files (MEASURED 2026-12-18):\n\nP1_SELANK | selank_portfolio_68_ranked.csv | 2de2c7f7fc9094a4aea967a1afa4fd92d79ae8596b1895aa60ab7efdbdadc76e\nP1_SELANK | series2_candidates.csv | e1611f9a234ca04708db59bd16d81b1a43cc25e8e5998d51df65690ee6b89eb1\nP2_ASGR1 | asgr1_ranked_60.csv | 7117bf751e65e72c97a7977da6cca3c9565931bbb29d0f0d994275272ba7765e\nP3_SEMAX | semax_candidates.csv | c0840b3ea98759740353d24234681e4a30a5baa96dab2a73da1ca4ef79b569e2\nP4_CARVACROL | a6_analogues.csv | 9087a5f5e770e6771bc9ddbe956dcd83083e99fc9d76936f382d3cc7f9bc0389\n\nNext Decision Point: CRO outreach remains paused per Paul's 2026-12-18 directive. When Paul chooses which program(s) to advance, P2_ASGR1 (SPR/BLI on 12 diverse miniproteins) and P4_CARVACROL (CLSI M07 + HepG2 on top S3/S1 analogues) offer the fastest, cleanest falsification loops."
+    }
+  ],
+  "key_findings": [
+    "All 168 candidates across 4 programs are computational predictions or structural analogue proposals — no wet-lab biological data exists for any candidate; TRL is approximately 1–2.",
+    "P2_ASGR1: 60 de novo miniproteins from 2 BIOS compute runs (rfd4, bindcraft2, pxdesign engines); 12 shortlisted with max pairwise identity 0.457. Top lead ASGR1-01 has ipTM 0.960 (PREDICTION), 7/8 rim hotspots including Asn180 selectivity determinant, ASGR2 ipSAE margin +0.582. pxdesign engine failed to target the rim (0/3 hit Asn180). 57/60 designs carry negative net charge at pH 7.4.",
+    "P2_ASGR1 proposed kill threshold: ASGR1 KD > 500 nM OR ASGR2/ASGR1 selectivity ratio < 10× (ESTIMATE); kill program if fewer than 2 of 12 pass both criteria via SPR/BLI.",
+    "P4_CARVACROL: 20 small-molecule analogues of carvacrol/thymol; 0/20 PAINS alerts, 19/20 zero Lipinski violations, 20/20 Veber pass (all COMPUTED). 6/20 novel in PubChem, 16/20 novel in ChEMBL. S2 ring-substituted series is 100% crowded in PubChem (7/7 known). S3 series has 5/6 novel in both databases.",
+    "P4_CARVACROL proposed kill thresholds: <10% parent phenol released at 24 h (Step 0); MIC > 64 µg/mL for both S. aureus ATCC 29213 and E. coli ATCC 25922 (Step 1); selectivity index (CC50/MIC) < 10 in HepG2 (Step 2).",
+    "P3_SEMAX: 20 novel heptapeptide analogues of ACTH(4-7)-PGP; 20/20 stereo-exact NOVEL_IN_PUBCHEM. Top leads SMX-06 and SMX-18 have 0 oxidation flags and only 1 proteolytic site (vs 3 in parent) by combining Nle1 substitution with N-terminal capping (COMPUTED). Independent replication of BDNF/TrkB and behavioural readouts NOT FOUND in literature.",
+    "P3_SEMAX patent situation: Core patent RU2045958C1 filed 1994-03-28 (estimated expired ~2014); genus patent RU2206573C1 (priority 2001) covers variable positions 1–4 + C-term PGP; FTO UNKNOWN. RU2121844C1 confirmed NOT a Semax patent.",
+    "P1_SELANK: 68 rows / 64 unique structures (48 Series 1 + 20 Series 2); 60/68 rows NOVEL_IN_PUBCHEM. Mean proteolytic sites drop from 3.52 (Series 1) to 2.35 (Series 2); M3 retro-inverso/peptoid modality lowest at 1.6. Top leads SLK-S2-11 and SLK-S2-13 have 0 proteolytic sites. Core patent RU2155065C1 expired. Original study design has computed statistical power of only 0.09–0.22.",
+    "P1_SELANK: Independent replication of synaptic electrophysiology NOT FOUND; 0 human iPSC studies exist in literature. Assay qualification (G0 gate) required before any library synthesis.",
+    "Portfolio-wide: 86/108 peptide/small-molecule rows novel in PubChem; 16/20 small-molecule rows novel in ChEMBL; 164 unique structures across 4 programs. CRO outreach paused; no spend, no outbound communications, no new compute runs as of 2026-12-18.",
+    "Key methodological note: ChEMBL-only novelty screening severely overstates novelty — 10 carvacrol analogues exist in PubChem but not ChEMBL (MEASURED).",
+    "BIOS gate-score mismatch identified: Run 1 rfd4-binder_6 stored ipSAE 0.564 vs failure text 0.04 — internal data quality issue requiring resolution before wet-lab prioritization."
+  ],
+  "document_date": "2026-12-18",
+  "milestones": [
+    {
+      "title": "Series 1 Selank Registry Frozen",
+      "description": "P1_SELANK Series 1 candidate registry (48 rows) was frozen as the official baseline for the portfolio.",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "48 Series 1 rows (frozen 2026-12-17 registry)",
+      "page": 1
+    },
+    {
+      "title": "Portfolio Master Dossier Compiled",
+      "description": "SWARM Phase 1 multi-program candidate discovery portfolio (Master v1) compiled and dated, covering all 4 programs with novelty assessments, in silico scoring, and proposed falsification assays.",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Date: 2026-12-18 (Europe/Berlin, UTC+1)",
+      "page": 1
+    },
+    {
+      "title": "CRO Outreach Paused — Paul Kohlhaas Directive",
+      "description": "Paul Kohlhaas issued directive to pause CRO outreach and focus on discovering candidates and building a multi-program portfolio first.",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "other",
+      "source_quote": "Directive: Paul Kohlhaas (2026-12-18) — CRO outreach paused; discover candidates and build a multi-program portfolio first.",
+      "page": 1
+    },
+    {
+      "title": "PubChem & ChEMBL Novelty Queries Completed",
+      "description": "Live novelty queries run against PubChem (PUG-REST, 136 calls for Selank; exact + connectivity for all programs) and ChEMBL for all 4 programs, with 0 failed calls.",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "research",
+      "source_quote": "Live PubChem Novelty (MEASURED) ... Live ChEMBL Novelty (MEASURED)",
+      "page": 1
+    },
+    {
+      "title": "Vault Integrity Checksums Recorded",
+      "description": "SHA-256 checksums for all 5 vault CSV files across 4 programs measured and recorded for future CRO/delivery verification.",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "other",
+      "source_quote": "SHA-256 checksums for future CRO/delivery verification ... (MEASURED 2026-12-18)",
+      "page": 1
+    },
+    {
+      "title": "Semax Core Patent Estimated Expiry",
+      "description": "Core Semax patent RU2045958C1 filed 1994-03-28; estimated 20-year term places expiry around 2014, though displayed status is inconsistent and treated as UNKNOWN.",
+      "date": "2014",
+      "date_precision": "year",
+      "status": "unknown",
+      "category": "ip",
+      "source_quote": "Core RU2045958C1 (filed 1994-03-28, 20-yr term ESTIMATE ~2014, displayed status inconsistent → treat as UNKNOWN)",
+      "page": 1
+    },
+    {
+      "title": "Semax Genus Patent Priority Date",
+      "description": "Genus patent RU2206573C1 covering variable positions 1–4 + C-term PGP has a priority date of 2001; FTO for all Semax analogues is UNKNOWN.",
+      "date": "2001",
+      "date_precision": "year",
+      "status": "unknown",
+      "category": "ip",
+      "source_quote": "Genus patent RU2206573C1 (priority 2001) covers variable positions 1–4 + C-term PGP; FTO for all analogues = UNKNOWN",
+      "page": 1
+    },
+    {
+      "title": "Selank Core Patent Expiry",
+      "description": "Core Selank patent RU2155065C1 confirmed expired per literature review.",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "status": "completed",
+      "category": "ip",
+      "source_quote": "expired core patent RU2155065C1 (LITERATURE)",
+      "page": 1
+    },
+    {
+      "title": "Go/No-Go Decision — Program Advancement",
+      "description": "Awaiting Paul Kohlhaas's decision on which program(s) to advance to wet-lab stage. P2_ASGR1 and P4_CARVACROL identified as offering fastest falsification loops.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "other",
+      "source_quote": "CRO outreach remains paused per Paul's 2026-12-18 directive. When Paul chooses which program(s) to advance, P2_ASGR1 (SPR/BLI on 12 diverse miniproteins) and P4_CARVACROL (CLSI M07 + HepG2 on top S3/S1 analogues) offer the fastest, cleanest falsification loops.",
+      "page": 1
+    },
+    {
+      "title": "P2_ASGR1 SPR/BLI Falsification Assay",
+      "description": "Planned parallel SPR or BLI binding assay against recombinant human ASGR1 and ASGR2 ECDs for 12 shortlisted miniprotein designs, with kill thresholds of KD > 500 nM or selectivity ratio < 10×.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Parallel SPR or BLI against human ASGR1 and ASGR2 ECDs with positive/negative controls. Kill design if ASGR1 equilibrium dissociation constant > 500 nM OR ASGR2/ASGR1 selectivity ratio < 10×.",
+      "page": 1
+    },
+    {
+      "title": "P4_CARVACROL CLSI M07 + HepG2 Screen",
+      "description": "Planned CLSI M07 broth microdilution antimicrobial screen against S. aureus ATCC 29213 and E. coli ATCC 25922, plus HepG2 cytotoxicity counter-screen, for top S3/S1 carvacrol analogues.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "CLSI M07 broth microdilution against S. aureus ATCC 29213 and E. coli ATCC 25922 with parent comparators; kill if growth-inhibition endpoint > 64 µg/mL for both organisms. Step 2: HepG2 cytotoxicity (CC50)",
+      "page": 1
+    },
+    {
+      "title": "P3_SEMAX Plasma Stability Pre-Gate",
+      "description": "Planned human plasma stability assay requiring ≥2× parent half-life before proceeding to neuronal transcript screen.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Requires a cheap plasma-stability pre-gate before any neuronal transcript screen.",
+      "page": 1
+    },
+    {
+      "title": "P3_SEMAX iPSC Neuron Functional Screen",
+      "description": "Planned blinded human iPSC neuron assay (2 independent donor lines) with BDNF/TrkB RT-qPCR + orthogonal MEA firing rate, Z' ≥ 0.5, following plasma stability gate.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "blinded human iPSC neurons (2 independent donor lines), BDNF/TrkB RT-qPCR + orthogonal MEA firing rate, Z' ≥ 0.5 (PMID 10838414, LITERATURE)",
+      "page": 1
+    },
+    {
+      "title": "P1_SELANK G0 Assay Qualification Gate",
+      "description": "Planned paired ±TTX human iPSC sIPSC-frequency qualification gate (Z' ≥ 0.5, 4-AP/high-K+ positive controls) required before any library synthesis for Selank program.",
+      "date": "when Paul chooses which program(s) to advance",
+      "date_precision": "unknown",
+      "status": "planned",
+      "category": "preclinical",
+      "source_quote": "Must pass the G0 assay qualification gate (08_assay_qualification_protocol.md) before any library synthesis.",
+      "page": 1
+    }
+  ]
+}
