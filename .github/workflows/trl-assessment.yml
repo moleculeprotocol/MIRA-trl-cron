@@ -19,7 +19,7 @@ on:
           - 'false'
           - 'true'
       environment:
-        description: 'Sanity environment (production = real datarooms)'
+        description: 'Molecule API and Sanity dataset to use (staging needs the MOLECULE_API_KEY_STAGING secret)'
         required: false
         default: 'production'
         type: choice
@@ -49,6 +49,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      ENVIRONMENT: ${{ github.event_name == 'schedule' && 'production' || github.event.inputs.environment || 'staging' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -69,12 +71,12 @@ jobs:
         run: pnpm tsx src/index.ts
         env:
           OCL_ID: ${{ github.event_name == 'schedule' && '' || github.event.inputs.ocl_id || '' }}
-          ENVIRONMENT: ${{ github.event_name == 'schedule' && 'production' || github.event.inputs.environment || 'staging' }}
           USE_ALL_PROJECTS: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.use_all_projects || 'true' }}
           FORCE_PROCESS: ${{ github.event_name == 'schedule' && 'false' || github.event.inputs.force_process || 'false' }}
           SANITY_PUBLISH_IMMEDIATELY: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.sanity_publish_immediately || 'true' }}
           SANITY_API_TOKEN: ${{ secrets.SANITY_API_TOKEN }}
-          MOLECULE_API_KEY: ${{ secrets.MOLECULE_API_KEY }}
+          # Each API takes its own key; without the staging secret a staging run stops at "MOLECULE_API_KEY ... is not set".
+          MOLECULE_API_KEY: ${{ env.ENVIRONMENT == 'production' && secrets.MOLECULE_API_KEY || secrets.MOLECULE_API_KEY_STAGING }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}

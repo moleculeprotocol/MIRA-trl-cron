@@ -1,4 +1,4 @@
-import { MOLECULE_GRAPHQL_ENDPOINT } from "./config.js"
+import { moleculeGraphqlEndpoint } from "./environment.js"
 
 const EXTRACTABLE_CONTENT_TYPES = new Set([
   "application/pdf",
@@ -143,7 +143,7 @@ export async function getAllProjects(): Promise<ProjectInfo[]> {
   let expectedTotal: number | undefined
 
   while (page < totalPages) {
-    const response = await fetch(MOLECULE_GRAPHQL_ENDPOINT, {
+    const response = await fetch(moleculeGraphqlEndpoint, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -227,7 +227,7 @@ export async function getProjectDataRoom(
     throw new Error("MOLECULE_API_KEY environment variable is not set")
   }
 
-  const response = await fetch(MOLECULE_GRAPHQL_ENDPOINT, {
+  const response = await fetch(moleculeGraphqlEndpoint, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
